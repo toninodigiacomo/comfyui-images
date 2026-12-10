@@ -6,7 +6,7 @@ Le réentraîner entièrement pour lui apprendre un style ou une silhouette coû
 Un LoRA n'apprend qu'une petite correction, qu'il ajoute par-dessus ces poids. 
 « Rang faible » renvoie à l'astuce mathématique qui permet de stocker cette correction dans très peu de place : deux petites matrices au lieu d'une énorme. 
   
-#### Concrètement dans tes workflows
+#### Concrètement dans un workflow
 - Le nœud **LoraLoaderModelOnly** se place entre le chargeur de modèle et la génération : il « modifie » le modèle à la volée, sans toucher au fichier d'origine.
 - La force (0,2, 0,8…) règle combien de cette correction est appliquée. À 0, le LoRA n'a aucun effet. À 1, il s'applique pleinement. Au-delà, on exagère, et les déformations apparaissent souvent.
 - On peut en empiler plusieurs, comme dans le workflow Krea avec le LoRA réalisme et Bre4st à la suite. Leurs effets s'additionnent.
