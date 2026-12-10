@@ -175,8 +175,8 @@ Klein place le personnage dans le décor en respectant l'échelle, la lumière e
 ```txt
 Place the woman from image 2 into the bathroom from image 1.
 She is a 25 year old girl: keep her face, long curly red hair, fair skin and makeup exactly as in image 2.
-Image 3 shows the same woman from the side: keep her body proportions and hourglass silhouette exactly as seen in image 3.
-She wears red sexy lace lingerie. Her pose, her position in the frame and her size exactly match the colored stick-figure skeleton drawn in image 4; the skeleton lines themselves must not appear in the result.
+Image 3 shows the same girl from the side: keep her body proportions and hourglass silhouette exactly as seen in image 3.
+She now wears red sexy lace lingerie. Her pose, her position in the frame and her size exactly match the colored stick-figure skeleton drawn in image 4; the skeleton lines themselves must not appear in the result.
 She stands in front of the green vanity, her left hand resting flat on the white marble top, fingers fully visible.
 The mirror reflects only the opposite wall.
 Match the warm lighting and the camera perspective of image 1.
