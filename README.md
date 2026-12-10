@@ -186,7 +186,7 @@ Keep the bathroom exactly as in image 1.
 3.  Exécuter plusieurs fois (seed en randomize) et garder l'image où la pose, l'échelle et les mains sont justes. Le rendu de peau se règle à l'étape E.
   
 # Étape E – Finition réaliste (Krea)
-Un passage léger dans Krea garde la composition de Klein et refait la peau, la lumière et les textures. 
+Un passage léger dans Krea garde la composition de Klein et refait la peau, la lumière et les textures.  
 **Workflow :** `krea2-affinage-gguf.json`.
   
 1.  Charger l'image de l'étape **D** dans **IMAGE DE DÉPART**.
