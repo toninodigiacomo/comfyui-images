@@ -1,5 +1,5 @@
 # Vue d'ensemble
-Une image se fait en deux passes : Klein compose la scène à partir de références fixes (décor, personnage, pose), puis Krea affine le rendu de peau et de lumière. Les références se créent une seule fois ; seules les étapes C à F se répètent pour chaque image.
+Une image se fait en deux passes : Klein compose la scène à partir de références fixes (décor, personnage, pose), puis Krea affine le rendu de peau et de lumière. Les références se créent une seule fois. Seules les étapes **C** à **F** se répètent pour chaque image.
 1.  Décor de référence (Krea 2) : la pièce vide, toujours la même.
 2.  Références du personnage (Krea 2) : une vue de face et une vue de 3/4 dos, sur fond gris.
 3.  Pose : squelette dessiné dans l'éditeur OpenPose, directement sur le décor.
@@ -11,7 +11,7 @@ Une image se fait en deux passes : Klein compose la scène à partir de référe
 | --- | --- | --- |
 | krea2-personnage-gguf.json | Décor et références du personnage | claudio/krea2_giulia_* |
 | klein-scene-reference.json | Composition de la scène + calques | claudio/scene/ |
-| rea2-affinage-gguf.json | Finition réaliste ou img2img | claudio/affinage/ |
+| krea2-affinage-gguf.json | Finition réaliste ou img2img | claudio/affinage/ |
 | klein-retouche.json | Correction ciblée (main, reflet, rendu 3D → photo) | claudio/retouche/ |
 | zimage-turbo-inpainting.json | Retouche par masque | claudio/ |
 
@@ -39,6 +39,7 @@ sudo -u '#1000' git clone https://github.com/RealRebelAI/ComfyUI-GGUF_KREA-2 "$N
 ## FLUX.2 Klein 9B (composition et retouches)
 <ins>Le modèle est sur un dépôt protégé :</ins> accepter la licence sur la page **Hugging Face** `black-forest-labs/FLUX.2-klein-9b-fp8`, puis créer un jeton de lecture.
 ```bash
+echo Entrer le jeton de lecture. Le jeton n'est pas enregistré.
 read -rs HF_TOKEN
 sudo -u '#1000' curl -fL -C - -H "Authorization: Bearer $HF_TOKEN" -o "$M/diffusion_models/flux-2-klein-9b-fp8.safetensors" \
   "https://huggingface.co/black-forest-labs/FLUX.2-klein-9b-fp8/resolve/main/flux-2-klein-9b-fp8.safetensors"
@@ -76,4 +77,5 @@ sudo docker restart tonino-8203-comfyui
 Les dépendances des extensions s'installent automatiquement au démarrage ([entrypoint] Dépendances : … dans les journaux).
   
 # Étape A – Décor de référence (Krea 2)
+
 
