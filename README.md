@@ -120,7 +120,7 @@ She is topless and wears a black lace string bikini brief and is barefoot.
 Plain light grey seamless studio backdrop, even soft frontal lighting, no harsh shadows, sharp focus on the face, realistic skin texture, professional reference photograph.
 ```
   
-Exemple : [IMAGE 2](./images/fond_00002_.png)
+Exemple : [IMAGE 2](./images/krea2_giulia_x2_00002_.png)
 
 #### Bloc 2 – vue de 3/4 dos → image 3
 ```txt
