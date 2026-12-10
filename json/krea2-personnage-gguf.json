@@ -136,7 +136,7 @@
       ],
       "flags": {},
       "order": 7,
-      "mode": 4,
+      "mode": 0,
       "inputs": [
         {
           "name": "model",
@@ -182,7 +182,7 @@
       ],
       "flags": {},
       "order": 10,
-      "mode": 4,
+      "mode": 0,
       "inputs": [
         {
           "name": "model",
@@ -208,11 +208,11 @@
       },
       "widgets_values": [
         "krea2_bre4st_implants_v3.safetensors",
-        0.2
+        0.5
       ],
       "widgets_values_named": {
         "lora_name": "krea2_bre4st_implants_v3.safetensors",
-        "strength_model": 0.2
+        "strength_model": 0.5
       }
     },
     {
@@ -247,10 +247,10 @@
         "Node name for S&R": "PrimitiveStringMultiline"
       },
       "widgets_values": [
-        "A photograph of an empty, elegant bathroom, nobody in the scene.\nWalls with classic wainscoting panels painted in deep sage olive green.\nOn the right, a freestanding green wooden vanity with a white marble top and an undermount white sink with brushed brass faucet, a lower open shelf holding neatly folded cream towels and a woven wicker basket.\nAbove the vanity, a large mirror with a thin brass frame and a lit brass wall sconce with a warm glowing shade.\nOn the marble top, a lit candle, a small glass jar and a ceramic soap dispenser. On the left, a white freestanding clawless bathtub near a tall window with soft daylight, a small vase of white flowers on the windowsill, a beige linen towel hanging on a wall hook.\nWarm honey-toned wooden floor with a cream Berber rug with a subtle diamond pattern in the center of the room, leaving open floor space in front of the vanity.\nWarm golden evening light, cozy and luxurious atmosphere, shot at eye level with a 35mm lens, vertical framing, realistic textures, interior design photography."
+        "A photograph of a 25 year old American girl with an hourglass figure and very large DDD cup breasts.\nShe has long curly red hair cascading down her back and shoulders, smooth fair skin, a delicate symmetrical face with pinkish blush on her cheeks, dark eyebrows and red lipstick."
       ],
       "widgets_values_named": {
-        "value": "A photograph of an empty, elegant bathroom, nobody in the scene.\nWalls with classic wainscoting panels painted in deep sage olive green.\nOn the right, a freestanding green wooden vanity with a white marble top and an undermount white sink with brushed brass faucet, a lower open shelf holding neatly folded cream towels and a woven wicker basket.\nAbove the vanity, a large mirror with a thin brass frame and a lit brass wall sconce with a warm glowing shade.\nOn the marble top, a lit candle, a small glass jar and a ceramic soap dispenser. On the left, a white freestanding clawless bathtub near a tall window with soft daylight, a small vase of white flowers on the windowsill, a beige linen towel hanging on a wall hook.\nWarm honey-toned wooden floor with a cream Berber rug with a subtle diamond pattern in the center of the room, leaving open floor space in front of the vanity.\nWarm golden evening light, cozy and luxurious atmosphere, shot at eye level with a 35mm lens, vertical framing, realistic textures, interior design photography."
+        "value": "A photograph of a 25 year old American girl with an hourglass figure and very large DDD cup breasts.\nShe has long curly red hair cascading down her back and shoulders, smooth fair skin, a delicate symmetrical face with pinkish blush on her cheeks, dark eyebrows and red lipstick."
       },
       "color": "#232",
       "bgcolor": "#353"
@@ -268,7 +268,7 @@
       ],
       "flags": {},
       "order": 4,
-      "mode": 4,
+      "mode": 0,
       "inputs": [],
       "outputs": [
         {
@@ -287,10 +287,10 @@
         "Node name for S&R": "PrimitiveStringMultiline"
       },
       "widgets_values": [
-        "She stands on a sunny terrace in Positano overlooking the sea, wearing a white linen summer dress, smiling softly at the camera. Shot on a 50mm lens at eye level, natural golden hour light, shallow depth of field, realistic skin texture with visible pores, candid Instagram photo, vertical framing from the knees up."
+        "Full body shot from head to toe, she stands facing the camera in a relaxed neutral pose, arms slightly away from her body, hands open and relaxed, feet visible on the floor, soft natural smile, looking straight at the camera.\nShe is topless and wears a black lace string bikini brief and is barefoot.\nPlain light grey seamless studio backdrop, even soft frontal lighting, no harsh shadows, sharp focus on the face, realistic skin texture, professional reference photograph."
       ],
       "widgets_values_named": {
-        "value": "She stands on a sunny terrace in Positano overlooking the sea, wearing a white linen summer dress, smiling softly at the camera. Shot on a 50mm lens at eye level, natural golden hour light, shallow depth of field, realistic skin texture with visible pores, candid Instagram photo, vertical framing from the knees up."
+        "value": "Full body shot from head to toe, she stands facing the camera in a relaxed neutral pose, arms slightly away from her body, hands open and relaxed, feet visible on the floor, soft natural smile, looking straight at the camera.\nShe is topless and wears a black lace string bikini brief and is barefoot.\nPlain light grey seamless studio backdrop, even soft frontal lighting, no harsh shadows, sharp focus on the face, realistic skin texture, professional reference photograph."
       },
       "color": "#223",
       "bgcolor": "#335"
@@ -487,12 +487,12 @@
       "widgets_values": [
         768,
         1152,
-        1
+        4
       ],
       "widgets_values_named": {
         "width": 768,
         "height": 1152,
-        "batch_size": 1
+        "batch_size": 4
       }
     },
     {
@@ -547,7 +547,7 @@
         "Node name for S&R": "KSampler"
       },
       "widgets_values": [
-        625096839018953,
+        171119658856105,
         "randomize",
         8,
         1,
@@ -556,7 +556,7 @@
         1
       ],
       "widgets_values_named": {
-        "seed": 625096839018953,
+        "seed": 171119658856105,
         "control_after_generate": "randomize",
         "steps": 8,
         "cfg": 1,
@@ -612,8 +612,8 @@
       "id": 23,
       "type": "SaveImage",
       "pos": [
-        1691.0744232196384,
-        -33.57467223388929
+        1684.6547050056279,
+        -41.75648137231228
       ],
       "size": [
         420,
@@ -661,7 +661,7 @@
       ],
       "flags": {},
       "order": 6,
-      "mode": 0,
+      "mode": 4,
       "inputs": [],
       "outputs": [
         {
@@ -698,7 +698,7 @@
       ],
       "flags": {},
       "order": 15,
-      "mode": 0,
+      "mode": 4,
       "inputs": [
         {
           "name": "upscale_model",
@@ -740,7 +740,7 @@
       ],
       "flags": {},
       "order": 16,
-      "mode": 0,
+      "mode": 4,
       "inputs": [
         {
           "name": "image",
@@ -785,7 +785,7 @@
       ],
       "flags": {},
       "order": 17,
-      "mode": 0,
+      "mode": 4,
       "inputs": [
         {
           "name": "images",
@@ -1012,10 +1012,10 @@
   "config": {},
   "extra": {
     "ds": {
-      "scale": 0.46188715986140916,
+      "scale": 0.44981344228399006,
       "offset": [
-        578.5380592461142,
-        670.6098899789292
+        570.592486255159,
+        941.3711275245997
       ]
     },
     "frontendVersion": "1.60.3"
