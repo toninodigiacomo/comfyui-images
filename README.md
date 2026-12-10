@@ -250,6 +250,7 @@ Les proportions très exagérées d'un rendu 3D sont souvent « corrigées » ve
   
 # Dépannage et règles
 | Symptôme | Cause | Solution |
+| --- | --- | --- |
 | Exécuter ne produit rien de nouveau | Seed en fixed : ComfyUI réutilise le résultat en cache | Passer le seed en randomize ou changer sa valeur |
 | Nœud rouge, modèle introuvable | Fichier ajouté pendant que ComfyUI tourne, ou nom différent | Touche R, puis resélectionner le fichier dans le nœud |
 | Pieds déformés, jambes en trop | Plan pied trop petit, reflet dans le miroir | Cadrer tête–genoux, miroir sans reflet, générer plus grand |
