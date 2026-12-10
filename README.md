@@ -262,6 +262,9 @@ Les proportions très exagérées d'un rendu 3D sont souvent « corrigées » ve
 | Erreur Impact Pack KeyError: 'default' | Fichier impact-pack.ini vide | Sans conséquence ; renommer le fichier pour la faire disparaître |
 | Génération très lente | Gemma occupe la carte | nvidia-smi, puis décharger le modèle Ollama |
   
+**Commande MAC** - Dans le terminal `ssh -N -L 8188:127.0.0.1:8203 tonino@192.168.1.6`, entrer le mot de passe, puis ouvrir l'URL `http://localhost:8188`  
+**Commande PC** - Dans PowerShell `ssh -N -L 8188:172.18.0.203:8188 tonino@192.168.1.6`, entrer le mot de passe, puis ouvrir l'URL `http://localhost:8188`  
+  
 ## Règles du projet
 - ComfyUI n'a pas d'authentification : pas d'exposition publique via NPM sans liste d'accès ou VPN.
 - Nettoyage Docker : uniquement docker image prune -f et docker builder prune -f ; jamais --remove-orphans, system prune, -a ni --volumes.
