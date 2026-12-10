@@ -97,7 +97,8 @@ Warm golden evening light, cozy and luxurious atmosphere, shot at eye level with
   
 Exemple : [DÉCOR](./images/krea2_giulia_x2_00001_.png)
   
-<ins>Règles pour un bon décor :</ins> toujours écrire **« empty, nobody in the scene »"", décrire l'emplacement de chaque meuble (gauche, droite, centre) et garder un sol dégagé devant l'élément avec lequel le personnage interagira.
+> [!NOTE]
+> **Règles pour un bon décor :** toujours écrire **empty, nobody in the scene"", décrire l'emplacement de chaque meuble (gauche, droite, centre) et garder un sol dégagé devant l'élément avec lequel le personnage interagira.
   
 # Étape B – Références du personnage (Krea 2)
 Deux images du même personnage, sur le même fond gris et sous la même lumière, donnent à Klein son visage et sa silhouette sous deux angles.  
@@ -130,3 +131,28 @@ Plain light grey seamless studio backdrop, even soft lighting, no harsh shadows,
 ```
   
 Exemple : [IMAGE 3](./images/fond_00003_.png)
+  
+> [!NOTE]
+> **Critères de choix, sur 4 à 6 essais par vue :** visage net et identique entre les deux vues, mains et pieds sans défaut (Klein reprend les défauts de la référence), tenue unie sans motif (pour qu'elle ne déteigne pas sur la scène).
+  
+# Étape C – Définir la pose (éditeur de squelette)
+Le squelette dessiné sur le décor fixe à la fois la pose, la position et la taille du personnage.  
+Il se trouve dans le groupe orange **GUIDE DE POSE** de `klein-scene-reference.json`.
+  
+1.  Clic droit sur le nœud **SQUELETTE → Open in Openpose Editor**.
+2.  Background Image : charger le décor de l'étape **A**.
+3.  Resize Canvas : même taille que le décor (par exemple 832×1248).
+4.  Ajouter une personne et placer les points : tête, épaules, coudes, poignets, hanches, genoux, chevilles. Ajouter les points des mains si une main doit être posée précisément.
+5.  Renvoyer la pose vers le nœud : elle s'enregistre dans le champ **POSE_JSON**. Fermer avec Échap.
+6.  Vérifier l'**APERÇU DU GUIDE** (clic droit → Mettre en file d'attente les nœuds de sortie sélectionnés pour ne calculer que lui).
+
+**Taille constante :** la hauteur tête–pieds du squelette fixe la taille du personnage.  
+Sauvegarder le contenu de **POSE_JSON** d'une pose réussie dans un fichier texte, et partir de ce squelette pour les poses suivantes en ne déplaçant que les membres.  
+  
+> [!NOTE]
+> **Partir d'une photo :** réactiver (Ctrl+B) les nœuds « (Optionnel) PHOTO » et « Extraire le squelette ».
+> Le squelette de la photo arrive dans l'éditeur, il ne reste qu'à le corriger.
+> Une pose faite dans DAZ Studio, rendue rapidement, fonctionne aussi.
+  
+> [!NOTE]
+> **Sans guide :** sélectionner le groupe orange, Ctrl+B, et retirer de la consigne Klein la phrase qui mentionne l'image 4.
