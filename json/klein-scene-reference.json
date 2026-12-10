@@ -2,7 +2,7 @@
   "id": "7c65ab00-48e8-4333-b30b-38d87e2aae31",
   "revision": 0,
   "last_node_id": 77,
-  "last_link_id": 68,
+  "last_link_id": 69,
   "nodes": [
     {
       "id": 1,
@@ -214,11 +214,11 @@
         "Node name for S&R": "LoadImage"
       },
       "widgets_values": [
-        "fond_00001_ (1).png",
+        "krea2_giulia_00001_.png",
         "image"
       ],
       "widgets_values_named": {
-        "image": "fond_00001_ (1).png",
+        "image": "krea2_giulia_00001_.png",
         "upload": "image"
       },
       "color": "#223",
@@ -262,11 +262,11 @@
         "Node name for S&R": "LoadImage"
       },
       "widgets_values": [
-        "krea2_giulia_x2_00002_.png",
+        "krea2_giulia_00002_.png",
         "image"
       ],
       "widgets_values_named": {
-        "image": "krea2_giulia_x2_00002_.png",
+        "image": "krea2_giulia_00002_.png",
         "upload": "image"
       },
       "color": "#232",
@@ -552,11 +552,11 @@
         "Node name for S&R": "LoadImage"
       },
       "widgets_values": [
-        "krea2_giulia_x2_00003_.png",
+        "krea2_giulia_00003_.png",
         "image"
       ],
       "widgets_values_named": {
-        "image": "krea2_giulia_x2_00003_.png",
+        "image": "krea2_giulia_00003_.png",
         "upload": "image"
       },
       "color": "#232",
@@ -1190,10 +1190,10 @@
         "Node name for S&R": "PrimitiveStringMultiline"
       },
       "widgets_values": [
-        "Place the woman from image 2 into the bathroom from image 1.\nShe is a 25 year old girl: keep her face, long curly red hair, fair skin and makeup exactly as in image 2.\nImage 3 shows the same girl from the side: keep her body proportions and hourglass silhouette exactly as seen in image 3.\nShe now wears red sexy lace lingerie.\nHer pose, her position in the frame and her size exactly match the colored stick-figure skeleton drawn in image 4; the skeleton lines themselves must not appear in the result.\nShe stands in front of the green vanity, her left hand resting flat on the white marble top, fingers fully visible.\nThe mirror reflects only the opposite wall.\nMatch the warm lighting and the camera perspective of image 1.\nKeep the bathroom exactly as in image 1."
+        "Place the woman from image 2 into the bathroom from image 1.\nShe is a 25 year old girl: keep her face, long curly red hair, fair skin and makeup exactly as in image 2.\nImage 3 shows the same girl from the side: keep her body proportions and hourglass silhouette exactly as seen in image 3.\nShe now wears red sexy lace lingerie.\nHer pose, her position in the frame and her size exactly match the colored stick-figure skeleton drawn in image 4; the skeleton lines themselves must not appear in the result.\nShe stands in front of the green vanity.\nThe mirror reflects only the opposite wall.\nMatch the warm lighting and the camera perspective of image 1.\nKeep the bathroom exactly as in image 1."
       ],
       "widgets_values_named": {
-        "value": "Place the woman from image 2 into the bathroom from image 1.\nShe is a 25 year old girl: keep her face, long curly red hair, fair skin and makeup exactly as in image 2.\nImage 3 shows the same girl from the side: keep her body proportions and hourglass silhouette exactly as seen in image 3.\nShe now wears red sexy lace lingerie.\nHer pose, her position in the frame and her size exactly match the colored stick-figure skeleton drawn in image 4; the skeleton lines themselves must not appear in the result.\nShe stands in front of the green vanity, her left hand resting flat on the white marble top, fingers fully visible.\nThe mirror reflects only the opposite wall.\nMatch the warm lighting and the camera perspective of image 1.\nKeep the bathroom exactly as in image 1."
+        "value": "Place the woman from image 2 into the bathroom from image 1.\nShe is a 25 year old girl: keep her face, long curly red hair, fair skin and makeup exactly as in image 2.\nImage 3 shows the same girl from the side: keep her body proportions and hourglass silhouette exactly as seen in image 3.\nShe now wears red sexy lace lingerie.\nHer pose, her position in the frame and her size exactly match the colored stick-figure skeleton drawn in image 4; the skeleton lines themselves must not appear in the result.\nShe stands in front of the green vanity.\nThe mirror reflects only the opposite wall.\nMatch the warm lighting and the camera perspective of image 1.\nKeep the bathroom exactly as in image 1."
       },
       "color": "#332",
       "bgcolor": "#553"
@@ -1495,11 +1495,11 @@
         "Node name for S&R": "RandomNoise"
       },
       "widgets_values": [
-        159948340836645,
+        935632546798668,
         "randomize"
       ],
       "widgets_values_named": {
-        "noise_seed": 159948340836645,
+        "noise_seed": 935632546798668,
         "control_after_generate": "randomize"
       },
       "color": "#332",
@@ -1810,7 +1810,8 @@
             52,
             53,
             56,
-            59
+            59,
+            69
           ]
         }
       ],
@@ -1845,9 +1846,7 @@
         {
           "name": "images",
           "type": "IMAGE",
-          "links": [
-            68
-          ]
+          "links": []
         }
       ],
       "title": "Image finale",
@@ -2273,7 +2272,7 @@
         {
           "name": "image",
           "type": "IMAGE",
-          "link": 68
+          "link": 69
         }
       ],
       "outputs": [
@@ -2908,8 +2907,8 @@
       "IMAGE"
     ],
     [
-      68,
-      37,
+      69,
+      36,
       0,
       75,
       1,
@@ -2967,7 +2966,7 @@
     },
     {
       "id": 5,
-      "title": "Agrandissement ×2 (désactivé)",
+      "title": "Agrandissement ×2",
       "bounding": [
         2457.9565177231843,
         1636.9974637472083,
@@ -2981,10 +2980,10 @@
   "config": {},
   "extra": {
     "ds": {
-      "scale": 0.19498550165054665,
+      "scale": 0.41038194703178155,
       "offset": [
-        3572.5660934618463,
-        1918.301036288182
+        -651.8632902522049,
+        971.8839599193931
       ]
     },
     "frontendVersion": "1.60.3"
