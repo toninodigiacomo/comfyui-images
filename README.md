@@ -95,7 +95,7 @@ Warm honey-toned wooden floor with a cream Berber rug with a subtle diamond patt
 Warm golden evening light, cozy and luxurious atmosphere, shot at eye level with a 35mm lens, vertical framing, realistic textures, interior design photography.
 ```
   
-Exemple : [DÉCOR](./images/krea2_giulia_x2_00001_.png)
+Exemple : [DÉCOR](./images/krea2_giulia_00001_.png)
   
 > [!NOTE]
 > **Règles pour un bon décor :** toujours écrire **empty, nobody in the scene"", décrire l'emplacement de chaque meuble (gauche, droite, centre) et garder un sol dégagé devant l'élément avec lequel le personnage interagira.
@@ -120,7 +120,7 @@ She is topless and wears a black lace string bikini brief and is barefoot.
 Plain light grey seamless studio backdrop, even soft frontal lighting, no harsh shadows, sharp focus on the face, realistic skin texture, professional reference photograph.
 ```
   
-Exemple : [IMAGE 2](./images/krea2_giulia_x2_00002_.png)
+Exemple : [IMAGE 2](./images/krea2_giulia_00002_.png)
 
 #### Bloc 2 – vue de 3/4 dos → image 3
 ```txt
@@ -130,7 +130,7 @@ She is topless and wears a black lace string bikini brief and is barefoot.
 Plain light grey seamless studio backdrop, even soft lighting, no harsh shadows, sharp focus on the face, realistic skin texture, professional reference photograph.
 ```
   
-Exemple : [IMAGE 3](./images/fond_00003_.png)
+Exemple : [IMAGE 3](./images/krea2_giulia_00003_.png)
   
 > [!NOTE]
 > **Critères de choix, sur 4 à 6 essais par vue :** visage net et identique entre les deux vues, mains et pieds sans défaut (Klein reprend les défauts de la référence), tenue unie sans motif (pour qu'elle ne déteigne pas sur la scène).
