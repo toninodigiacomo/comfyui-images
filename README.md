@@ -156,3 +156,111 @@ Sauvegarder le contenu de **POSE_JSON** d'une pose réussie dans un fichier text
   
 > [!NOTE]
 > **Sans guide :** sélectionner le groupe orange, Ctrl+B, et retirer de la consigne Klein la phrase qui mentionne l'image 4.
+  
+# Étape D – Composer la scène (Klein)
+Klein place le personnage dans le décor en respectant l'échelle, la lumière et les ombres. 
+**Workflow :** `klein-scene-reference.json` (4 étapes, CFG 1, sortie à la taille du décor).
+  
+| Entrée | Contenu |
+| --- | --- |
+| Image 1 – DÉCOR | La pièce vide de l'étape A |
+| Image 2 – PERSONNAGE | La vue de face de l'étape B |
+| Image 3 – PROFIL | La vue de 3/4 dos de l'étape B |
+| Image 4 – GUIDE | Le squelette de l'étape C, posé sur le décor |
+| LoRA Busty Bodyshape | …v1.0.safetensors, 0,8 |
+  
+1.  Charger les trois images et vérifier le squelette.
+2.  Adapter la **CONSIGNE** (encadré jaune) : tenue, pose, interaction avec le décor.
+<inc>Exemple :</inc>  
+```txt
+Place the woman from image 2 into the bathroom from image 1.
+She is a 25 year old girl: keep her face, long curly red hair, fair skin and makeup exactly as in image 2.
+Image 3 shows the same woman from the side: keep her body proportions and hourglass silhouette exactly as seen in image 3.
+She wears red sexy lace lingerie. Her pose, her position in the frame and her size exactly match the colored stick-figure skeleton drawn in image 4; the skeleton lines themselves must not appear in the result.
+She stands in front of the green vanity, her left hand resting flat on the white marble top, fingers fully visible.
+The mirror reflects only the opposite wall.
+Match the warm lighting and the camera perspective of image 1.
+Keep the bathroom exactly as in image 1.
+```
+3.  Exécuter plusieurs fois (seed en randomize) et garder l'image où la pose, l'échelle et les mains sont justes. Le rendu de peau se règle à l'étape E.
+  
+# Étape E – Finition réaliste (Krea)
+Un passage léger dans Krea garde la composition de Klein et refait la peau, la lumière et les textures. 
+**Workflow :** `krea2-affinage-gguf.json`.
+  
+1.  Charger l'image de l'étape **D** dans **IMAGE DE DÉPART**.
+2.  Bloc **PERSONNAGE** inchangé ; bloc **SCÈNE** = ce que montre l'image (décor, tenue).
+3.  Denoise 0,3, seed en randomize, LoRA Bre4st à 0,2.
+4.  Comparer Résultat et l'aperçu de l'image de départ.
+
+| Denoise | Effet |
+| --- | --- |
+| 0,25 | Corrections minimes, visage et pose intacts |
+| 0,30 | Réglage par défaut : peau et lumière de Krea |
+| 0,35 | Rendu plus marqué, légère dérive possible |
+| 0,60–0,75 | Réinterprétation : partir d'un décor vide et laisser Krea dessiner le personnage |
+  
+> [!NOTE]
+> Plus le denoise monte, plus Krea invente, et plus les mains et les pieds peuvent dériver.
+  
+# Étape F – Retouches ciblées et calques
+Une image presque parfaite se corrige défaut par défaut avec `klein-retouche.json`.  
+Charger l'image dans **IMAGE À CORRIGER**, écrire la correction et ce qui ne doit pas changer, exécuter. Un seul défaut par passe.
+
+**Main :**
+```txt
+Fix her left hand so it looks natural and anatomically correct, with five fingers resting flat on the marble top.
+Keep everything else in the image exactly unchanged: same woman, face, hair, body, lingerie, pose, bathroom, lighting and framing.
+```
+  
+**Retirer le personnage du reflet en gardant le reste du reflet**
+```txt
+In the mirror, remove only the reflection of the woman.
+Keep the rest of the reflection exactly as it is: the reflected walls, window, light, towel and every object stay unchanged.
+Fill the area where her reflection was with the continuation of the reflected bathroom behind her: the green wall panels and whatever is naturally behind her in the reflected room, with matching perspective and lighting.
+Keep everything outside the mirror exactly unchanged: same woman in the foreground, face, hair, body, lingerie, pose, vanity, bathroom, lighting and framing.
+```
+  
+**Par masque :** `zimage-turbo-inpainting.json`, masque peint sur la zone seule (clic droit sur l'image → éditeur de masque), denoise 0,6–0,7.  
+Après une retouche Klein, un passage dans krea2-affinage à 0,25–0,3 redonne le rendu de peau de Krea.
+  
+# Calques
+Le groupe « Calques » de `klein-scene-reference.json` produit trois fichiers dans **output/claudio/scene/**, à superposer dans cet ordre dans Photoshop, Photopea ou GIMP :
+1.  **fond** - le décor de référence.
+2.  **ombres** - PNG noir transparent, l'opacité porte l'ombre (nœud « Calque d'ombres (Claudio) » : seuil 0,06, flou 4, intensite 1,0).
+3.  **personnage** - détouré par BiRefNet.
+  
+> [!NOTE]
+> Si le calque d'ombres assombrit tout le décor, il faut monter seuil à 0,10–0,15.
+
+# Annexe – Rendu 3D en photo réaliste
+Un rendu 3D (DAZ Studio ou autre) devient une photo en **deux passes** : `Klein` change le rendu en gardant tout le reste, puis `Krea` ajoute son réalisme.
+1.  `klein-retouche.json` : charger le rendu 3D dans **IMAGE À CORRIGER** (une petite image est agrandie automatiquement à environ 1 MP).
+**Consigne :**
+```txt
+Transform this 3D render into a realistic photograph of a real adult woman in her late twenties.
+Keep exactly the same person, face shape, hairstyle and hair colour, body proportions, pose, clothing, suitcase, room, camera angle and framing.
+Replace the CGI look with real photographic detail: natural skin texture with pores, realistic hair strands, real fabric with natural folds, realistic wooden floor and walls, natural indoor lighting with soft shadows, shot on a 35mm lens, high-end photography.
+```
+2.  Exécuter plusieurs fois et garder l'image la plus fidèle à l'original.
+3.  `krea2-affinage-gguf.json`, denoise 0,3 : bloc *PERSONNAGE** décrivant la personne du rendu, bloc **SCÈNE** décrivant la pièce.
+  
+Alternative en une seule passe : `krea2-affinage` avec le rendu 3D en image de départ et un denoise de 0,5–0,6 ; plus réaliste, mais moins fidèle au visage et à la pose.  
+Les proportions très exagérées d'un rendu 3D sont souvent « corrigées » vers le réalisme par les deux modèles : pour les conserver, les décrire explicitement dans la consigne et, avec Klein, activer le LoRA Busty Bodyshape.
+  
+# Dépannage et règles
+| Symptôme | Cause | Solution |
+| Exécuter ne produit rien de nouveau | Seed en fixed : ComfyUI réutilise le résultat en cache | Passer le seed en randomize ou changer sa valeur |
+| Nœud rouge, modèle introuvable | Fichier ajouté pendant que ComfyUI tourne, ou nom différent | Touche R, puis resélectionner le fichier dans le nœud |
+| Pieds déformés, jambes en trop | Plan pied trop petit, reflet dans le miroir | Cadrer tête–genoux, miroir sans reflet, générer plus grand |
+| Personnage de taille variable | Taille laissée au modèle | Guide de pose (étape C) avec le même squelette |
+| Silhouette « adoucie » | Une seule vue de référence | Image 3 de profil + LoRA Busty Bodyshape |
+| Tenue de la référence recopiée | Motif ou couleur trop présents dans l'image 2 ou 3 | Références en tenue unie, nommer la nouvelle tenue dans la consigne |
+| docker logs -f semble bloqué | La commande suit les journaux en continu | Ctrl+C, puis sudo docker logs --tail 5 tonino-8203-comfyui |
+| Erreur Impact Pack KeyError: 'default' | Fichier impact-pack.ini vide | Sans conséquence ; renommer le fichier pour la faire disparaître |
+| Génération très lente | Gemma occupe la carte | nvidia-smi, puis décharger le modèle Ollama |
+  
+## Règles du projet
+• ComfyUI n'a pas d'authentification : pas d'exposition publique via NPM sans liste d'accès ou VPN.
+• Nettoyage Docker : uniquement docker image prune -f et docker builder prune -f ; jamais --remove-orphans, system prune, -a ni --volumes.
+• Vider les dossiers d'images : input/ (onglet Importés) et output/ (onglet Générés) sur le serveur, en gardant les références.
