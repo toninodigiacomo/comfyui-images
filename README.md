@@ -261,6 +261,6 @@ Les proportions très exagérées d'un rendu 3D sont souvent « corrigées » ve
 | Génération très lente | Gemma occupe la carte | nvidia-smi, puis décharger le modèle Ollama |
   
 ## Règles du projet
-• ComfyUI n'a pas d'authentification : pas d'exposition publique via NPM sans liste d'accès ou VPN.
-• Nettoyage Docker : uniquement docker image prune -f et docker builder prune -f ; jamais --remove-orphans, system prune, -a ni --volumes.
-• Vider les dossiers d'images : input/ (onglet Importés) et output/ (onglet Générés) sur le serveur, en gardant les références.
+- ComfyUI n'a pas d'authentification : pas d'exposition publique via NPM sans liste d'accès ou VPN.
+- Nettoyage Docker : uniquement docker image prune -f et docker builder prune -f ; jamais --remove-orphans, system prune, -a ni --volumes.
+- Vider les dossiers d'images : input/ (onglet Importés) et output/ (onglet Générés) sur le serveur, en gardant les références.
