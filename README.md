@@ -77,5 +77,24 @@ sudo docker restart tonino-8203-comfyui
 Les dépendances des extensions s'installent automatiquement au démarrage ([entrypoint] Dépendances : … dans les journaux).
   
 # Étape A – Décor de référence (Krea 2)
-
-
+Le décor se génère une fois, vide, puis sert d'image 1 à toutes les scènes. 
+**Workflow :** `krea2-personnage-gguf.json`
+1.  Coller le prompt du décor dans le **bloc 1"" et vider le ""bloc 2"".
+2.  Désactiver le **LoRA Bre4st** (sélection du nœud, Ctrl+B).
+3.  Taille 768×1152, **seed** en `randomize`.
+4.  Générer jusqu'à obtenir une pièce avec un espace dégagé là où le personnage se tiendra.
+5.  Garder le fichier : c'est l'**image 1** (DÉCOR).
+  
+```txt
+A photograph of an empty, elegant bathroom, nobody in the scene.
+Walls with classic wainscoting panels painted in deep sage olive green.
+On the right, a freestanding green wooden vanity with a white marble top and an undermount white sink with brushed brass faucet, a lower open shelf holding neatly folded cream towels and a woven wicker basket.
+Above the vanity, a large mirror with a thin brass frame and a lit brass wall sconce with a warm glowing shade.
+On the marble top, a lit candle, a small glass jar and a ceramic soap dispenser. On the left, a white freestanding clawless bathtub near a tall window with soft daylight, a small vase of white flowers on the windowsill, a beige linen towel hanging on a wall hook.
+Warm honey-toned wooden floor with a cream Berber rug with a subtle diamond pattern in the center of the room, leaving open floor space in front of the vanity.
+Warm golden evening light, cozy and luxurious atmosphere, shot at eye level with a 35mm lens, vertical framing, realistic textures, interior design photography.
+```
+  
+<ins>Règles pour un bon décor :</ins> toujours écrire **« empty, nobody in the scene »"", décrire l'emplacement de chaque meuble (gauche, droite, centre) et garder un sol dégagé devant l'élément avec lequel le personnage interagira.
+  
+# Étape B – Références du personnage (Krea 2)
