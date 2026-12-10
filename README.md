@@ -49,7 +49,7 @@ sudo -u '#1000' curl -fL -C - -o "$M/vae/flux2-vae.safetensors" \
   "https://huggingface.co/Comfy-Org/flux2-dev/resolve/main/split_files/vae/flux2-vae.safetensors"
 ```
   
-## LoRA
+## [LoRA](./informations#lora)
 | Fichier | Modèle | Force | Source |
 | --- | --- | --- | --- |
 | krea2_bre4st_implants_v3.safetensors | Krea 2 | 0,2 | Tensor.art / Civitai- |
