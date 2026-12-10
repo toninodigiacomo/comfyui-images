@@ -1,0 +1,862 @@
+{
+ "last_node_id": 15,
+ "last_link_id": 21,
+ "nodes": [
+  {
+   "id": 1,
+   "type": "UNETLoader",
+   "pos": [
+    0,
+    40
+   ],
+   "size": [
+    340,
+    90
+   ],
+   "flags": {},
+   "order": 1,
+   "mode": 0,
+   "inputs": [],
+   "outputs": [
+    {
+     "name": "MODEL",
+     "type": "MODEL",
+     "links": [
+      1
+     ],
+     "slot_index": 0
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "UNETLoader"
+   },
+   "widgets_values": [
+    "z_image_turbo_bf16.safetensors",
+    "default"
+   ],
+   "title": "Z-Image Turbo"
+  },
+  {
+   "id": 2,
+   "type": "CLIPLoader",
+   "pos": [
+    0,
+    170
+   ],
+   "size": [
+    340,
+    110
+   ],
+   "flags": {},
+   "order": 2,
+   "mode": 0,
+   "inputs": [],
+   "outputs": [
+    {
+     "name": "CLIP",
+     "type": "CLIP",
+     "links": [
+      6,
+      7
+     ],
+     "slot_index": 0
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "CLIPLoader"
+   },
+   "widgets_values": [
+    "qwen_3_4b.safetensors",
+    "lumina2",
+    "default"
+   ],
+   "title": "Encodeur de texte (Qwen 3 4B)"
+  },
+  {
+   "id": 3,
+   "type": "VAELoader",
+   "pos": [
+    0,
+    320
+   ],
+   "size": [
+    340,
+    60
+   ],
+   "flags": {},
+   "order": 3,
+   "mode": 0,
+   "inputs": [],
+   "outputs": [
+    {
+     "name": "VAE",
+     "type": "VAE",
+     "links": [
+      10,
+      17
+     ],
+     "slot_index": 0
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "VAELoader"
+   },
+   "widgets_values": [
+    "ae.safetensors"
+   ],
+   "title": "VAE (ae)"
+  },
+  {
+   "id": 4,
+   "type": "ModelSamplingAuraFlow",
+   "pos": [
+    0,
+    420
+   ],
+   "size": [
+    340,
+    90
+   ],
+   "flags": {},
+   "order": 4,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "model",
+     "type": "MODEL",
+     "link": 1
+    }
+   ],
+   "outputs": [
+    {
+     "name": "MODEL",
+     "type": "MODEL",
+     "links": [
+      2
+     ],
+     "slot_index": 0
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "ModelSamplingAuraFlow"
+   },
+   "widgets_values": [
+    3.0,
+    "flow"
+   ],
+   "title": "Décalage 3"
+  },
+  {
+   "id": 5,
+   "type": "LoadImage",
+   "pos": [
+    380,
+    40
+   ],
+   "size": [
+    400,
+    520
+   ],
+   "flags": {},
+   "order": 5,
+   "mode": 0,
+   "inputs": [],
+   "outputs": [
+    {
+     "name": "IMAGE",
+     "type": "IMAGE",
+     "links": [
+      11,
+      18
+     ],
+     "slot_index": 0
+    },
+    {
+     "name": "MASK",
+     "type": "MASK",
+     "links": [
+      3
+     ],
+     "slot_index": 1
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "LoadImage"
+   },
+   "widgets_values": [
+    "image_a_retoucher.png",
+    "image"
+   ],
+   "title": "Image à retoucher — clic droit > Open in MaskEditor pour peindre la zone",
+   "color": "#2a3a2a",
+   "bgcolor": "#3a5a3a"
+  },
+  {
+   "id": 6,
+   "type": "GrowMask",
+   "pos": [
+    820,
+    40
+   ],
+   "size": [
+    300,
+    90
+   ],
+   "flags": {},
+   "order": 6,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "mask",
+     "type": "MASK",
+     "link": 3
+    }
+   ],
+   "outputs": [
+    {
+     "name": "MASK",
+     "type": "MASK",
+     "links": [
+      4,
+      12,
+      20
+     ],
+     "slot_index": 0
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "GrowMask"
+   },
+   "widgets_values": [
+    16,
+    true
+   ],
+   "title": "Élargir le masque (16 px)"
+  },
+  {
+   "id": 7,
+   "type": "MaskToImage",
+   "pos": [
+    820,
+    170
+   ],
+   "size": [
+    300,
+    50
+   ],
+   "flags": {},
+   "order": 7,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "mask",
+     "type": "MASK",
+     "link": 4
+    }
+   ],
+   "outputs": [
+    {
+     "name": "IMAGE",
+     "type": "IMAGE",
+     "links": [
+      5
+     ],
+     "slot_index": 0
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "MaskToImage"
+   },
+   "widgets_values": []
+  },
+  {
+   "id": 8,
+   "type": "PreviewImage",
+   "pos": [
+    820,
+    260
+   ],
+   "size": [
+    300,
+    320
+   ],
+   "flags": {},
+   "order": 8,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "images",
+     "type": "IMAGE",
+     "link": 5
+    }
+   ],
+   "outputs": [],
+   "properties": {
+    "Node name for S&R": "PreviewImage"
+   },
+   "widgets_values": [],
+   "title": "Zone qui sera régénérée"
+  },
+  {
+   "id": 9,
+   "type": "CLIPTextEncode",
+   "pos": [
+    0,
+    560
+   ],
+   "size": [
+    560,
+    220
+   ],
+   "flags": {},
+   "order": 9,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "clip",
+     "type": "CLIP",
+     "link": 6
+    }
+   ],
+   "outputs": [
+    {
+     "name": "CONDITIONING",
+     "type": "CONDITIONING",
+     "links": [
+      8
+     ],
+     "slot_index": 0
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "CLIPTextEncode"
+   },
+   "widgets_values": [
+    "Photo of an adult woman, [décris ici la zone modifiée, ex. : with a fuller, larger bust, fitted green turtleneck sweater], realistic skin texture, natural light, same style as the rest of the photo"
+   ],
+   "title": "Prompt : décrire l'image ET la modification voulue",
+   "color": "#233",
+   "bgcolor": "#355"
+  },
+  {
+   "id": 10,
+   "type": "CLIPTextEncode",
+   "pos": [
+    0,
+    820
+   ],
+   "size": [
+    560,
+    120
+   ],
+   "flags": {},
+   "order": 10,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "clip",
+     "type": "CLIP",
+     "link": 7
+    }
+   ],
+   "outputs": [
+    {
+     "name": "CONDITIONING",
+     "type": "CONDITIONING",
+     "links": [
+      9
+     ],
+     "slot_index": 0
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "CLIPTextEncode"
+   },
+   "widgets_values": [
+    "low quality, bad anatomy, deformed, extra limbs, extra fingers, fused fingers, blurry, child, teen"
+   ],
+   "title": "Négatif",
+   "color": "#432",
+   "bgcolor": "#653"
+  },
+  {
+   "id": 11,
+   "type": "InpaintModelConditioning",
+   "pos": [
+    1160,
+    40
+   ],
+   "size": [
+    320,
+    140
+   ],
+   "flags": {},
+   "order": 11,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "positive",
+     "type": "CONDITIONING",
+     "link": 8
+    },
+    {
+     "name": "negative",
+     "type": "CONDITIONING",
+     "link": 9
+    },
+    {
+     "name": "vae",
+     "type": "VAE",
+     "link": 10
+    },
+    {
+     "name": "pixels",
+     "type": "IMAGE",
+     "link": 11
+    },
+    {
+     "name": "mask",
+     "type": "MASK",
+     "link": 12
+    }
+   ],
+   "outputs": [
+    {
+     "name": "positive",
+     "type": "CONDITIONING",
+     "links": [
+      13
+     ],
+     "slot_index": 0
+    },
+    {
+     "name": "negative",
+     "type": "CONDITIONING",
+     "links": [
+      14
+     ],
+     "slot_index": 1
+    },
+    {
+     "name": "latent",
+     "type": "LATENT",
+     "links": [
+      15
+     ],
+     "slot_index": 2
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "InpaintModelConditioning"
+   },
+   "widgets_values": [
+    true
+   ],
+   "title": "Préparer l'inpainting"
+  },
+  {
+   "id": 12,
+   "type": "KSampler",
+   "pos": [
+    1160,
+    220
+   ],
+   "size": [
+    320,
+    270
+   ],
+   "flags": {},
+   "order": 12,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "model",
+     "type": "MODEL",
+     "link": 2
+    },
+    {
+     "name": "positive",
+     "type": "CONDITIONING",
+     "link": 13
+    },
+    {
+     "name": "negative",
+     "type": "CONDITIONING",
+     "link": 14
+    },
+    {
+     "name": "latent_image",
+     "type": "LATENT",
+     "link": 15
+    }
+   ],
+   "outputs": [
+    {
+     "name": "LATENT",
+     "type": "LATENT",
+     "links": [
+      16
+     ],
+     "slot_index": 0
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "KSampler"
+   },
+   "widgets_values": [
+    123456789,
+    "randomize",
+    10,
+    1.0,
+    "res_multistep",
+    "simple",
+    0.75
+   ],
+   "title": "Régénération de la zone (denoise 0.75)"
+  },
+  {
+   "id": 13,
+   "type": "VAEDecode",
+   "pos": [
+    1520,
+    40
+   ],
+   "size": [
+    200,
+    50
+   ],
+   "flags": {},
+   "order": 13,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "samples",
+     "type": "LATENT",
+     "link": 16
+    },
+    {
+     "name": "vae",
+     "type": "VAE",
+     "link": 17
+    }
+   ],
+   "outputs": [
+    {
+     "name": "IMAGE",
+     "type": "IMAGE",
+     "links": [
+      19
+     ],
+     "slot_index": 0
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "VAEDecode"
+   },
+   "widgets_values": []
+  },
+  {
+   "id": 14,
+   "type": "ImageCompositeMasked",
+   "pos": [
+    1520,
+    130
+   ],
+   "size": [
+    300,
+    150
+   ],
+   "flags": {},
+   "order": 14,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "destination",
+     "type": "IMAGE",
+     "link": 18
+    },
+    {
+     "name": "source",
+     "type": "IMAGE",
+     "link": 19
+    },
+    {
+     "name": "mask",
+     "type": "MASK",
+     "link": 20
+    }
+   ],
+   "outputs": [
+    {
+     "name": "IMAGE",
+     "type": "IMAGE",
+     "links": [
+      21
+     ],
+     "slot_index": 0
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "ImageCompositeMasked"
+   },
+   "widgets_values": [
+    0,
+    0,
+    false
+   ],
+   "title": "Recoller uniquement la zone (le reste reste intact)"
+  },
+  {
+   "id": 15,
+   "type": "SaveImage",
+   "pos": [
+    1860,
+    40
+   ],
+   "size": [
+    420,
+    640
+   ],
+   "flags": {},
+   "order": 15,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "images",
+     "type": "IMAGE",
+     "link": 21
+    }
+   ],
+   "outputs": [],
+   "properties": {
+    "Node name for S&R": "SaveImage"
+   },
+   "widgets_values": [
+    "claudio/zimage-retouche"
+   ]
+  }
+ ],
+ "links": [
+  [
+   1,
+   1,
+   0,
+   4,
+   0,
+   "MODEL"
+  ],
+  [
+   2,
+   4,
+   0,
+   12,
+   0,
+   "MODEL"
+  ],
+  [
+   3,
+   5,
+   1,
+   6,
+   0,
+   "MASK"
+  ],
+  [
+   4,
+   6,
+   0,
+   7,
+   0,
+   "MASK"
+  ],
+  [
+   5,
+   7,
+   0,
+   8,
+   0,
+   "IMAGE"
+  ],
+  [
+   6,
+   2,
+   0,
+   9,
+   0,
+   "CLIP"
+  ],
+  [
+   7,
+   2,
+   0,
+   10,
+   0,
+   "CLIP"
+  ],
+  [
+   8,
+   9,
+   0,
+   11,
+   0,
+   "CONDITIONING"
+  ],
+  [
+   9,
+   10,
+   0,
+   11,
+   1,
+   "CONDITIONING"
+  ],
+  [
+   10,
+   3,
+   0,
+   11,
+   2,
+   "VAE"
+  ],
+  [
+   11,
+   5,
+   0,
+   11,
+   3,
+   "IMAGE"
+  ],
+  [
+   12,
+   6,
+   0,
+   11,
+   4,
+   "MASK"
+  ],
+  [
+   13,
+   11,
+   0,
+   12,
+   1,
+   "CONDITIONING"
+  ],
+  [
+   14,
+   11,
+   1,
+   12,
+   2,
+   "CONDITIONING"
+  ],
+  [
+   15,
+   11,
+   2,
+   12,
+   3,
+   "LATENT"
+  ],
+  [
+   16,
+   12,
+   0,
+   13,
+   0,
+   "LATENT"
+  ],
+  [
+   17,
+   3,
+   0,
+   13,
+   1,
+   "VAE"
+  ],
+  [
+   18,
+   5,
+   0,
+   14,
+   0,
+   "IMAGE"
+  ],
+  [
+   19,
+   13,
+   0,
+   14,
+   1,
+   "IMAGE"
+  ],
+  [
+   20,
+   6,
+   0,
+   14,
+   2,
+   "MASK"
+  ],
+  [
+   21,
+   14,
+   0,
+   15,
+   0,
+   "IMAGE"
+  ]
+ ],
+ "groups": [
+  {
+   "title": "Modèle",
+   "bounding": [
+    -10,
+    -20,
+    370,
+    560
+   ],
+   "color": "#3f789e"
+  },
+  {
+   "title": "Image et masque",
+   "bounding": [
+    370,
+    -20,
+    770,
+    620
+   ],
+   "color": "#8A8"
+  },
+  {
+   "title": "Prompts",
+   "bounding": [
+    -10,
+    540,
+    590,
+    420
+   ],
+   "color": "#3f789e"
+  },
+  {
+   "title": "Régénération et recollage",
+   "bounding": [
+    1150,
+    -20,
+    1140,
+    720
+   ],
+   "color": "#a1309b"
+  }
+ ],
+ "config": {},
+ "extra": {
+  "ds": {
+   "scale": 0.55,
+   "offset": [
+    60,
+    80
+   ]
+  }
+ },
+ "version": 0.4
+}
