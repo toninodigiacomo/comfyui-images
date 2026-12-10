@@ -1,5 +1,5 @@
 |     |     |     |     |
 | --- | --- | --- | --- |
 | krea2-personnage-gguf | krea2-personnage-gguf | krea2-personnage-gguf | klein-scene-reference |
-|  |  | <img src="./klein-scene-reference/image_0003/final_0003_.png" alt="alt text" width="208" height="312"> | <img src="./klein-scene-reference/image_0004/final_0004_.png" alt="alt text" width="208" height="312"> |
-| [IMAGE_0001](./klein-scene-reference/image_0001/) | [IMAGE_0002](./klein-scene-reference/image_0002/) | [IMAGE_0003](./klein-scene-reference/image_0003/) | [IMAGE_0004](./klein-scene-reference/image_0004/) |
+|  |  | <img src="./krea2-personnage-gguf/image_0003/final_0003_.png" alt="alt text" width="208" height="312"> | <img src="./klein-scene-reference/image_0004/final_0004_.png" alt="alt text" width="208" height="312"> |
+| [IMAGE_0001](./krea2-personnage-gguf/image_0001/) | [IMAGE_0002](./krea2-personnage-gguf/image_0002/) | [IMAGE_0003](./krea2-personnage-gguf/image_0003/) | [IMAGE_0004](./klein-scene-reference/image_0004/) |
