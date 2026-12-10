@@ -77,7 +77,7 @@ sudo docker restart tonino-8203-comfyui
 Les dépendances des extensions s'installent automatiquement au démarrage ([entrypoint] Dépendances : … dans les journaux).
   
 # Étape A – Décor de référence (Krea 2)
-Le décor se génère une fois, vide, puis sert d'image 1 à toutes les scènes. 
+Le décor se génère <ins>une fois</ins>, vide, puis sert d'image 1 à toutes les scènes.  
 **Workflow :** `krea2-personnage-gguf.json`
 1.  Coller le prompt du décor dans le **bloc 1"" et vider le ""bloc 2"".
 2.  Désactiver le **LoRA Bre4st** (sélection du nœud, Ctrl+B).
