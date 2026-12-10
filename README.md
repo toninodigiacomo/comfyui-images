@@ -95,7 +95,7 @@ Warm honey-toned wooden floor with a cream Berber rug with a subtle diamond patt
 Warm golden evening light, cozy and luxurious atmosphere, shot at eye level with a 35mm lens, vertical framing, realistic textures, interior design photography.
 ```
   
-Exemple : [DÉCOR](./images/fond_00001_.png)
+Exemple : [DÉCOR](./images/krea2_giulia_x2_00001_.png)
   
 <ins>Règles pour un bon décor :</ins> toujours écrire **« empty, nobody in the scene »"", décrire l'emplacement de chaque meuble (gauche, droite, centre) et garder un sol dégagé devant l'élément avec lequel le personnage interagira.
   
@@ -115,13 +115,18 @@ She has long curly red hair cascading down her back and shoulders, smooth fair s
 #### Bloc 2 – vue de face → image 2
 ```txt
 Full body shot from head to toe, she stands facing the camera in a relaxed neutral pose, arms slightly away from her body, hands open and relaxed, feet visible on the floor, soft natural smile, looking straight at the camera.
-She wears a simple fitted black bodysuit and is barefoot.
+She is topless and wears a black lace string bikini brief and is barefoot.
 Plain light grey seamless studio backdrop, even soft frontal lighting, no harsh shadows, sharp focus on the face, realistic skin texture, professional reference photograph.
 ```
   
+Exemple : [IMAGE 2](./images/fond_00002_.png)
+
 #### Bloc 2 – vue de 3/4 dos → image 3
 ```txt
 Full body shot from head to toe, three-quarter rear view: she stands with her back three-quarters to the camera, her body turned to the left so that her silhouette is seen in profile, the full volume of her very large bust clearly visible from the side, looking back over her shoulder at the camera with a soft natural smile.
 Arms relaxed along her body, hands open, feet visible on the floor, barefoot.
-She wears a simple plain black bra and briefs without lace or pattern. Plain light grey seamless studio backdrop, even soft lighting, no harsh shadows, sharp focus on the face, realistic skin texture, professional reference photograph.
+She is topless and wears a black lace string bikini brief and is barefoot.
+Plain light grey seamless studio backdrop, even soft lighting, no harsh shadows, sharp focus on the face, realistic skin texture, professional reference photograph.
 ```
+  
+Exemple : [IMAGE 3](./images/fond_00003_.png)
