@@ -270,7 +270,7 @@ Les proportions très exagérées d'un rendu 3D sont souvent « corrigées » ve
 - Nettoyage Docker : uniquement docker image prune -f et docker builder prune -f ; jamais --remove-orphans, system prune, -a ni --volumes.
 - Vider les dossiers d'images : input/ (onglet Importés) et output/ (onglet Générés) sur le serveur, en gardant les références.
   
-# Netoyage
+# Nettoyage
 1. Voir ce qui va être supprimé
 ```bash
 C=/mnt/md0/docker/claudio/data/comfyui
