@@ -49,6 +49,23 @@ sudo -u '#1000' curl -fL -C - -o "$M/vae/flux2-vae.safetensors" \
   "https://huggingface.co/Comfy-Org/flux2-dev/resolve/main/split_files/vae/flux2-vae.safetensors"
 ```
   
+# Chroma1-HD (références du personnage, négatif actif)
+Chroma1-HD est un modèle texte-vers-image de 8,9 milliards de paramètres (base FLUX.1-schnell, licence Apache 2.0), non censuré et pris en charge nativement par ComfyUI.  
+Il réutilise l'encodeur **T5-XXL** et le **VAE** de Flux : à télécharger que s'ils manquent. 
+**Workflow :** `chroma-personnage.json` (26 étapes, CFG 3,5, euler / beta, shift 1, sortie claudio/chroma/).
+```bash
+ls "$M/text_encoders" "$M/clip" "$M/vae" 2>/dev/null | grep -iE "t5xxl|^ae"
+sudo -u '#1000' curl -fL -C - -o "$M/diffusion_models/Chroma1-HD-fp8mixed.safetensors" \
+  "https://huggingface.co/Comfy-Org/Chroma1-HD_repackaged/resolve/main/split_files/diffusion_models/Chroma1-HD-fp8mixed.safetensors"
+# seulement s'ils manquent :
+sudo -u '#1000' curl -fL -C - -o "$M/text_encoders/t5xxl_fp8_e4m3fn_scaled.safetensors" \
+  "https://huggingface.co/comfyanonymous/flux_text_encoders/resolve/main/t5xxl_fp8_e4m3fn_scaled.safetensors"
+sudo -u '#1000' curl -fL -C - -o "$M/vae/ae.safetensors" \
+  "https://huggingface.co/Comfy-Org/Lumina_Image_2.0_Repackaged/resolve/main/split_files/vae/ae.safetensors"
+```
+Aucune extension nécessaire : toucher **R** dans ComfyUI après le téléchargement.  
+Le négatif de ce workflow est réellement appliqué (CFG 3,5) ; sa ligne sur l'âge (child, teen, young girl, underage, childlike face…) ne doit jamais être retirée.
+  
 ## [LoRA](./informations#lora)
 | Fichier | Modèle | Force | Source |
 | --- | --- | --- | --- |
