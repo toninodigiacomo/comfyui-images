@@ -269,3 +269,37 @@ Les proportions très exagérées d'un rendu 3D sont souvent « corrigées » ve
 - ComfyUI n'a pas d'authentification : pas d'exposition publique via NPM sans liste d'accès ou VPN.
 - Nettoyage Docker : uniquement docker image prune -f et docker builder prune -f ; jamais --remove-orphans, system prune, -a ni --volumes.
 - Vider les dossiers d'images : input/ (onglet Importés) et output/ (onglet Générés) sur le serveur, en gardant les références.
+  
+# Netoyage
+1. Voir ce qui va être supprimé
+```bash
+C=/mnt/md0/docker/claudio/data/comfyui
+sudo du -sh "$C/output" "$C/input" "$C/temp" 2>/dev/null
+sudo find "$C/input" -type f ! -name 'ref_*' | head -50
+```
+  
+2. Vider les images générées (onglet « Générés »)
+```bash
+sudo find "$C/output" -mindepth 1 -delete
+```
+  
+3. Vider les images importées et les masques (onglet « Importés »), sauf les ref_*
+```bash
+sudo rm -rf "$C/input/clipspace"
+sudo find "$C/input" -type f ! -name 'ref_*' -delete
+sudo find "$C/input" -mindepth 1 -type d -empty -delete
+```
+  
+4. Vider les fichiers temporaires (aperçus)
+```bash
+sudo find "$C/temp" -mindepth 1 -delete 2>/dev/null
+```
+  
+5. Vider l'historique et la file d'attente de ComfyUI
+ComfyUI n'est pas publié sur l'hôte, donc on l'appelle par son IP Docker :
+```bash
+curl -s -X POST http://172.18.0.203:8188/history -H 'Content-Type: application/json' -d '{"clear":true}'
+curl -s -X POST http://172.18.0.203:8188/queue   -H 'Content-Type: application/json' -d '{"clear":true}'
+```
+  
+Recharger ensuite la page ComfyUI (F5). Les onglets **Générés** et **Importés** sont vides, sauf tes références.
