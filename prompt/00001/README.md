@@ -9,3 +9,4 @@
 | 7 | [krea2-personnage-gguf](res/krea2-personnage-gguf_007.json) |  | <img src="./res/image_00007.png" width="178" height="312"> |
 | 8 | [klein-echange-tete](res/klein-echange-tete_008.json) | <img src="./res/image_00006.png" width="208" height="312"> <img src="./res/image_00007.png" width="178" height="312"> | <img src="./res/image_00008.png" width="178" height="312"> |
 | 9 | [krea2-personnage-gguf](res/krea2-personnage-gguf_009.json) |  | <img src="./res/image_00009.png" width="178" height="312"> |
+| 10 | [klein-echange-tete](res/klein-echange-tete_010.json) | <img src="./res/image_00004.png" width="208" height="312"> <img src="./res/image_00009.png" width="178" height="312"> | <img src="./res/image_00010.png" width="178" height="312"> |
