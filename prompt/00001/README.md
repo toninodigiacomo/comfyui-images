@@ -12,4 +12,4 @@
 | 10 | [klein-echange-tete](res/klein-echange-tete_010.json) | <img src="./res/image_00004.png" width="208" height="312"> <img src="./res/image_00009.png" width="178" height="312"> | <img src="./res/image_00010.png" width="178" height="312"> |
 | 11 | [klein-retouche](res/klein-retouche_011.json) | <img src="./res/image_00010.png" width="178" height="312"> | <img src="./res/image_00011.png" width="178" height="312"> |
 | 12 | [krea2-personnage-gguf](res/krea2-personnage-gguf_012.json) |  | <img src="./res/image_00012.png" width="208" height="312"> |
-| 13 | [klein-scene-reference](res/klein-scene-reference_013.json) | <img src="./res/image_00011.png" width="178" height="312"> | <img src="./res/final_00001.png" width="208" height="312"> |
+| 13 | [klein-scene-reference](res/klein-scene-reference_013.json) | <img src="./res/image_00008.png" width="178" height="312"> <img src="./res/image_00010.png" width="178" height="312"> <img src="./res/image_00012.png" width="178" height="312"> | <img src="./res/final_00001.png" width="208" height="312"> |
