@@ -2,4 +2,4 @@
 | :---: | :---: | :---: | :---: | :---: |
 | 1 | [klein-retouche](prompt/00001/res/klein-retouche_#001.json) | <img src="./res/reference.png" width="208" height="312"> | <img src="./res/image_00001.png" width="208" height="312"> | Transformation de manga en personnage réèl |
 | 2 | [klein-retouche](prompt/00001/res/klein-retouche_#002.json) | <img src="./res/image_00001.png" width="208" height="312"> | <img src="./res/image_00002.png" width="192" height="336"> | Affinage du menton |
-| 3 | [klein-retouche](prompt/00001/res/klein-retouche_#003.json) | <img src="./res/image_00002.png" width="208" height="312"> | <img src="./res/image_00003.png" width="192" height="336"> | Génération du visage de profil |
+| 3 | [klein-retouche](./res/klein-retouche_#003.json) | <img src="./res/image_00002.png" width="208" height="312"> | <img src="./res/image_00003.png" width="192" height="336"> | Génération du visage de profil |
