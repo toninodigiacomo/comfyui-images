@@ -777,11 +777,11 @@
         "Node name for S&R": "LoadImage"
       },
       "widgets_values": [
-        "final_00090_.png",
+        "barefoot-girl-posing-sand-beach-background-sea-cloudy-sky-wears-white-sleeveless-jeans-shorts-woman-looks-109883077.webp",
         "image"
       ],
       "widgets_values_named": {
-        "image": "final_00090_.png",
+        "image": "barefoot-girl-posing-sand-beach-background-sea-cloudy-sky-wears-white-sleeveless-jeans-shorts-woman-looks-109883077.webp",
         "upload": "image"
       },
       "color": "#332",
@@ -862,7 +862,7 @@
       ],
       "flags": {},
       "order": 23,
-      "mode": 4,
+      "mode": 0,
       "inputs": [
         {
           "name": "POSE_KEYPOINT",
@@ -914,7 +914,7 @@
         "poses",
         "loop extend",
         99,
-        "{\"people\":[{\"pose_keypoints_2d\":[223.26954418514026,160.2216824184133,1,244.17782384239393,210.96099400371608,1,263.4210394510463,217.75271715971104,1,261.1571317323813,298.121441172318,1,250.96954699838886,385.28188834091986,1,224.93460823374153,216.62076330037854,1,221.5387466557441,342.2676416862852,1,194.37185403176426,445.27544288554196,1,269.0808087477087,396.6014269342448,1,249.83759313905637,546.0193363661338,1,256.62931629505135,710.152645969345,1,218.1428850777466,393.2055653562473,1,204.55943876575668,551.6791056627962,1,220.4067927964116,715.8124152660075,1,201.64703435586313,140.2861477980024,1,223.89321436578643,138.3683995852167,1,191.18193894710384,153.75420760803263,1,258.75592635149155,148.39386014640195,1]}],\"animals\":[],\"canvas_width\":512,\"canvas_height\":768}"
+        "{\"people\":[{\"pose_keypoints_2d\":[294.56412444008214,215.7787407238318,1,282.9850267379679,270,1,245.98039215686276,272,1,228.98146167557934,340,1,228.97647058823532,407,1,328.9889483065954,275,1,334.99358288770054,336,1,322.0035650623885,388,1,262.9864527629233,394,1,282.9750445632798,505,1,299.9696969696969,612,1,307.98645276292336,400,1,292.9960784313725,497,1,278.0028520499109,614,1,283.29855463505106,206.90440986414328,1,306.0766612267173,209.3770074209346,1,271.6868931081625,214.70354321269468,1,318.66758089274526,217.45220493207162,1]}],\"animals\":[],\"canvas_width\":512,\"canvas_height\":768}"
       ],
       "widgets_values_named": {
         "show_body": true,
@@ -931,7 +931,7 @@
         "scalelist_behavior": "poses",
         "match_scalelist_method": "loop extend",
         "only_scale_pose_index": 99,
-        "POSE_JSON": "{\"people\":[{\"pose_keypoints_2d\":[223.26954418514026,160.2216824184133,1,244.17782384239393,210.96099400371608,1,263.4210394510463,217.75271715971104,1,261.1571317323813,298.121441172318,1,250.96954699838886,385.28188834091986,1,224.93460823374153,216.62076330037854,1,221.5387466557441,342.2676416862852,1,194.37185403176426,445.27544288554196,1,269.0808087477087,396.6014269342448,1,249.83759313905637,546.0193363661338,1,256.62931629505135,710.152645969345,1,218.1428850777466,393.2055653562473,1,204.55943876575668,551.6791056627962,1,220.4067927964116,715.8124152660075,1,201.64703435586313,140.2861477980024,1,223.89321436578643,138.3683995852167,1,191.18193894710384,153.75420760803263,1,258.75592635149155,148.39386014640195,1]}],\"animals\":[],\"canvas_width\":512,\"canvas_height\":768}"
+        "POSE_JSON": "{\"people\":[{\"pose_keypoints_2d\":[294.56412444008214,215.7787407238318,1,282.9850267379679,270,1,245.98039215686276,272,1,228.98146167557934,340,1,228.97647058823532,407,1,328.9889483065954,275,1,334.99358288770054,336,1,322.0035650623885,388,1,262.9864527629233,394,1,282.9750445632798,505,1,299.9696969696969,612,1,307.98645276292336,400,1,292.9960784313725,497,1,278.0028520499109,614,1,283.29855463505106,206.90440986414328,1,306.0766612267173,209.3770074209346,1,271.6868931081625,214.70354321269468,1,318.66758089274526,217.45220493207162,1]}],\"animals\":[],\"canvas_width\":512,\"canvas_height\":768}"
       },
       "color": "#332",
       "bgcolor": "#553"
@@ -940,8 +940,8 @@
       "id": 66,
       "type": "ImageBlend",
       "pos": [
-        -1794.124317797181,
-        86.30739622196963
+        -1776.4823750007433,
+        102.40352028614551
       ],
       "size": [
         280,
@@ -949,7 +949,7 @@
       ],
       "flags": {},
       "order": 28,
-      "mode": 4,
+      "mode": 0,
       "inputs": [
         {
           "name": "image1",
@@ -1001,7 +1001,7 @@
       ],
       "flags": {},
       "order": 31,
-      "mode": 4,
+      "mode": 0,
       "inputs": [
         {
           "name": "images",
@@ -1016,12 +1016,14 @@
           "links": null
         }
       ],
-      "title": "APERÇU DU GUIDE (vérifie taille et position)",
+      "title": "Image 4 : APERÇU DU GUIDE (vérifie taille et position)",
       "properties": {
         "cnr_id": "comfy-core",
         "ver": "0.47.0",
         "Node name for S&R": "PreviewImage"
-      }
+      },
+      "widgets_values": [],
+      "widgets_values_named": {}
     },
     {
       "id": 68,
@@ -1036,7 +1038,7 @@
       ],
       "flags": {},
       "order": 32,
-      "mode": 4,
+      "mode": 0,
       "inputs": [
         {
           "name": "pixels",
@@ -1186,10 +1188,10 @@
         "Node name for S&R": "PrimitiveStringMultiline"
       },
       "widgets_values": [
-        "Place the woman from image 2 on the beach from image 1. \nShe is a 30 year old adult woman: keep her face, layered chin-length brown bob with bangs, green-hazel eyes, freckles and skin tone exactly as in image 2, and her body proportions exactly as in images 2 and 3. \nShe wears a white string bikini. \nHer pose, her position in the frame and her size exactly match the colored stick-figure skeleton drawn in image 4; the skeleton lines themselves must not appear in the result. \nShe stands barefoot on the white sand near the water's edge, one hand brushing her hair back, smiling softly at the camera, her hair slightly moved by the breeze. \nMatch the warm late afternoon golden light and the camera perspective of image 1, with a soft shadow on the sand and a natural sun-kissed glow on her skin. Keep the beach exactly as in image 1."
+        "Place the woman from image 2 on the beach from image 1. \nShe is a late twenty old woman: keep her face, layered chin-length brown bob with bangs, green-hazel eyes, freckles and skin tone exactly as in image 2, and her body proportions exactly as in images 2 and 3. \nShe wears a white lace string bikini.\nHer pose, her position in the frame and her size exactly match the colored stick-figure skeleton drawn in image 4; the skeleton lines themselves must not appear in the result. \nShe stands barefoot on the white sand near the water's edge, looking softly at the camera, her hair slightly moved by the breeze. \nMatch the warm late afternoon golden light and the camera perspective of image 1, with a soft shadow on the sand and a natural sun-kissed glow on her skin. Keep the beach exactly as in image 1."
       ],
       "widgets_values_named": {
-        "value": "Place the woman from image 2 on the beach from image 1. \nShe is a 30 year old adult woman: keep her face, layered chin-length brown bob with bangs, green-hazel eyes, freckles and skin tone exactly as in image 2, and her body proportions exactly as in images 2 and 3. \nShe wears a white string bikini. \nHer pose, her position in the frame and her size exactly match the colored stick-figure skeleton drawn in image 4; the skeleton lines themselves must not appear in the result. \nShe stands barefoot on the white sand near the water's edge, one hand brushing her hair back, smiling softly at the camera, her hair slightly moved by the breeze. \nMatch the warm late afternoon golden light and the camera perspective of image 1, with a soft shadow on the sand and a natural sun-kissed glow on her skin. Keep the beach exactly as in image 1."
+        "value": "Place the woman from image 2 on the beach from image 1. \nShe is a late twenty old woman: keep her face, layered chin-length brown bob with bangs, green-hazel eyes, freckles and skin tone exactly as in image 2, and her body proportions exactly as in images 2 and 3. \nShe wears a white lace string bikini.\nHer pose, her position in the frame and her size exactly match the colored stick-figure skeleton drawn in image 4; the skeleton lines themselves must not appear in the result. \nShe stands barefoot on the white sand near the water's edge, looking softly at the camera, her hair slightly moved by the breeze. \nMatch the warm late afternoon golden light and the camera perspective of image 1, with a soft shadow on the sand and a natural sun-kissed glow on her skin. Keep the beach exactly as in image 1."
       },
       "color": "#332",
       "bgcolor": "#553"
@@ -1491,11 +1493,11 @@
         "Node name for S&R": "RandomNoise"
       },
       "widgets_values": [
-        788690411487557,
+        1061056465196446,
         "randomize"
       ],
       "widgets_values_named": {
-        "noise_seed": 788690411487557,
+        "noise_seed": 1061056465196446,
         "control_after_generate": "randomize"
       },
       "color": "#332",
@@ -1647,12 +1649,12 @@
       "widgets_values": [
         1024,
         1024,
-        1
+        4
       ],
       "widgets_values_named": {
         "width": 1024,
         "height": 1024,
-        "batch_size": 1
+        "batch_size": 4
       }
     },
     {
@@ -1821,12 +1823,12 @@
       "id": 37,
       "type": "SaveImage",
       "pos": [
-        2972.0549763369772,
-        792.685233530634
+        2740.465587045164,
+        707.3628269494392
       ],
       "size": [
-        400,
-        620
+        2391.983686039168,
+        1084.443582691012
       ],
       "flags": {},
       "order": 41,
@@ -2171,8 +2173,8 @@
       "id": 47,
       "type": "SaveImage",
       "pos": [
-        3431.5646750151745,
-        643.3106849295785
+        2214.027393679294,
+        715.0899350322728
       ],
       "size": [
         400,
@@ -2212,8 +2214,8 @@
       "id": 74,
       "type": "UpscaleModelLoader",
       "pos": [
-        2542.4257941043443,
-        1573.4025494467733
+        2457.10338752315,
+        1998.660341100131
       ],
       "size": [
         320,
@@ -2221,7 +2223,7 @@
       ],
       "flags": {},
       "order": 11,
-      "mode": 0,
+      "mode": 4,
       "inputs": [],
       "outputs": [
         {
@@ -2249,8 +2251,8 @@
       "id": 75,
       "type": "ImageUpscaleWithModel",
       "pos": [
-        2888.3405935639594,
-        1572.709943662695
+        2803.018186982765,
+        1997.9677353160528
       ],
       "size": [
         285.5750030517578,
@@ -2258,7 +2260,7 @@
       ],
       "flags": {},
       "order": 43,
-      "mode": 0,
+      "mode": 4,
       "inputs": [
         {
           "name": "upscale_model",
@@ -2291,8 +2293,8 @@
       "id": 76,
       "type": "ImageScaleBy",
       "pos": [
-        3195.1994683156227,
-        1571.1927071687223
+        3109.8770617344285,
+        1996.4504988220801
       ],
       "size": [
         261.3999938964844,
@@ -2300,7 +2302,7 @@
       ],
       "flags": {},
       "order": 46,
-      "mode": 0,
+      "mode": 4,
       "inputs": [
         {
           "name": "image",
@@ -2336,8 +2338,8 @@
       "id": 77,
       "type": "SaveImage",
       "pos": [
-        3479.8392114621047,
-        1569.9801577911849
+        3394.5168048809105,
+        1995.2379494445427
       ],
       "size": [
         420,
@@ -2345,7 +2347,7 @@
       ],
       "flags": {},
       "order": 49,
-      "mode": 0,
+      "mode": 4,
       "inputs": [
         {
           "name": "images",
@@ -2823,14 +2825,6 @@
       "IMAGE"
     ],
     [
-      31,
-      61,
-      1,
-      71,
-      0,
-      "POSE_KEYPOINT"
-    ],
-    [
       8,
       2,
       0,
@@ -2845,22 +2839,6 @@
       21,
       0,
       "STRING"
-    ],
-    [
-      19,
-      14,
-      0,
-      32,
-      0,
-      "INT"
-    ],
-    [
-      20,
-      14,
-      1,
-      32,
-      1,
-      "INT"
     ],
     [
       53,
@@ -2909,6 +2887,30 @@
       75,
       1,
       "IMAGE"
+    ],
+    [
+      31,
+      61,
+      1,
+      71,
+      0,
+      "POSE_KEYPOINT"
+    ],
+    [
+      19,
+      14,
+      0,
+      32,
+      0,
+      "INT"
+    ],
+    [
+      20,
+      14,
+      1,
+      32,
+      1,
+      "INT"
     ]
   ],
   "groups": [
@@ -2964,8 +2966,8 @@
       "id": 5,
       "title": "Agrandissement ×2",
       "bounding": [
-        2525.177449646648,
-        1495.0516219268125,
+        2439.8550430654536,
+        1920.3094135801703,
         1396.054751613919,
         394.2578627310045
       ],
@@ -2976,10 +2978,10 @@
   "config": {},
   "extra": {
     "ds": {
-      "scale": 0.1617435487182047,
+      "scale": 0.5133948099433802,
       "offset": [
-        5967.67218782257,
-        2739.668880346512
+        -2471.27906454766,
+        -129.10889147998105
       ]
     },
     "frontendVersion": "1.60.3"
