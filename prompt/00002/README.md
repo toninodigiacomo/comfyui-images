@@ -8,4 +8,4 @@
 | 6 | [klein-retouche](res/klein-retouche_006.json) | <img src="./res/image_00005.png" height="264"> | <img src="./res/image_00006.png" height="264"> |
 | 7 | [klein-retouche](res/klein-retouche_007.json) | <img src="./res/image_00002.png" height="264"> | <img src="./res/image_00007.png" height="264"> |
 | 8 |  |  | <img src="./res/image_00008.png" height="264"> |
-| 9 | [echange_tete]](res/echange_tete_009.json) | <img src="./res/image_00007.png" height="264"> <img src="./res/image_00008.png" height="264"> | <img src="./res/image_00009.png" height="264"> |
+| 9 | [echange_tete](res/echange_tete_009.json) | <img src="./res/image_00007.png" height="264"> <img src="./res/image_00008.png" height="264"> | <img src="./res/image_00009.png" height="264"> |
