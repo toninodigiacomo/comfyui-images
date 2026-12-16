@@ -6,3 +6,4 @@
 | 4 | [klein-retouche](res/klein-retouche_004.json) | <img src="./res/image_00003.png" height="264"> | <img src="./res/image_00004.png" height="264"> |
 | 5 | [klein-retouche](res/klein-retouche_005.json) | <img src="./res/image_00003.png" height="264"> | <img src="./res/image_00005.png" height="264"> |
 | 6 | [klein-retouche](res/klein-retouche_006.json) | <img src="./res/image_00005.png" height="264"> | <img src="./res/image_00006.png" height="264"> |
+| 7 | [klein-retouche](res/klein-retouche_007.json) | <img src="./res/image_00002.png" height="264"> | <img src="./res/image_00007.png" height="264"> |
