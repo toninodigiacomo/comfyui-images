@@ -838,8 +838,7 @@
           "type": "IMAGE",
           "slot_index": 0,
           "links": [
-            27,
-            38
+            27
           ]
         }
       ],
@@ -853,8 +852,8 @@
       "id": 37,
       "type": "SaveImage",
       "pos": [
-        2213.6668962163176,
-        853.9970013501901
+        2190.3416510953393,
+        881.5632001295244
       ],
       "size": [
         1220,
@@ -894,8 +893,8 @@
       "id": 38,
       "type": "PreviewImage",
       "pos": [
-        3474.47495185989,
-        681.4694032465474
+        3455.3906603972746,
+        711.1560788550628
       ],
       "size": [
         400,
@@ -1014,47 +1013,6 @@
       },
       "color": "#232",
       "bgcolor": "#353"
-    },
-    {
-      "id": 43,
-      "type": "SaveImage",
-      "pos": [
-        2218.6668962163176,
-        858.9970013501901
-      ],
-      "size": [
-        1220,
-        870
-      ],
-      "flags": {},
-      "order": 22,
-      "mode": 0,
-      "inputs": [
-        {
-          "name": "images",
-          "type": "IMAGE",
-          "link": 38
-        }
-      ],
-      "outputs": [
-        {
-          "name": "images",
-          "type": "IMAGE",
-          "links": []
-        }
-      ],
-      "title": "Résultat",
-      "properties": {
-        "cnr_id": "comfy-core",
-        "ver": "0.47.0",
-        "Node name for S&R": "SaveImage"
-      },
-      "widgets_values": [
-        "claudio/retouche/klein"
-      ],
-      "widgets_values_named": {
-        "filename_prefix": "claudio/retouche/klein"
-      }
     }
   ],
   "links": [
@@ -1267,14 +1225,6 @@
       "STRING"
     ],
     [
-      38,
-      36,
-      0,
-      43,
-      0,
-      "IMAGE"
-    ],
-    [
       13,
       14,
       0,
@@ -1295,10 +1245,10 @@
   "config": {},
   "extra": {
     "ds": {
-      "scale": 1.1119893688780629,
+      "scale": 0.47159204299670904,
       "offset": [
-        -1316.3389138860364,
-        -447.98477968240553
+        1229.7765293961072,
+        404.3201956504368
       ]
     },
     "frontendVersion": "1.60.3"
