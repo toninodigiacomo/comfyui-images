@@ -163,11 +163,11 @@
         "Node name for S&R": "LoadImage"
       },
       "widgets_values": [
-        "klein_00330_.png",
+        "image_00005.png",
         "image"
       ],
       "widgets_values_named": {
-        "image": "klein_00330_.png",
+        "image": "image_00005.png",
         "upload": "image"
       },
       "color": "#223",
@@ -526,11 +526,11 @@
         "Node name for S&R": "RandomNoise"
       },
       "widgets_values": [
-        561652879348066,
+        129462991135713,
         "randomize"
       ],
       "widgets_values_named": {
-        "noise_seed": 561652879348066,
+        "noise_seed": 129462991135713,
         "control_after_generate": "randomize"
       },
       "color": "#332",
@@ -959,10 +959,10 @@
         "Node name for S&R": "PrimitiveStringMultiline"
       },
       "widgets_values": [
-        "Show the same woman's head and shoulders in strict side profile, facing left, a head and shoulders portrait. \nKeep exactly the same face features seen from the side: same defined cheekbone and jawline, same nose and lips, same eye makeup, the same platinum blonde bob with bangs seen from the side, same freckles and skin tone. \nPlain light grey seamless backdrop, even soft lighting."
+        "Make the freckles lighter, finer and less dense, matching a natural light dusting across her nose and cheeks. \nGive her a fresh, rested look: smooth healthy skin, no dark circles or puffiness under her eyes, a slightly more defined jawline. \nShe remains the same 30 year old adult woman: same face shape, eyes, nose, lips, hair with bangs, expression, framing and lighting. \nChange nothing else."
       ],
       "widgets_values_named": {
-        "value": "Show the same woman's head and shoulders in strict side profile, facing left, a head and shoulders portrait. \nKeep exactly the same face features seen from the side: same defined cheekbone and jawline, same nose and lips, same eye makeup, the same platinum blonde bob with bangs seen from the side, same freckles and skin tone. \nPlain light grey seamless backdrop, even soft lighting."
+        "value": "Make the freckles lighter, finer and less dense, matching a natural light dusting across her nose and cheeks. \nGive her a fresh, rested look: smooth healthy skin, no dark circles or puffiness under her eyes, a slightly more defined jawline. \nShe remains the same 30 year old adult woman: same face shape, eyes, nose, lips, hair with bangs, expression, framing and lighting. \nChange nothing else."
       },
       "color": "#332",
       "bgcolor": "#553"
@@ -1295,10 +1295,10 @@
   "config": {},
   "extra": {
     "ds": {
-      "scale": 1.083171031223544,
+      "scale": 1.1119893688780629,
       "offset": [
-        -2155.828592225275,
-        -626.9550782153742
+        -1316.3389138860364,
+        -447.98477968240553
       ]
     },
     "frontendVersion": "1.60.3"
