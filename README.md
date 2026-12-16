@@ -289,24 +289,24 @@ Les proportions très exagérées d'un rendu 3D sont souvent « corrigées » ve
   
 # Nettoyage
 ```bash
-echo 1. Voir ce qui va être supprimé
+echo "1. Voir ce qui va être supprimé."
 C=/mnt/md0/docker/claudio/data/comfyui
 sudo du -sh "$C/output" "$C/input" "$C/temp" 2>/dev/null
 sudo find "$C/input" -type f ! -name 'ref_*' | head -50
 
-echo 2. Vider les images générées (onglet « Générés »)
+echo "2. Vider les images générées (onglet « Générés »)."
 sudo find "$C/output" -mindepth 1 -delete
 
-echo 3. Vider les images importées et les masques (onglet « Importés »), sauf les ref_*
+echo "3. Vider les images importées et les masques (onglet « Importés »), sauf les ref_*"
 sudo rm -rf "$C/input/clipspace"
 sudo find "$C/input" -type f ! -name 'ref_*' -delete
 sudo find "$C/input" -mindepth 1 -type d -empty -delete
 
-echo 4. Vider les fichiers temporaires (aperçus)
+echo "4. Vider les fichiers temporaires (aperçus)"
 sudo find "$C/temp" -mindepth 1 -delete 2>/dev/null
 
-echo 5. Vider l'historique et la file d'attente de ComfyUI
-echo ComfyUI n'est pas publié sur l'hôte, donc on l'appelle par son IP Docker :
+echo "5. Vider l'historique et la file d'attente de ComfyUI."
+echo "ComfyUI n'est pas publié sur l'hôte, donc on l'appelle par son IP Docker."
 curl -s -X POST http://172.18.0.203:8188/history -H 'Content-Type: application/json' -d '{"clear":true}'
 curl -s -X POST http://172.18.0.203:8188/queue   -H 'Content-Type: application/json' -d '{"clear":true}'
 ```
