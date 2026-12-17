@@ -1,0 +1,1128 @@
+{
+  "id": "0b646270-4b1e-4fe8-93b8-3aa950d9034b",
+  "revision": 0,
+  "last_node_id": 43,
+  "last_link_id": 25,
+  "nodes": [
+    {
+      "id": 1,
+      "type": "UnetLoaderGGUF",
+      "pos": [
+        -182.9170672071548,
+        9.282355314179568
+      ],
+      "size": [
+        340,
+        60
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "slot_index": 0,
+          "links": [
+            1
+          ]
+        }
+      ],
+      "title": "Modèle Krea-R-Turbo (GGUF)",
+      "properties": {
+        "aux_id": "RealRebelAI/ComfyUI-GGUF_KREA-2",
+        "ver": "3b4c20dcfed26d2bdce3cef62c09e92221c47973",
+        "Node name for S&R": "UnetLoaderGGUF"
+      },
+      "widgets_values": [
+        "Krea-R-Turbo-Q5_K_M.gguf"
+      ],
+      "widgets_values_named": {
+        "unet_name": "Krea-R-Turbo-Q5_K_M.gguf"
+      }
+    },
+    {
+      "id": 2,
+      "type": "CLIPLoader",
+      "pos": [
+        -183.46310501627954,
+        111.98128968846902
+      ],
+      "size": [
+        340,
+        106
+      ],
+      "flags": {},
+      "order": 1,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "CLIP",
+          "type": "CLIP",
+          "slot_index": 0,
+          "links": [
+            4,
+            5
+          ]
+        }
+      ],
+      "title": "Encodeur Qwen3-VL 4B",
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.47.0",
+        "Node name for S&R": "CLIPLoader"
+      },
+      "widgets_values": [
+        "qwen3vl_4b_fp8_scaled.safetensors",
+        "krea2",
+        "default"
+      ],
+      "widgets_values_named": {
+        "clip_name": "qwen3vl_4b_fp8_scaled.safetensors",
+        "type": "krea2",
+        "device": "default"
+      }
+    },
+    {
+      "id": 3,
+      "type": "VAELoader",
+      "pos": [
+        -182.37107938775893,
+        260.3432512456878
+      ],
+      "size": [
+        340,
+        58
+      ],
+      "flags": {},
+      "order": 2,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "VAE",
+          "type": "VAE",
+          "slot_index": 0,
+          "links": [
+            13
+          ]
+        }
+      ],
+      "title": "VAE Qwen Image",
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.47.0",
+        "Node name for S&R": "VAELoader"
+      },
+      "widgets_values": [
+        "qwen_image_vae.safetensors"
+      ],
+      "widgets_values_named": {
+        "vae_name": "qwen_image_vae.safetensors"
+      }
+    },
+    {
+      "id": 4,
+      "type": "LoraLoaderModelOnly",
+      "pos": [
+        182.34036185403713,
+        9.2823553141796
+      ],
+      "size": [
+        344.8750061035156,
+        82
+      ],
+      "flags": {},
+      "order": 7,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "slot_index": 0,
+          "links": [
+            2
+          ]
+        }
+      ],
+      "title": "LoRA réalisme (optionnel, Ctrl+B pour activer)",
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.47.0",
+        "Node name for S&R": "LoraLoaderModelOnly"
+      },
+      "widgets_values": [
+        "krea2_realism_lora.safetensors",
+        0.7
+      ],
+      "widgets_values_named": {
+        "lora_name": "krea2_realism_lora.safetensors",
+        "strength_model": 0.7
+      }
+    },
+    {
+      "id": 5,
+      "type": "LoraLoaderModelOnly",
+      "pos": [
+        552.5426487721581,
+        9.875356237628989
+      ],
+      "size": [
+        340,
+        82
+      ],
+      "flags": {},
+      "order": 10,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 2
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "slot_index": 0,
+          "links": [
+            19
+          ]
+        }
+      ],
+      "title": "LoRA Bre4st Implants (0,2)",
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.47.0",
+        "Node name for S&R": "LoraLoaderModelOnly"
+      },
+      "widgets_values": [
+        "krea2_bre4st_implants_v3.safetensors",
+        0.85
+      ],
+      "widgets_values_named": {
+        "lora_name": "krea2_bre4st_implants_v3.safetensors",
+        "strength_model": 0.85
+      }
+    },
+    {
+      "id": 10,
+      "type": "PrimitiveStringMultiline",
+      "pos": [
+        -213.12843737072126,
+        477.49867599080545
+      ],
+      "size": [
+        520,
+        230
+      ],
+      "flags": {},
+      "order": 3,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "STRING",
+          "type": "STRING",
+          "slot_index": 0,
+          "links": [
+            6
+          ]
+        }
+      ],
+      "title": "1. PERSONNAGE (ne pas changer d'une image à l'autre)",
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.47.0",
+        "Node name for S&R": "PrimitiveStringMultiline"
+      },
+      "widgets_values": [
+        "A photograph of a late twenties year old woman, petite, 160 cm (5'3\") tall, with a slim face, a platinum blonde bob with bangs, blue-grey eyes, light freckles on her face, shoulders and chest, fair skin, a petite feminine figure, slim but softly curvy, toned with healthy soft curves, a flat stomach, a defined waist and gently rounded hips and thighs and large round F-cup breast implants, firm and high on her chest."
+      ],
+      "widgets_values_named": {
+        "value": "A photograph of a late twenties year old woman, petite, 160 cm (5'3\") tall, with a slim face, a platinum blonde bob with bangs, blue-grey eyes, light freckles on her face, shoulders and chest, fair skin, a petite feminine figure, slim but softly curvy, toned with healthy soft curves, a flat stomach, a defined waist and gently rounded hips and thighs and large round F-cup breast implants, firm and high on her chest."
+      },
+      "color": "#232",
+      "bgcolor": "#353"
+    },
+    {
+      "id": 11,
+      "type": "PrimitiveStringMultiline",
+      "pos": [
+        -214.59989407926446,
+        752.9659309643331
+      ],
+      "size": [
+        520,
+        200
+      ],
+      "flags": {},
+      "order": 4,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "STRING",
+          "type": "STRING",
+          "slot_index": 0,
+          "links": [
+            7
+          ]
+        }
+      ],
+      "title": "2. SCÈNE (tenue, lieu, pose, lumière)",
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.47.0",
+        "Node name for S&R": "PrimitiveStringMultiline"
+      },
+      "widgets_values": [
+        "Full body shot from head to toe, she stands facing the camera in a relaxed neutral pose as a topless art model, bare breasts, wearing only a black lace string, arms slightly away from her body, hands open and relaxed, barefoot with both feet flat on the floor, head facing the camera directly. \nPlain light grey seamless studio backdrop, even soft frontal lighting, no harsh shadows, realistic skin texture, professional figure drawing reference photograph."
+      ],
+      "widgets_values_named": {
+        "value": "Full body shot from head to toe, she stands facing the camera in a relaxed neutral pose as a topless art model, bare breasts, wearing only a black lace string, arms slightly away from her body, hands open and relaxed, barefoot with both feet flat on the floor, head facing the camera directly. \nPlain light grey seamless studio backdrop, even soft frontal lighting, no harsh shadows, realistic skin texture, professional figure drawing reference photograph."
+      },
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 12,
+      "type": "StringConcatenate",
+      "pos": [
+        352.2380940236183,
+        691.0969812590367
+      ],
+      "size": [
+        300,
+        166
+      ],
+      "flags": {},
+      "order": 9,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "string_a",
+          "type": "STRING",
+          "widget": {
+            "name": "string_a"
+          },
+          "link": 6
+        },
+        {
+          "name": "string_b",
+          "type": "STRING",
+          "widget": {
+            "name": "string_b"
+          },
+          "link": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "STRING",
+          "type": "STRING",
+          "slot_index": 0,
+          "links": [
+            8
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.47.0",
+        "Node name for S&R": "StringConcatenate"
+      },
+      "widgets_values": [
+        "",
+        "",
+        "\n"
+      ],
+      "widgets_values_named": {
+        "string_a": "",
+        "string_b": "",
+        "delimiter": "\n"
+      }
+    },
+    {
+      "id": 13,
+      "type": "CLIPTextEncode",
+      "pos": [
+        695.3047134727323,
+        475.96536626624845
+      ],
+      "size": [
+        400,
+        120
+      ],
+      "flags": {},
+      "order": 11,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "text",
+          "type": "STRING",
+          "widget": {
+            "name": "text"
+          },
+          "link": 8
+        },
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "slot_index": 0,
+          "links": [
+            9
+          ]
+        }
+      ],
+      "title": "Prompt positif",
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.47.0",
+        "Node name for S&R": "CLIPTextEncode"
+      },
+      "widgets_values": [
+        ""
+      ],
+      "widgets_values_named": {
+        "text": ""
+      },
+      "color": "#232",
+      "bgcolor": "#353"
+    },
+    {
+      "id": 14,
+      "type": "CLIPTextEncode",
+      "pos": [
+        693.0047664331,
+        638.3324272642659
+      ],
+      "size": [
+        400,
+        150
+      ],
+      "flags": {},
+      "order": 8,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 5
+        }
+      ],
+      "outputs": [
+        {
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "slot_index": 0,
+          "links": [
+            10
+          ]
+        }
+      ],
+      "title": "Prompt négatif (actif seulement si CFG > 1)",
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.47.0",
+        "Node name for S&R": "CLIPTextEncode"
+      },
+      "widgets_values": [
+        "child, teen, young girl, childlike face, cartoon, illustration, 3d render, deformed hands, extra fingers, extra limbs, text, watermark"
+      ],
+      "widgets_values_named": {
+        "text": "child, teen, young girl, childlike face, cartoon, illustration, 3d render, deformed hands, extra fingers, extra limbs, text, watermark"
+      },
+      "color": "#322",
+      "bgcolor": "#533"
+    },
+    {
+      "id": 20,
+      "type": "EmptyLatentImage",
+      "pos": [
+        740.5370520447084,
+        832.965930964333
+      ],
+      "size": [
+        300,
+        106
+      ],
+      "flags": {},
+      "order": 5,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "slot_index": 0,
+          "links": [
+            11
+          ]
+        }
+      ],
+      "title": "Taille 768×1152",
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.47.0",
+        "Node name for S&R": "EmptyLatentImage"
+      },
+      "widgets_values": [
+        768,
+        1152,
+        4
+      ],
+      "widgets_values_named": {
+        "width": 768,
+        "height": 1152,
+        "batch_size": 4
+      }
+    },
+    {
+      "id": 21,
+      "type": "KSampler",
+      "pos": [
+        1653.7946801401827,
+        39.6982059456195
+      ],
+      "size": [
+        320,
+        262
+      ],
+      "flags": {},
+      "order": 14,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 25
+        },
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "link": 9
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "link": 10
+        },
+        {
+          "name": "latent_image",
+          "type": "LATENT",
+          "link": 11
+        }
+      ],
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "slot_index": 0,
+          "links": [
+            12
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.47.0",
+        "Node name for S&R": "KSampler"
+      },
+      "widgets_values": [
+        499871356192274,
+        "randomize",
+        8,
+        1,
+        "euler",
+        "simple",
+        1
+      ],
+      "widgets_values_named": {
+        "seed": 499871356192274,
+        "control_after_generate": "randomize",
+        "steps": 8,
+        "cfg": 1,
+        "sampler_name": "euler",
+        "scheduler": "simple",
+        "denoise": 1
+      }
+    },
+    {
+      "id": 22,
+      "type": "VAEDecode",
+      "pos": [
+        2023.7611758026003,
+        308.7920095825893
+      ],
+      "size": [
+        200,
+        46
+      ],
+      "flags": {},
+      "order": 15,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "samples",
+          "type": "LATENT",
+          "link": 12
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": 13
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "slot_index": 0,
+          "links": [
+            14,
+            16
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.47.0",
+        "Node name for S&R": "VAEDecode"
+      }
+    },
+    {
+      "id": 23,
+      "type": "SaveImage",
+      "pos": [
+        2281.3552442414125,
+        40.80050078863751
+      ],
+      "size": [
+        420,
+        560
+      ],
+      "flags": {},
+      "order": 16,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 14
+        }
+      ],
+      "outputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "links": null
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.47.0",
+        "Node name for S&R": "SaveImage"
+      },
+      "widgets_values": [
+        "claudio/krea2_giulia"
+      ],
+      "widgets_values_named": {
+        "filename_prefix": "claudio/krea2_giulia"
+      }
+    },
+    {
+      "id": 30,
+      "type": "UpscaleModelLoader",
+      "pos": [
+        1950.214255806744,
+        785.8184984993965
+      ],
+      "size": [
+        320,
+        58
+      ],
+      "flags": {},
+      "order": 6,
+      "mode": 2,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "UPSCALE_MODEL",
+          "type": "UPSCALE_MODEL",
+          "slot_index": 0,
+          "links": [
+            15
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.47.0",
+        "Node name for S&R": "UpscaleModelLoader"
+      },
+      "widgets_values": [
+        "4x_NMKD-Superscale-SP_178000_G.pt"
+      ],
+      "widgets_values_named": {
+        "model_name": "4x_NMKD-Superscale-SP_178000_G.pt"
+      }
+    },
+    {
+      "id": 31,
+      "type": "ImageUpscaleWithModel",
+      "pos": [
+        2287.046963920561,
+        724.7678801863764
+      ],
+      "size": [
+        285.5750030517578,
+        46
+      ],
+      "flags": {},
+      "order": 17,
+      "mode": 2,
+      "inputs": [
+        {
+          "name": "upscale_model",
+          "type": "UPSCALE_MODEL",
+          "link": 15
+        },
+        {
+          "name": "image",
+          "type": "IMAGE",
+          "link": 16
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "slot_index": 0,
+          "links": [
+            17
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.47.0",
+        "Node name for S&R": "ImageUpscaleWithModel"
+      }
+    },
+    {
+      "id": 32,
+      "type": "ImageScaleBy",
+      "pos": [
+        2602.9063105708437,
+        725.036406208731
+      ],
+      "size": [
+        261.3999938964844,
+        82
+      ],
+      "flags": {},
+      "order": 18,
+      "mode": 2,
+      "inputs": [
+        {
+          "name": "image",
+          "type": "IMAGE",
+          "link": 17
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "slot_index": 0,
+          "links": [
+            18
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.47.0",
+        "Node name for S&R": "ImageScaleBy"
+      },
+      "widgets_values": [
+        "lanczos",
+        0.5
+      ],
+      "widgets_values_named": {
+        "upscale_method": "lanczos",
+        "scale_by": 0.5
+      }
+    },
+    {
+      "id": 33,
+      "type": "SaveImage",
+      "pos": [
+        2890.0747479009033,
+        725.1989477095266
+      ],
+      "size": [
+        420,
+        300
+      ],
+      "flags": {},
+      "order": 19,
+      "mode": 2,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 18
+        }
+      ],
+      "outputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "links": null
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.47.0",
+        "Node name for S&R": "SaveImage"
+      },
+      "widgets_values": [
+        "claudio/krea2_giulia_x2"
+      ],
+      "widgets_values_named": {
+        "filename_prefix": "claudio/krea2_giulia_x2"
+      }
+    },
+    {
+      "id": 41,
+      "type": "LoraLoaderModelOnly",
+      "pos": [
+        945.6829246610002,
+        -44.76772791295598
+      ],
+      "size": [
+        270,
+        82
+      ],
+      "flags": {},
+      "order": 12,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 19
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            24
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.47.0",
+        "Node name for S&R": "LoraLoaderModelOnly"
+      },
+      "widgets_values": [
+        "breasts_control_lrzjason_20261015.safetensors",
+        -1
+      ],
+      "widgets_values_named": {
+        "lora_name": "breasts_control_lrzjason_20261015.safetensors",
+        "strength_model": -1
+      }
+    },
+    {
+      "id": 43,
+      "type": "LoraLoaderModelOnly",
+      "pos": [
+        1254.6824010801895,
+        -44.84761414130956
+      ],
+      "size": [
+        270,
+        82
+      ],
+      "flags": {},
+      "order": 13,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 24
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            25
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.47.0",
+        "Node name for S&R": "LoraLoaderModelOnly"
+      },
+      "widgets_values": [
+        "MS_Hips_Slider_KR2_V1.safetensors",
+        1.5
+      ],
+      "widgets_values_named": {
+        "lora_name": "MS_Hips_Slider_KR2_V1.safetensors",
+        "strength_model": 1.5
+      }
+    }
+  ],
+  "links": [
+    [
+      1,
+      1,
+      0,
+      4,
+      0,
+      "MODEL"
+    ],
+    [
+      2,
+      4,
+      0,
+      5,
+      0,
+      "MODEL"
+    ],
+    [
+      6,
+      10,
+      0,
+      12,
+      0,
+      "STRING"
+    ],
+    [
+      7,
+      11,
+      0,
+      12,
+      1,
+      "STRING"
+    ],
+    [
+      12,
+      21,
+      0,
+      22,
+      0,
+      "LATENT"
+    ],
+    [
+      13,
+      3,
+      0,
+      22,
+      1,
+      "VAE"
+    ],
+    [
+      14,
+      22,
+      0,
+      23,
+      0,
+      "IMAGE"
+    ],
+    [
+      15,
+      30,
+      0,
+      31,
+      0,
+      "UPSCALE_MODEL"
+    ],
+    [
+      16,
+      22,
+      0,
+      31,
+      1,
+      "IMAGE"
+    ],
+    [
+      17,
+      31,
+      0,
+      32,
+      0,
+      "IMAGE"
+    ],
+    [
+      18,
+      32,
+      0,
+      33,
+      0,
+      "IMAGE"
+    ],
+    [
+      4,
+      2,
+      0,
+      13,
+      1,
+      "CLIP"
+    ],
+    [
+      8,
+      12,
+      0,
+      13,
+      0,
+      "STRING"
+    ],
+    [
+      5,
+      2,
+      0,
+      14,
+      0,
+      "CLIP"
+    ],
+    [
+      9,
+      13,
+      0,
+      21,
+      1,
+      "CONDITIONING"
+    ],
+    [
+      10,
+      14,
+      0,
+      21,
+      2,
+      "CONDITIONING"
+    ],
+    [
+      11,
+      20,
+      0,
+      21,
+      3,
+      "LATENT"
+    ],
+    [
+      19,
+      5,
+      0,
+      41,
+      0,
+      "MODEL"
+    ],
+    [
+      24,
+      41,
+      0,
+      43,
+      0,
+      "MODEL"
+    ],
+    [
+      25,
+      43,
+      0,
+      21,
+      0,
+      "MODEL"
+    ]
+  ],
+  "groups": [
+    {
+      "id": 1,
+      "title": "Modèles",
+      "bounding": [
+        -205.10116845392486,
+        -66.75504031401813,
+        1119.827918472853,
+        399.45396219087525
+      ],
+      "color": "#3f789e",
+      "flags": {}
+    },
+    {
+      "id": 2,
+      "title": "Personnage + scène",
+      "bounding": [
+        -229.29518060653197,
+        396.0996292774255,
+        1354.5662844584617,
+        568.3660368850684
+      ],
+      "color": "#3f789e",
+      "flags": {}
+    },
+    {
+      "id": 3,
+      "title": "Génération",
+      "bounding": [
+        1636.8613346837044,
+        -38.63423886584965,
+        1074.527519178508,
+        647.9349693619192
+      ],
+      "color": "#3f789e",
+      "flags": {}
+    },
+    {
+      "id": 4,
+      "title": "Agrandissement ×2 (désactivé)",
+      "bounding": [
+        1932.0212983549227,
+        648.3997950754106,
+        1392.6868128684225,
+        392.9658607755197
+      ],
+      "color": "#a1309b",
+      "flags": {}
+    }
+  ],
+  "config": {},
+  "extra": {
+    "ds": {
+      "scale": 3.3642005541240088,
+      "offset": [
+        -2243.0107056109614,
+        -99.99669581221602
+      ]
+    },
+    "frontendVersion": "1.60.3"
+  },
+  "version": 0.4
+}
