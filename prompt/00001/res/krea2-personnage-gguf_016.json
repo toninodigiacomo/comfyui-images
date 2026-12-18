@@ -1,0 +1,1312 @@
+{
+  "id": "804f3fe3-309b-46a2-833d-33a4e3979542",
+  "revision": 0,
+  "last_node_id": 47,
+  "last_link_id": 31,
+  "nodes": [
+    {
+      "id": 1,
+      "type": "UNETLoader",
+      "pos": [
+        -390.16980890268457,
+        -134.9401513003355
+      ],
+      "size": [
+        340,
+        82
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "slot_index": 0,
+          "links": [
+            1
+          ]
+        }
+      ],
+      "title": "Modèle Krea 2 Turbo (FP8)",
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.47.0",
+        "Node name for S&R": "UNETLoader"
+      },
+      "widgets_values": [
+        "krea2_turbo_fp8_scaled.safetensors",
+        "default"
+      ],
+      "widgets_values_named": {
+        "unet_name": "krea2_turbo_fp8_scaled.safetensors",
+        "weight_dtype": "default"
+      }
+    },
+    {
+      "id": 2,
+      "type": "CLIPLoader",
+      "pos": [
+        -215.90424208053716,
+        3.541801067114159
+      ],
+      "size": [
+        340,
+        106
+      ],
+      "flags": {},
+      "order": 1,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "CLIP",
+          "type": "CLIP",
+          "slot_index": 0,
+          "links": [
+            4,
+            5
+          ]
+        }
+      ],
+      "title": "Encodeur Qwen3-VL 4B",
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.47.0",
+        "Node name for S&R": "CLIPLoader"
+      },
+      "widgets_values": [
+        "qwen3vl_4b_fp8_scaled.safetensors",
+        "krea2",
+        "default"
+      ],
+      "widgets_values_named": {
+        "clip_name": "qwen3vl_4b_fp8_scaled.safetensors",
+        "type": "krea2",
+        "device": "default"
+      }
+    },
+    {
+      "id": 3,
+      "type": "VAELoader",
+      "pos": [
+        326.94070943624115,
+        -2.9887744412749733
+      ],
+      "size": [
+        340,
+        58
+      ],
+      "flags": {},
+      "order": 2,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "VAE",
+          "type": "VAE",
+          "slot_index": 0,
+          "links": [
+            13
+          ]
+        }
+      ],
+      "title": "VAE Qwen Image",
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.47.0",
+        "Node name for S&R": "VAELoader"
+      },
+      "widgets_values": [
+        "qwen_image_vae.safetensors"
+      ],
+      "widgets_values_named": {
+        "vae_name": "qwen_image_vae.safetensors"
+      }
+    },
+    {
+      "id": 4,
+      "type": "LoraLoaderModelOnly",
+      "pos": [
+        -33.302406268456046,
+        -133.39797814261732
+      ],
+      "size": [
+        344.8750061035156,
+        82
+      ],
+      "flags": {},
+      "order": 15,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "slot_index": 0,
+          "links": [
+            2
+          ]
+        }
+      ],
+      "title": "LoRA réalisme (optionnel, Ctrl+B pour activer)",
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.47.0",
+        "Node name for S&R": "LoraLoaderModelOnly"
+      },
+      "widgets_values": [
+        "krea2_realism_lora.safetensors",
+        0.7
+      ],
+      "widgets_values_named": {
+        "lora_name": "krea2_realism_lora.safetensors",
+        "strength_model": 0.7
+      }
+    },
+    {
+      "id": 5,
+      "type": "LoraLoaderModelOnly",
+      "pos": [
+        331.42154553187913,
+        -132.94052339093938
+      ],
+      "size": [
+        340,
+        82
+      ],
+      "flags": {},
+      "order": 18,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 2
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "slot_index": 0,
+          "links": [
+            3
+          ]
+        }
+      ],
+      "title": "LoRA Bre4st Implants (0,2)",
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.47.0",
+        "Node name for S&R": "LoraLoaderModelOnly"
+      },
+      "widgets_values": [
+        "krea2_bre4st_implants_v3.safetensors",
+        0.5
+      ],
+      "widgets_values_named": {
+        "lora_name": "krea2_bre4st_implants_v3.safetensors",
+        "strength_model": 0.5
+      }
+    },
+    {
+      "id": 10,
+      "type": "PrimitiveStringMultiline",
+      "pos": [
+        0.5397606052012733,
+        448.8386380493294
+      ],
+      "size": [
+        520,
+        230
+      ],
+      "flags": {},
+      "order": 3,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "STRING",
+          "type": "STRING",
+          "slot_index": 0,
+          "links": []
+        }
+      ],
+      "title": "1. PERSONNAGE (ne pas changer d'une image à l'autre)",
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.47.0",
+        "Node name for S&R": "PrimitiveStringMultiline"
+      },
+      "widgets_values": [
+        "A photograph of a 25 year old American girl with an hourglass figure and very large DD cup breasts. She has long curly red hair cascading down her back and shoulders, smooth fair skin, a delicate symmetrical face with pinkish blush on her cheeks, dark eyebrows and red lipstick."
+      ],
+      "widgets_values_named": {
+        "value": "A photograph of a 25 year old American girl with an hourglass figure and very large DD cup breasts. She has long curly red hair cascading down her back and shoulders, smooth fair skin, a delicate symmetrical face with pinkish blush on her cheeks, dark eyebrows and red lipstick."
+      },
+      "color": "#232",
+      "bgcolor": "#353"
+    },
+    {
+      "id": 11,
+      "type": "PrimitiveStringMultiline",
+      "pos": [
+        3.08434631543624,
+        732.4097618372482
+      ],
+      "size": [
+        520,
+        200
+      ],
+      "flags": {},
+      "order": 4,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "STRING",
+          "type": "STRING",
+          "slot_index": 0,
+          "links": []
+        }
+      ],
+      "title": "2. SCÈNE (tenue, lieu, pose, lumière)",
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.47.0",
+        "Node name for S&R": "PrimitiveStringMultiline"
+      },
+      "widgets_values": [
+        "Full body shot from head to toe, she stands facing the camera in a relaxed neutral pose, arms slightly away from her body, hands open and relaxed, feet visible on the floor, soft natural smile, looking straight at the camera. She wears a simple fitted black bodysuit and is barefoot. Plain light grey seamless studio backdrop, even soft frontal lighting, no harsh shadows, sharp focus on the face, realistic skin texture, professional reference photograph."
+      ],
+      "widgets_values_named": {
+        "value": "Full body shot from head to toe, she stands facing the camera in a relaxed neutral pose, arms slightly away from her body, hands open and relaxed, feet visible on the floor, soft natural smile, looking straight at the camera. She wears a simple fitted black bodysuit and is barefoot. Plain light grey seamless studio backdrop, even soft frontal lighting, no harsh shadows, sharp focus on the face, realistic skin texture, professional reference photograph."
+      },
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 12,
+      "type": "StringConcatenate",
+      "pos": [
+        553.0602207902687,
+        653.301476041946
+      ],
+      "size": [
+        300,
+        166
+      ],
+      "flags": {},
+      "order": 17,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "string_b",
+          "type": "STRING",
+          "widget": {
+            "name": "string_b"
+          },
+          "link": 31
+        }
+      ],
+      "outputs": [
+        {
+          "name": "STRING",
+          "type": "STRING",
+          "slot_index": 0,
+          "links": [
+            8
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.47.0",
+        "Node name for S&R": "StringConcatenate"
+      },
+      "widgets_values": [
+        "",
+        "",
+        "\n"
+      ],
+      "widgets_values_named": {
+        "string_a": "",
+        "string_b": "",
+        "delimiter": "\n"
+      }
+    },
+    {
+      "id": 13,
+      "type": "CLIPTextEncode",
+      "pos": [
+        903.0843463154358,
+        462.4097618372484
+      ],
+      "size": [
+        400,
+        120
+      ],
+      "flags": {},
+      "order": 19,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "text",
+          "type": "STRING",
+          "widget": {
+            "name": "text"
+          },
+          "link": 8
+        },
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "slot_index": 0,
+          "links": [
+            9
+          ]
+        }
+      ],
+      "title": "Prompt positif",
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.47.0",
+        "Node name for S&R": "CLIPTextEncode"
+      },
+      "widgets_values": [
+        ""
+      ],
+      "widgets_values_named": {
+        "text": ""
+      },
+      "color": "#232",
+      "bgcolor": "#353"
+    },
+    {
+      "id": 14,
+      "type": "CLIPTextEncode",
+      "pos": [
+        906.1686926308719,
+        626.2169436812086
+      ],
+      "size": [
+        400,
+        150
+      ],
+      "flags": {},
+      "order": 16,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 5
+        }
+      ],
+      "outputs": [
+        {
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "slot_index": 0,
+          "links": [
+            10
+          ]
+        }
+      ],
+      "title": "Prompt négatif (actif seulement si CFG > 1)",
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.47.0",
+        "Node name for S&R": "CLIPTextEncode"
+      },
+      "widgets_values": [
+        "child, teen, young girl, underage, childlike face, cartoon, illustration, 3d render, deformed hands, extra fingers, extra limbs, text, watermark"
+      ],
+      "widgets_values_named": {
+        "text": "child, teen, young girl, underage, childlike face, cartoon, illustration, 3d render, deformed hands, extra fingers, extra limbs, text, watermark"
+      },
+      "color": "#322",
+      "bgcolor": "#533"
+    },
+    {
+      "id": 20,
+      "type": "EmptyLatentImage",
+      "pos": [
+        967.6849751406568,
+        832.1149187164873
+      ],
+      "size": [
+        300,
+        106
+      ],
+      "flags": {},
+      "order": 5,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "slot_index": 0,
+          "links": [
+            11
+          ]
+        }
+      ],
+      "title": "Taille 768×1152",
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.47.0",
+        "Node name for S&R": "EmptyLatentImage"
+      },
+      "widgets_values": [
+        768,
+        1152,
+        4
+      ],
+      "widgets_values_named": {
+        "width": 768,
+        "height": 1152,
+        "batch_size": 4
+      }
+    },
+    {
+      "id": 21,
+      "type": "KSampler",
+      "pos": [
+        1491.9040560352357,
+        -41.17602331107389
+      ],
+      "size": [
+        320,
+        262
+      ],
+      "flags": {},
+      "order": 20,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 3
+        },
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "link": 9
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "link": 10
+        },
+        {
+          "name": "latent_image",
+          "type": "LATENT",
+          "link": 11
+        }
+      ],
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "slot_index": 0,
+          "links": [
+            12
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.47.0",
+        "Node name for S&R": "KSampler"
+      },
+      "widgets_values": [
+        123456789,
+        "fixed",
+        8,
+        1,
+        "euler",
+        "simple",
+        1
+      ],
+      "widgets_values_named": {
+        "seed": 123456789,
+        "control_after_generate": "fixed",
+        "steps": 8,
+        "cfg": 1,
+        "sampler_name": "euler",
+        "scheduler": "simple",
+        "denoise": 1
+      }
+    },
+    {
+      "id": 22,
+      "type": "VAEDecode",
+      "pos": [
+        1885.0119151696724,
+        315.5844007613754
+      ],
+      "size": [
+        200,
+        46
+      ],
+      "flags": {},
+      "order": 21,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "samples",
+          "type": "LATENT",
+          "link": 12
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": 13
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "slot_index": 0,
+          "links": [
+            14,
+            16
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.47.0",
+        "Node name for S&R": "VAEDecode"
+      }
+    },
+    {
+      "id": 23,
+      "type": "SaveImage",
+      "pos": [
+        2192.573190921485,
+        -43.593284888291876
+      ],
+      "size": [
+        420,
+        560
+      ],
+      "flags": {},
+      "order": 22,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 14
+        }
+      ],
+      "outputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "links": null
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.47.0",
+        "Node name for S&R": "SaveImage"
+      },
+      "widgets_values": [
+        "claudio/krea2_giulia"
+      ],
+      "widgets_values_named": {
+        "filename_prefix": "claudio/krea2_giulia"
+      }
+    },
+    {
+      "id": 30,
+      "type": "UpscaleModelLoader",
+      "pos": [
+        1904.3114103265225,
+        -455.9513821882366
+      ],
+      "size": [
+        320,
+        58
+      ],
+      "flags": {},
+      "order": 6,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "UPSCALE_MODEL",
+          "type": "UPSCALE_MODEL",
+          "slot_index": 0,
+          "links": [
+            15
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.47.0",
+        "Node name for S&R": "UpscaleModelLoader"
+      },
+      "widgets_values": [
+        "4x_NMKD-Superscale-SP_178000_G.pt"
+      ],
+      "widgets_values_named": {
+        "model_name": "4x_NMKD-Superscale-SP_178000_G.pt"
+      }
+    },
+    {
+      "id": 31,
+      "type": "ImageUpscaleWithModel",
+      "pos": [
+        2248.767821764362,
+        -404.6859662668444
+      ],
+      "size": [
+        285.5750030517578,
+        46
+      ],
+      "flags": {},
+      "order": 23,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "upscale_model",
+          "type": "UPSCALE_MODEL",
+          "link": 15
+        },
+        {
+          "name": "image",
+          "type": "IMAGE",
+          "link": 16
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "slot_index": 0,
+          "links": [
+            17
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.47.0",
+        "Node name for S&R": "ImageUpscaleWithModel"
+      }
+    },
+    {
+      "id": 32,
+      "type": "ImageScaleBy",
+      "pos": [
+        2537.5439171254693,
+        -547.6908747717907
+      ],
+      "size": [
+        261.3999938964844,
+        82
+      ],
+      "flags": {},
+      "order": 24,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "image",
+          "type": "IMAGE",
+          "link": 17
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "slot_index": 0,
+          "links": [
+            18
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.47.0",
+        "Node name for S&R": "ImageScaleBy"
+      },
+      "widgets_values": [
+        "lanczos",
+        1
+      ],
+      "widgets_values_named": {
+        "upscale_method": "lanczos",
+        "scale_by": 1
+      }
+    },
+    {
+      "id": 33,
+      "type": "SaveImage",
+      "pos": [
+        2826.4196822110844,
+        -526.2989963523255
+      ],
+      "size": [
+        420,
+        300
+      ],
+      "flags": {
+        "collapsed": false
+      },
+      "order": 25,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 18
+        }
+      ],
+      "outputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "links": null
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.47.0",
+        "Node name for S&R": "SaveImage"
+      },
+      "widgets_values": [
+        "claudio/krea2_giulia_x2"
+      ],
+      "widgets_values_named": {
+        "filename_prefix": "claudio/krea2_giulia_x2"
+      }
+    },
+    {
+      "id": 40,
+      "type": "Note",
+      "pos": [
+        1440.1547542119504,
+        761.0076060508887
+      ],
+      "size": [
+        460,
+        140
+      ],
+      "flags": {},
+      "order": 7,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "properties": {
+        "Node name for S&R": "Note"
+      },
+      "widgets_values": [
+        "Krea 2 Turbo : 8 étapes, CFG 1, euler/simple.\nMême visage : garde le bloc PERSONNAGE identique, ne change que la SCÈNE.\nLe seed est fixe : change-le pour une variante.\nCFG 1 = le négatif est ignoré ; l'âge adulte est donc imposé dans le prompt positif.\nAgrandissement ×2 : sélectionne le groupe du bas et Ctrl+M."
+      ],
+      "widgets_values_named": {
+        "text": "Krea 2 Turbo : 8 étapes, CFG 1, euler/simple.\nMême visage : garde le bloc PERSONNAGE identique, ne change que la SCÈNE.\nLe seed est fixe : change-le pour une variante.\nCFG 1 = le négatif est ignoré ; l'âge adulte est donc imposé dans le prompt positif.\nAgrandissement ×2 : sélectionne le groupe du bas et Ctrl+M."
+      },
+      "color": "#432",
+      "bgcolor": "#653"
+    },
+    {
+      "id": 41,
+      "type": "PrimitiveStringMultiline",
+      "pos": [
+        -8.397189597147642,
+        1037.9910550084521
+      ],
+      "size": [
+        520,
+        200
+      ],
+      "flags": {},
+      "order": 8,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "STRING",
+          "type": "STRING",
+          "slot_index": 0,
+          "links": []
+        }
+      ],
+      "title": "2. SCÈNE (tenue, lieu, pose, lumière)",
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.47.0",
+        "Node name for S&R": "PrimitiveStringMultiline"
+      },
+      "widgets_values": [
+        "She stands topless in a modern beige-tiled bathroom wearing sheer black sexy tanga, looking back over her shoulder at the camera, her right hand touching her hair and her left hand resting on the countertop, with a confident, slightly playful expression. On the left, a beige countertop with a white sink, a black vase filled with purple roses, a white soap dispenser and a small white container; above it, a rectangular mirror with a thin gold frame is partially visible. Soft warm lighting highlights her features and the textures of the bathroom. Contemporary, polished glamour photography."
+      ],
+      "widgets_values_named": {
+        "value": "She stands topless in a modern beige-tiled bathroom wearing sheer black sexy tanga, looking back over her shoulder at the camera, her right hand touching her hair and her left hand resting on the countertop, with a confident, slightly playful expression. On the left, a beige countertop with a white sink, a black vase filled with purple roses, a white soap dispenser and a small white container; above it, a rectangular mirror with a thin gold frame is partially visible. Soft warm lighting highlights her features and the textures of the bathroom. Contemporary, polished glamour photography."
+      },
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 42,
+      "type": "PrimitiveStringMultiline",
+      "pos": [
+        -11.098540780814247,
+        1291.751715353178
+      ],
+      "size": [
+        520,
+        200
+      ],
+      "flags": {},
+      "order": 9,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "STRING",
+          "type": "STRING",
+          "slot_index": 0,
+          "links": []
+        }
+      ],
+      "title": "2. SCÈNE (tenue, lieu, pose, lumière)",
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.47.0",
+        "Node name for S&R": "PrimitiveStringMultiline"
+      },
+      "widgets_values": [
+        "She stands completely naked in a modern beige-tiled bathroom, looking back over her shoulder at the camera, her right hand touching her hair and her left hand resting on the countertop, with a confident, slightly playful expression. On the left, a beige countertop with a white sink, a black vase filled with purple roses, a white soap dispenser and a small white container; above it, a rectangular mirror with a thin gold frame is partially visible. Soft warm lighting highlights her features and the textures of the bathroom. Contemporary, polished glamour photography."
+      ],
+      "widgets_values_named": {
+        "value": "She stands completely naked in a modern beige-tiled bathroom, looking back over her shoulder at the camera, her right hand touching her hair and her left hand resting on the countertop, with a confident, slightly playful expression. On the left, a beige countertop with a white sink, a black vase filled with purple roses, a white soap dispenser and a small white container; above it, a rectangular mirror with a thin gold frame is partially visible. Soft warm lighting highlights her features and the textures of the bathroom. Contemporary, polished glamour photography."
+      },
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 43,
+      "type": "PrimitiveStringMultiline",
+      "pos": [
+        -11.867750238515383,
+        1540.402978025597
+      ],
+      "size": [
+        520,
+        200
+      ],
+      "flags": {},
+      "order": 10,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "STRING",
+          "type": "STRING",
+          "slot_index": 0,
+          "links": []
+        }
+      ],
+      "title": "2. SCÈNE (tenue, lieu, pose, lumière)",
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.47.0",
+        "Node name for S&R": "PrimitiveStringMultiline"
+      },
+      "widgets_values": [
+        "She stands completely naked in a modern beige-tiled bathroom,looking at the camera, her right hand touching her hair and her left hand resting on the countertop, with a confident, slightly playful expression. On the left, a beige countertop with a white sink, a black vase filled with purple roses, a white soap dispenser and a small white container; above it, a rectangular mirror with a thin gold frame is partially visible. Soft warm lighting highlights her features and the textures of the bathroom. Contemporary, polished glamour photography."
+      ],
+      "widgets_values_named": {
+        "value": "She stands completely naked in a modern beige-tiled bathroom,looking at the camera, her right hand touching her hair and her left hand resting on the countertop, with a confident, slightly playful expression. On the left, a beige countertop with a white sink, a black vase filled with purple roses, a white soap dispenser and a small white container; above it, a rectangular mirror with a thin gold frame is partially visible. Soft warm lighting highlights her features and the textures of the bathroom. Contemporary, polished glamour photography."
+      },
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 44,
+      "type": "PrimitiveStringMultiline",
+      "pos": [
+        -13.095088746085388,
+        1792.3695514435271
+      ],
+      "size": [
+        520,
+        200
+      ],
+      "flags": {},
+      "order": 11,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "STRING",
+          "type": "STRING",
+          "slot_index": 0,
+          "links": []
+        }
+      ],
+      "title": "2. SCÈNE (tenue, lieu, pose, lumière)",
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.47.0",
+        "Node name for S&R": "PrimitiveStringMultiline"
+      },
+      "widgets_values": [
+        "She stands in a modern beige-tiled bathroom wearing sheer black lace lingerie, looking at the camera, her right hand touching her hair and her left hand resting on the countertop, with a confident, slightly playful expression. On the left, a beige countertop with a white sink, a black vase filled with purple roses, a white soap dispenser and a small white container; above it, a rectangular mirror with a thin gold frame is partially visible. Soft warm lighting highlights her features and the textures of the bathroom. Contemporary, polished glamour photography."
+      ],
+      "widgets_values_named": {
+        "value": "She stands in a modern beige-tiled bathroom wearing sheer black lace lingerie, looking at the camera, her right hand touching her hair and her left hand resting on the countertop, with a confident, slightly playful expression. On the left, a beige countertop with a white sink, a black vase filled with purple roses, a white soap dispenser and a small white container; above it, a rectangular mirror with a thin gold frame is partially visible. Soft warm lighting highlights her features and the textures of the bathroom. Contemporary, polished glamour photography."
+      },
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 45,
+      "type": "PrimitiveStringMultiline",
+      "pos": [
+        -627.7496692854771,
+        967.9329145318052
+      ],
+      "size": [
+        520,
+        200
+      ],
+      "flags": {},
+      "order": 12,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "STRING",
+          "type": "STRING",
+          "slot_index": 0,
+          "links": []
+        }
+      ],
+      "title": "2. SCÈNE (tenue, lieu, pose, lumière)",
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.47.0",
+        "Node name for S&R": "PrimitiveStringMultiline"
+      },
+      "widgets_values": [
+        "Full body shot from head to toe, she stands facing the camera in a relaxed neutral pose, arms slightly away from her body, hands open and relaxed, feet visible on the floor, soft natural smile, looking straight at the camera. \nShe stands topless wearing black lace string and is barefoot. \nPlain light grey seamless studio backdrop, even soft frontal lighting, no harsh shadows, sharp focus on the face, realistic skin texture, professional reference photograph."
+      ],
+      "widgets_values_named": {
+        "value": "Full body shot from head to toe, she stands facing the camera in a relaxed neutral pose, arms slightly away from her body, hands open and relaxed, feet visible on the floor, soft natural smile, looking straight at the camera. \nShe stands topless wearing black lace string and is barefoot. \nPlain light grey seamless studio backdrop, even soft frontal lighting, no harsh shadows, sharp focus on the face, realistic skin texture, professional reference photograph."
+      },
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 46,
+      "type": "PrimitiveStringMultiline",
+      "pos": [
+        -622.8476209651669,
+        707.9002680239009
+      ],
+      "size": [
+        520,
+        200
+      ],
+      "flags": {},
+      "order": 13,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "STRING",
+          "type": "STRING",
+          "slot_index": 0,
+          "links": []
+        }
+      ],
+      "title": "2. SCÈNE (tenue, lieu, pose, lumière)",
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.47.0",
+        "Node name for S&R": "PrimitiveStringMultiline"
+      },
+      "widgets_values": [
+        "Full body shot from head to toe, three-quarter rear view: she stands with her back three-quarters to the camera, her body turned to the left so that her silhouette is seen in profile, the full volume of her very large bust clearly visible from the side, looking back over her shoulder at the camera with a soft natural smile.\nArms relaxed along her body, hands open, feet visible on the floor, barefoot. \nShe stands topless wearing black lace string and is barefoot. \nPlain light grey seamless studio backdrop, even soft lighting, no harsh shadows, sharp focus on the face, realistic skin texture, professional reference photograph."
+      ],
+      "widgets_values_named": {
+        "value": "Full body shot from head to toe, three-quarter rear view: she stands with her back three-quarters to the camera, her body turned to the left so that her silhouette is seen in profile, the full volume of her very large bust clearly visible from the side, looking back over her shoulder at the camera with a soft natural smile.\nArms relaxed along her body, hands open, feet visible on the floor, barefoot. \nShe stands topless wearing black lace string and is barefoot. \nPlain light grey seamless studio backdrop, even soft lighting, no harsh shadows, sharp focus on the face, realistic skin texture, professional reference photograph."
+      },
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 47,
+      "type": "PrimitiveStringMultiline",
+      "pos": [
+        -621.0101515798476,
+        387.51463008204774
+      ],
+      "size": [
+        516.9197860962566,
+        284.4491978609626
+      ],
+      "flags": {},
+      "order": 14,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "STRING",
+          "type": "STRING",
+          "slot_index": 0,
+          "links": [
+            31
+          ]
+        }
+      ],
+      "title": "2. SCÈNE (tenue, lieu, pose, lumière)",
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.47.0",
+        "Node name for S&R": "PrimitiveStringMultiline"
+      },
+      "widgets_values": [
+        "Wide eye-level photograph of a tropical beach resort garden in Zanzibar, no people. \nA white sandy path in the foreground leads to a small round bungalow with white plastered walls, a dark carved wooden door, a small window and a steep conical roof thatched with dry grey makuti palm leaves, with a small arched dormer opening in the roof. \nA second similar thatched bungalow on the left, partly hidden. \nTall slender coconut palms with leaning trunks, flowering flame trees with bright red-orange blossoms, pink bougainvillea bushes on the right, lush green spider lilies and tropical plants along the path. \nDeep blue sky, harsh midday sun, strong crisp palm shadows across the white sand. \nShot on a wide-angle lens, vivid natural colours, high detail, realistic travel photography."
+      ],
+      "widgets_values_named": {
+        "value": "Wide eye-level photograph of a tropical beach resort garden in Zanzibar, no people. \nA white sandy path in the foreground leads to a small round bungalow with white plastered walls, a dark carved wooden door, a small window and a steep conical roof thatched with dry grey makuti palm leaves, with a small arched dormer opening in the roof. \nA second similar thatched bungalow on the left, partly hidden. \nTall slender coconut palms with leaning trunks, flowering flame trees with bright red-orange blossoms, pink bougainvillea bushes on the right, lush green spider lilies and tropical plants along the path. \nDeep blue sky, harsh midday sun, strong crisp palm shadows across the white sand. \nShot on a wide-angle lens, vivid natural colours, high detail, realistic travel photography."
+      },
+      "color": "#332922",
+      "bgcolor": "#593930"
+    }
+  ],
+  "links": [
+    [
+      1,
+      1,
+      0,
+      4,
+      0,
+      "MODEL"
+    ],
+    [
+      2,
+      4,
+      0,
+      5,
+      0,
+      "MODEL"
+    ],
+    [
+      3,
+      5,
+      0,
+      21,
+      0,
+      "MODEL"
+    ],
+    [
+      12,
+      21,
+      0,
+      22,
+      0,
+      "LATENT"
+    ],
+    [
+      13,
+      3,
+      0,
+      22,
+      1,
+      "VAE"
+    ],
+    [
+      14,
+      22,
+      0,
+      23,
+      0,
+      "IMAGE"
+    ],
+    [
+      15,
+      30,
+      0,
+      31,
+      0,
+      "UPSCALE_MODEL"
+    ],
+    [
+      16,
+      22,
+      0,
+      31,
+      1,
+      "IMAGE"
+    ],
+    [
+      17,
+      31,
+      0,
+      32,
+      0,
+      "IMAGE"
+    ],
+    [
+      18,
+      32,
+      0,
+      33,
+      0,
+      "IMAGE"
+    ],
+    [
+      4,
+      2,
+      0,
+      13,
+      1,
+      "CLIP"
+    ],
+    [
+      8,
+      12,
+      0,
+      13,
+      0,
+      "STRING"
+    ],
+    [
+      31,
+      47,
+      0,
+      12,
+      0,
+      "STRING"
+    ],
+    [
+      5,
+      2,
+      0,
+      14,
+      0,
+      "CLIP"
+    ],
+    [
+      9,
+      13,
+      0,
+      21,
+      1,
+      "CONDITIONING"
+    ],
+    [
+      10,
+      14,
+      0,
+      21,
+      2,
+      "CONDITIONING"
+    ],
+    [
+      11,
+      20,
+      0,
+      21,
+      3,
+      "LATENT"
+    ]
+  ],
+  "groups": [
+    {
+      "id": 1,
+      "title": "Modèles",
+      "bounding": [
+        -410.9408954815436,
+        -208.86796077013412,
+        1099.2780946979863,
+        337.54198711241617
+      ],
+      "color": "#3f789e",
+      "flags": {}
+    },
+    {
+      "id": 2,
+      "title": "Personnage + scène",
+      "bounding": [
+        -20,
+        380,
+        1340.6372616354206,
+        576.9611748544012
+      ],
+      "color": "#3f789e",
+      "flags": {}
+    },
+    {
+      "id": 3,
+      "title": "Génération",
+      "bounding": [
+        1474.217315771812,
+        -120.50143883288582,
+        1154.651575224832,
+        655.999813954698
+      ],
+      "color": "#3f789e",
+      "flags": {}
+    },
+    {
+      "id": 4,
+      "title": "Agrandissement ×2",
+      "bounding": [
+        1882.939662724464,
+        -628.8952905771597,
+        1380.5799428305363,
+        427.8556189395972
+      ],
+      "color": "#a1309b",
+      "flags": {}
+    }
+  ],
+  "config": {},
+  "extra": {
+    "ds": {
+      "scale": 0.31821873979112275,
+      "offset": [
+        2195.4214439850693,
+        1165.0008283756044
+      ]
+    },
+    "frontendVersion": "1.60.3",
+    "favoritedWidgets": {
+      "favorites": [
+        {
+          "nodeLocatorId": "33",
+          "widgetName": "$$canvas-image-preview"
+        }
+      ]
+    }
+  },
+  "version": 0.4
+}
