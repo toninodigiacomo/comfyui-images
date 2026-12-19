@@ -1,0 +1,1118 @@
+{
+ "last_node_id": 62,
+ "last_link_id": 23,
+ "nodes": [
+  {
+   "id": 1,
+   "type": "UNETLoader",
+   "pos": [
+    0,
+    0
+   ],
+   "size": [
+    340,
+    82
+   ],
+   "flags": {},
+   "order": 1,
+   "mode": 0,
+   "inputs": [],
+   "outputs": [
+    {
+     "name": "MODEL",
+     "type": "MODEL",
+     "links": [
+      1
+     ],
+     "slot_index": 0
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "UNETLoader"
+   },
+   "widgets_values": [
+    "Chroma1-HD-fp8mixed.safetensors",
+    "default"
+   ],
+   "title": "Chroma1-HD (fp8)"
+  },
+  {
+   "id": 6,
+   "type": "LoraLoaderModelOnly",
+   "pos": [
+    0,
+    -130
+   ],
+   "size": [
+    340,
+    82
+   ],
+   "flags": {},
+   "order": 6,
+   "mode": 4,
+   "inputs": [
+    {
+     "name": "model",
+     "type": "MODEL",
+     "link": 1
+    }
+   ],
+   "outputs": [
+    {
+     "name": "MODEL",
+     "type": "MODEL",
+     "links": [
+      2
+     ],
+     "slot_index": 0
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "LoraLoaderModelOnly"
+   },
+   "widgets_values": [
+    "BustyWomen-v3.safetensors",
+    0.7
+   ],
+   "title": "LoRA silhouette (Flux.1 / Chroma) — Ctrl+B pour activer",
+   "color": "#232",
+   "bgcolor": "#353"
+  },
+  {
+   "id": 2,
+   "type": "ModelSamplingAuraFlow",
+   "pos": [
+    0,
+    120
+   ],
+   "size": [
+    300,
+    58
+   ],
+   "flags": {},
+   "order": 2,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "model",
+     "type": "MODEL",
+     "link": 2
+    }
+   ],
+   "outputs": [
+    {
+     "name": "MODEL",
+     "type": "MODEL",
+     "links": [
+      3,
+      4
+     ],
+     "slot_index": 0
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "ModelSamplingAuraFlow"
+   },
+   "widgets_values": [
+    1
+   ],
+   "title": "Shift 1 (réglage du créateur)"
+  },
+  {
+   "id": 3,
+   "type": "CLIPLoader",
+   "pos": [
+    0,
+    220
+   ],
+   "size": [
+    340,
+    106
+   ],
+   "flags": {},
+   "order": 3,
+   "mode": 0,
+   "inputs": [],
+   "outputs": [
+    {
+     "name": "CLIP",
+     "type": "CLIP",
+     "links": [
+      5
+     ],
+     "slot_index": 0
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "CLIPLoader"
+   },
+   "widgets_values": [
+    "t5xxl_fp8_e4m3fn_scaled.safetensors",
+    "chroma",
+    "default"
+   ],
+   "title": "Encodeur T5-XXL"
+  },
+  {
+   "id": 4,
+   "type": "T5TokenizerOptions",
+   "pos": [
+    0,
+    360
+   ],
+   "size": [
+    300,
+    82
+   ],
+   "flags": {},
+   "order": 4,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "clip",
+     "type": "CLIP",
+     "link": 5
+    }
+   ],
+   "outputs": [
+    {
+     "name": "CLIP",
+     "type": "CLIP",
+     "links": [
+      6,
+      7
+     ],
+     "slot_index": 0
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "T5TokenizerOptions"
+   },
+   "widgets_values": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": 5,
+   "type": "VAELoader",
+   "pos": [
+    0,
+    480
+   ],
+   "size": [
+    340,
+    58
+   ],
+   "flags": {},
+   "order": 5,
+   "mode": 0,
+   "inputs": [],
+   "outputs": [
+    {
+     "name": "VAE",
+     "type": "VAE",
+     "links": [
+      18
+     ],
+     "slot_index": 0
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "VAELoader"
+   },
+   "widgets_values": [
+    "ae.safetensors"
+   ],
+   "title": "VAE Flux"
+  },
+  {
+   "id": 10,
+   "type": "PrimitiveStringMultiline",
+   "pos": [
+    380,
+    0
+   ],
+   "size": [
+    560,
+    240
+   ],
+   "flags": {},
+   "order": 10,
+   "mode": 0,
+   "inputs": [],
+   "outputs": [
+    {
+     "name": "STRING",
+     "type": "STRING",
+     "links": [
+      8
+     ],
+     "slot_index": 0
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "PrimitiveStringMultiline"
+   },
+   "widgets_values": [
+    "This is a realistic full-length photograph of a 30 year old adult woman with clearly mature adult facial features. She has a slim oval face with high defined cheekbones, a defined jawline and a narrow chin, blue-grey eyes with smoky eye makeup, light freckles across her nose, cheeks, shoulders and chest, and full lips with deep red lipstick. Her hair is short tousled platinum blonde in a layered pixie bob with a side-swept fringe. She has a curvy hourglass figure with very large natural breasts, a narrow waist, wide rounded hips and full thighs, and fair skin."
+   ],
+   "title": "1. PERSONNAGE (identique pour toutes les vues)",
+   "color": "#232",
+   "bgcolor": "#353"
+  },
+  {
+   "id": 11,
+   "type": "PrimitiveStringMultiline",
+   "pos": [
+    380,
+    280
+   ],
+   "size": [
+    560,
+    220
+   ],
+   "flags": {},
+   "order": 11,
+   "mode": 0,
+   "inputs": [],
+   "outputs": [
+    {
+     "name": "STRING",
+     "type": "STRING",
+     "links": [
+      9
+     ],
+     "slot_index": 0
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "PrimitiveStringMultiline"
+   },
+   "widgets_values": [
+    "She stands facing the camera in a relaxed neutral pose, full body visible from head to toe, arms relaxed slightly away from her body, hands open with five fingers, barefoot with both feet flat on the floor. She is topless and wears only a small black lace thong. Plain light grey seamless studio backdrop, even soft frontal lighting, no harsh shadows. Reference photograph for an artist, sharp focus on the face, natural skin texture with pores and freckles. Real life. Natural light."
+   ],
+   "title": "2. SCÈNE / VUE (face, profil, tenue)",
+   "color": "#223",
+   "bgcolor": "#335"
+  },
+  {
+   "id": 12,
+   "type": "StringConcatenate",
+   "pos": [
+    380,
+    540
+   ],
+   "size": [
+    300,
+    130
+   ],
+   "flags": {},
+   "order": 12,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "string_a",
+     "type": "STRING",
+     "link": 8,
+     "widget": {
+      "name": "string_a"
+     }
+    },
+    {
+     "name": "string_b",
+     "type": "STRING",
+     "link": 9,
+     "widget": {
+      "name": "string_b"
+     }
+    }
+   ],
+   "outputs": [
+    {
+     "name": "STRING",
+     "type": "STRING",
+     "links": [
+      10
+     ],
+     "slot_index": 0
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "StringConcatenate"
+   },
+   "widgets_values": [
+    "",
+    "",
+    "\n"
+   ]
+  },
+  {
+   "id": 13,
+   "type": "CLIPTextEncode",
+   "pos": [
+    980,
+    0
+   ],
+   "size": [
+    320,
+    90
+   ],
+   "flags": {},
+   "order": 13,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "clip",
+     "type": "CLIP",
+     "link": 6
+    },
+    {
+     "name": "text",
+     "type": "STRING",
+     "link": 10,
+     "widget": {
+      "name": "text"
+     }
+    }
+   ],
+   "outputs": [
+    {
+     "name": "CONDITIONING",
+     "type": "CONDITIONING",
+     "links": [
+      11
+     ],
+     "slot_index": 0
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "CLIPTextEncode"
+   },
+   "widgets_values": [
+    ""
+   ],
+   "title": "Prompt positif",
+   "color": "#232",
+   "bgcolor": "#353"
+  },
+  {
+   "id": 14,
+   "type": "CLIPTextEncode",
+   "pos": [
+    980,
+    130
+   ],
+   "size": [
+    420,
+    260
+   ],
+   "flags": {},
+   "order": 14,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "clip",
+     "type": "CLIP",
+     "link": 7
+    }
+   ],
+   "outputs": [
+    {
+     "name": "CONDITIONING",
+     "type": "CONDITIONING",
+     "links": [
+      12
+     ],
+     "slot_index": 0
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "CLIPTextEncode"
+   },
+   "widgets_values": [
+    "child, teen, teenager, young girl, underage, childlike face, baby face, petite young body. This low quality greyscale unfinished sketch is inaccurate and flawed. The image is very blurred and lacks detail with excessive chromatic aberrations and artifacts. It has a toony aesthetic with bold outlines and flat colors. Deformed hands, extra fingers, missing fingers, extra limbs, extra legs, deformed feet, cropped feet."
+   ],
+   "title": "NÉGATIF (actif : CFG 3,5) — garder la ligne sur l'âge",
+   "color": "#322",
+   "bgcolor": "#533"
+  },
+  {
+   "id": 20,
+   "type": "EmptySD3LatentImage",
+   "pos": [
+    980,
+    430
+   ],
+   "size": [
+    300,
+    106
+   ],
+   "flags": {},
+   "order": 20,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "width",
+     "type": "INT",
+     "link": 21,
+     "widget": {
+      "name": "width"
+     }
+    },
+    {
+     "name": "height",
+     "type": "INT",
+     "link": 22,
+     "widget": {
+      "name": "height"
+     }
+    },
+    {
+     "name": "batch_size",
+     "type": "INT",
+     "link": 23,
+     "widget": {
+      "name": "batch_size"
+     }
+    }
+   ],
+   "outputs": [
+    {
+     "name": "LATENT",
+     "type": "LATENT",
+     "links": [
+      20
+     ],
+     "slot_index": 0
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "EmptySD3LatentImage"
+   },
+   "widgets_values": [
+    768,
+    1152,
+    4
+   ],
+   "title": "Taille et nombre de rendus"
+  },
+  {
+   "id": 21,
+   "type": "RandomNoise",
+   "pos": [
+    1440,
+    0
+   ],
+   "size": [
+    280,
+    82
+   ],
+   "flags": {},
+   "order": 21,
+   "mode": 0,
+   "inputs": [],
+   "outputs": [
+    {
+     "name": "NOISE",
+     "type": "NOISE",
+     "links": [
+      13
+     ],
+     "slot_index": 0
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "RandomNoise"
+   },
+   "widgets_values": [
+    424242,
+    "randomize"
+   ],
+   "title": "Seed",
+   "color": "#332",
+   "bgcolor": "#553"
+  },
+  {
+   "id": 22,
+   "type": "KSamplerSelect",
+   "pos": [
+    1440,
+    120
+   ],
+   "size": [
+    280,
+    58
+   ],
+   "flags": {},
+   "order": 22,
+   "mode": 0,
+   "inputs": [],
+   "outputs": [
+    {
+     "name": "SAMPLER",
+     "type": "SAMPLER",
+     "links": [
+      15
+     ],
+     "slot_index": 0
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "KSamplerSelect"
+   },
+   "widgets_values": [
+    "euler"
+   ]
+  },
+  {
+   "id": 23,
+   "type": "BasicScheduler",
+   "pos": [
+    1440,
+    220
+   ],
+   "size": [
+    280,
+    106
+   ],
+   "flags": {},
+   "order": 23,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "model",
+     "type": "MODEL",
+     "link": 3
+    }
+   ],
+   "outputs": [
+    {
+     "name": "SIGMAS",
+     "type": "SIGMAS",
+     "links": [
+      16
+     ],
+     "slot_index": 0
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "BasicScheduler"
+   },
+   "widgets_values": [
+    "beta",
+    26,
+    1
+   ],
+   "title": "26 étapes"
+  },
+  {
+   "id": 24,
+   "type": "CFGGuider",
+   "pos": [
+    1440,
+    360
+   ],
+   "size": [
+    280,
+    58
+   ],
+   "flags": {},
+   "order": 24,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "model",
+     "type": "MODEL",
+     "link": 4
+    },
+    {
+     "name": "positive",
+     "type": "CONDITIONING",
+     "link": 11
+    },
+    {
+     "name": "negative",
+     "type": "CONDITIONING",
+     "link": 12
+    }
+   ],
+   "outputs": [
+    {
+     "name": "GUIDER",
+     "type": "GUIDER",
+     "links": [
+      14
+     ],
+     "slot_index": 0
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "CFGGuider"
+   },
+   "widgets_values": [
+    3.5
+   ],
+   "title": "CFG 3,5"
+  },
+  {
+   "id": 25,
+   "type": "SamplerCustomAdvanced",
+   "pos": [
+    1760,
+    0
+   ],
+   "size": [
+    260,
+    110
+   ],
+   "flags": {},
+   "order": 25,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "noise",
+     "type": "NOISE",
+     "link": 13
+    },
+    {
+     "name": "guider",
+     "type": "GUIDER",
+     "link": 14
+    },
+    {
+     "name": "sampler",
+     "type": "SAMPLER",
+     "link": 15
+    },
+    {
+     "name": "sigmas",
+     "type": "SIGMAS",
+     "link": 16
+    },
+    {
+     "name": "latent_image",
+     "type": "LATENT",
+     "link": 20
+    }
+   ],
+   "outputs": [
+    {
+     "name": "output",
+     "type": "LATENT",
+     "links": [
+      17
+     ],
+     "slot_index": 0
+    },
+    {
+     "name": "denoised_output",
+     "type": "LATENT",
+     "links": null,
+     "slot_index": 1
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "SamplerCustomAdvanced"
+   },
+   "widgets_values": []
+  },
+  {
+   "id": 26,
+   "type": "VAEDecode",
+   "pos": [
+    1760,
+    150
+   ],
+   "size": [
+    200,
+    46
+   ],
+   "flags": {},
+   "order": 26,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "samples",
+     "type": "LATENT",
+     "link": 17
+    },
+    {
+     "name": "vae",
+     "type": "VAE",
+     "link": 18
+    }
+   ],
+   "outputs": [
+    {
+     "name": "IMAGE",
+     "type": "IMAGE",
+     "links": [
+      19
+     ],
+     "slot_index": 0
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "VAEDecode"
+   },
+   "widgets_values": []
+  },
+  {
+   "id": 27,
+   "type": "SaveImage",
+   "pos": [
+    2060,
+    0
+   ],
+   "size": [
+    440,
+    760
+   ],
+   "flags": {},
+   "order": 27,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "images",
+     "type": "IMAGE",
+     "link": 19
+    }
+   ],
+   "outputs": [],
+   "properties": {
+    "Node name for S&R": "SaveImage"
+   },
+   "widgets_values": [
+    "claudio/chroma/reference"
+   ],
+   "title": "Résultat"
+  },
+  {
+   "id": 30,
+   "type": "Note",
+   "pos": [
+    380,
+    700
+   ],
+   "size": [
+    560,
+    130
+   ],
+   "flags": {},
+   "order": 30,
+   "mode": 0,
+   "inputs": [],
+   "outputs": [],
+   "properties": {
+    "Node name for S&R": "Note"
+   },
+   "widgets_values": [
+    "Chroma suit le prompt à la lettre : décrire en phrases complètes, comme une légende de photo.\nLe négatif est réellement appliqué (CFG 3,5) : ne jamais retirer la ligne sur l'âge.\nProfil : remplacer le bloc 2 par la vue de 3/4 dos, même fond, même lumière."
+   ]
+  },
+  {
+   "id": 60,
+   "type": "PrimitiveInt",
+   "pos": [
+    640,
+    430
+   ],
+   "size": [
+    300,
+    82
+   ],
+   "flags": {},
+   "order": 0,
+   "mode": 0,
+   "inputs": [],
+   "outputs": [
+    {
+     "name": "INT",
+     "type": "INT",
+     "links": [
+      21
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "PrimitiveInt"
+   },
+   "widgets_values": [
+    768,
+    "fixed"
+   ],
+   "title": "LARGEUR (768 par défaut)",
+   "color": "#332",
+   "bgcolor": "#553"
+  },
+  {
+   "id": 61,
+   "type": "PrimitiveInt",
+   "pos": [
+    640,
+    530
+   ],
+   "size": [
+    300,
+    82
+   ],
+   "flags": {},
+   "order": 0,
+   "mode": 0,
+   "inputs": [],
+   "outputs": [
+    {
+     "name": "INT",
+     "type": "INT",
+     "links": [
+      22
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "PrimitiveInt"
+   },
+   "widgets_values": [
+    1152,
+    "fixed"
+   ],
+   "title": "HAUTEUR (1152 par défaut)",
+   "color": "#332",
+   "bgcolor": "#553"
+  },
+  {
+   "id": 62,
+   "type": "PrimitiveInt",
+   "pos": [
+    640,
+    630
+   ],
+   "size": [
+    300,
+    82
+   ],
+   "flags": {},
+   "order": 0,
+   "mode": 0,
+   "inputs": [],
+   "outputs": [
+    {
+     "name": "INT",
+     "type": "INT",
+     "links": [
+      23
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "PrimitiveInt"
+   },
+   "widgets_values": [
+    4,
+    "fixed"
+   ],
+   "title": "NOMBRE DE RENDUS (1, 4 ou 8)",
+   "color": "#332",
+   "bgcolor": "#553"
+  }
+ ],
+ "links": [
+  [
+   1,
+   1,
+   0,
+   6,
+   0,
+   "MODEL"
+  ],
+  [
+   2,
+   6,
+   0,
+   2,
+   0,
+   "MODEL"
+  ],
+  [
+   3,
+   2,
+   0,
+   23,
+   0,
+   "MODEL"
+  ],
+  [
+   4,
+   2,
+   0,
+   24,
+   0,
+   "MODEL"
+  ],
+  [
+   5,
+   3,
+   0,
+   4,
+   0,
+   "CLIP"
+  ],
+  [
+   6,
+   4,
+   0,
+   13,
+   0,
+   "CLIP"
+  ],
+  [
+   7,
+   4,
+   0,
+   14,
+   0,
+   "CLIP"
+  ],
+  [
+   8,
+   10,
+   0,
+   12,
+   0,
+   "STRING"
+  ],
+  [
+   9,
+   11,
+   0,
+   12,
+   1,
+   "STRING"
+  ],
+  [
+   10,
+   12,
+   0,
+   13,
+   1,
+   "STRING"
+  ],
+  [
+   11,
+   13,
+   0,
+   24,
+   1,
+   "CONDITIONING"
+  ],
+  [
+   12,
+   14,
+   0,
+   24,
+   2,
+   "CONDITIONING"
+  ],
+  [
+   13,
+   21,
+   0,
+   25,
+   0,
+   "NOISE"
+  ],
+  [
+   14,
+   24,
+   0,
+   25,
+   1,
+   "GUIDER"
+  ],
+  [
+   15,
+   22,
+   0,
+   25,
+   2,
+   "SAMPLER"
+  ],
+  [
+   16,
+   23,
+   0,
+   25,
+   3,
+   "SIGMAS"
+  ],
+  [
+   17,
+   25,
+   0,
+   26,
+   0,
+   "LATENT"
+  ],
+  [
+   18,
+   5,
+   0,
+   26,
+   1,
+   "VAE"
+  ],
+  [
+   19,
+   26,
+   0,
+   27,
+   0,
+   "IMAGE"
+  ],
+  [
+   20,
+   20,
+   0,
+   25,
+   4,
+   "LATENT"
+  ],
+  [
+   21,
+   60,
+   0,
+   20,
+   0,
+   "INT"
+  ],
+  [
+   22,
+   61,
+   0,
+   20,
+   1,
+   "INT"
+  ],
+  [
+   23,
+   62,
+   0,
+   20,
+   2,
+   "INT"
+  ]
+ ],
+ "groups": [],
+ "config": {},
+ "extra": {
+  "ds": {
+   "scale": 0.55,
+   "offset": [
+    60,
+    80
+   ]
+  }
+ },
+ "version": 0.4
+}

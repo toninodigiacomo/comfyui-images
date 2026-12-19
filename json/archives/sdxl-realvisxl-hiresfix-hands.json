@@ -1,0 +1,1163 @@
+{
+ "last_node_id": 22,
+ "last_link_id": 30,
+ "nodes": [
+  {
+   "id": 1,
+   "type": "CheckpointLoaderSimple",
+   "pos": [
+    0,
+    200
+   ],
+   "size": [
+    340,
+    100
+   ],
+   "flags": {},
+   "order": 1,
+   "mode": 0,
+   "inputs": [],
+   "outputs": [
+    {
+     "name": "MODEL",
+     "type": "MODEL",
+     "links": [
+      3,
+      6,
+      22
+     ],
+     "slot_index": 0
+    },
+    {
+     "name": "CLIP",
+     "type": "CLIP",
+     "links": [
+      1,
+      2,
+      23
+     ],
+     "slot_index": 1
+    },
+    {
+     "name": "VAE",
+     "type": "VAE",
+     "links": null,
+     "slot_index": 2
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "CheckpointLoaderSimple"
+   },
+   "widgets_values": [
+    "RealVisXL_V5.0.safetensors"
+   ],
+   "title": "RealVisXL V5.0 (SDXL)"
+  },
+  {
+   "id": 5,
+   "type": "CLIPTextEncode",
+   "pos": [
+    380,
+    40
+   ],
+   "size": [
+    440,
+    180
+   ],
+   "flags": {},
+   "order": 5,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "clip",
+     "type": "CLIP",
+     "link": 1
+    }
+   ],
+   "outputs": [
+    {
+     "name": "CONDITIONING",
+     "type": "CONDITIONING",
+     "links": [
+      4,
+      7,
+      25
+     ],
+     "slot_index": 0
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "CLIPTextEncode"
+   },
+   "widgets_values": [
+    "RAW photo, full body portrait of an adult woman, long red hair, soft bedroom lighting, natural skin texture, sharp focus, 85mm, high detail"
+   ],
+   "title": "Prompt positif",
+   "color": "#233",
+   "bgcolor": "#355"
+  },
+  {
+   "id": 6,
+   "type": "CLIPTextEncode",
+   "pos": [
+    380,
+    260
+   ],
+   "size": [
+    440,
+    180
+   ],
+   "flags": {},
+   "order": 6,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "clip",
+     "type": "CLIP",
+     "link": 2
+    }
+   ],
+   "outputs": [
+    {
+     "name": "CONDITIONING",
+     "type": "CONDITIONING",
+     "links": [
+      5,
+      8,
+      26
+     ],
+     "slot_index": 0
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "CLIPTextEncode"
+   },
+   "widgets_values": [
+    "(worst quality, low quality:1.3), cartoon, illustration, painting, 3d render, deformed, bad anatomy, bad hands, six fingers, extra digit, missing fingers, fused fingers, extra limbs, blurry, watermark, text, child, teen, underage"
+   ],
+   "title": "Prompt négatif",
+   "color": "#432",
+   "bgcolor": "#653"
+  },
+  {
+   "id": 7,
+   "type": "EmptyLatentImage",
+   "pos": [
+    380,
+    480
+   ],
+   "size": [
+    320,
+    110
+   ],
+   "flags": {},
+   "order": 7,
+   "mode": 0,
+   "inputs": [],
+   "outputs": [
+    {
+     "name": "LATENT",
+     "type": "LATENT",
+     "links": [
+      9
+     ],
+     "slot_index": 0
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "EmptyLatentImage"
+   },
+   "widgets_values": [
+    832,
+    1216,
+    1
+   ],
+   "title": "Taille de base SDXL (832×1216)"
+  },
+  {
+   "id": 9,
+   "type": "VAELoader",
+   "pos": [
+    380,
+    630
+   ],
+   "size": [
+    340,
+    60
+   ],
+   "flags": {},
+   "order": 9,
+   "mode": 0,
+   "inputs": [],
+   "outputs": [
+    {
+     "name": "VAE",
+     "type": "VAE",
+     "links": [
+      11,
+      17,
+      20,
+      24
+     ],
+     "slot_index": 0
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "VAELoader"
+   },
+   "widgets_values": [
+    "sdxl_vae_fp16_fix.safetensors"
+   ],
+   "title": "VAE SDXL corrigé"
+  },
+  {
+   "id": 8,
+   "type": "KSampler",
+   "pos": [
+    860,
+    40
+   ],
+   "size": [
+    320,
+    270
+   ],
+   "flags": {},
+   "order": 8,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "model",
+     "type": "MODEL",
+     "link": 3
+    },
+    {
+     "name": "positive",
+     "type": "CONDITIONING",
+     "link": 4
+    },
+    {
+     "name": "negative",
+     "type": "CONDITIONING",
+     "link": 5
+    },
+    {
+     "name": "latent_image",
+     "type": "LATENT",
+     "link": 9
+    }
+   ],
+   "outputs": [
+    {
+     "name": "LATENT",
+     "type": "LATENT",
+     "links": [
+      10
+     ],
+     "slot_index": 0
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "KSampler"
+   },
+   "widgets_values": [
+    123456789,
+    "randomize",
+    30,
+    4.5,
+    "dpmpp_2m_sde_gpu",
+    "karras",
+    1.0
+   ],
+   "title": "Passe 1 — génération"
+  },
+  {
+   "id": 10,
+   "type": "VAEDecode",
+   "pos": [
+    1220,
+    40
+   ],
+   "size": [
+    200,
+    50
+   ],
+   "flags": {},
+   "order": 10,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "samples",
+     "type": "LATENT",
+     "link": 10
+    },
+    {
+     "name": "vae",
+     "type": "VAE",
+     "link": 11
+    }
+   ],
+   "outputs": [
+    {
+     "name": "IMAGE",
+     "type": "IMAGE",
+     "links": [
+      12,
+      14
+     ],
+     "slot_index": 0
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "VAEDecode"
+   },
+   "widgets_values": []
+  },
+  {
+   "id": 11,
+   "type": "PreviewImage",
+   "pos": [
+    1220,
+    130
+   ],
+   "size": [
+    260,
+    380
+   ],
+   "flags": {},
+   "order": 11,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "images",
+     "type": "IMAGE",
+     "link": 12
+    }
+   ],
+   "outputs": [],
+   "properties": {
+    "Node name for S&R": "PreviewImage"
+   },
+   "widgets_values": [],
+   "title": "Aperçu passe 1"
+  },
+  {
+   "id": 12,
+   "type": "UpscaleModelLoader",
+   "pos": [
+    860,
+    360
+   ],
+   "size": [
+    320,
+    60
+   ],
+   "flags": {},
+   "order": 12,
+   "mode": 0,
+   "inputs": [],
+   "outputs": [
+    {
+     "name": "UPSCALE_MODEL",
+     "type": "UPSCALE_MODEL",
+     "links": [
+      13
+     ],
+     "slot_index": 0
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "UpscaleModelLoader"
+   },
+   "widgets_values": [
+    "4x_NMKD-Superscale-SP_178000_G.pt"
+   ]
+  },
+  {
+   "id": 13,
+   "type": "ImageUpscaleWithModel",
+   "pos": [
+    860,
+    460
+   ],
+   "size": [
+    260,
+    50
+   ],
+   "flags": {},
+   "order": 13,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "upscale_model",
+     "type": "UPSCALE_MODEL",
+     "link": 13
+    },
+    {
+     "name": "image",
+     "type": "IMAGE",
+     "link": 14
+    }
+   ],
+   "outputs": [
+    {
+     "name": "IMAGE",
+     "type": "IMAGE",
+     "links": [
+      15
+     ],
+     "slot_index": 0
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "ImageUpscaleWithModel"
+   },
+   "widgets_values": [],
+   "title": "Agrandissement ×4"
+  },
+  {
+   "id": 14,
+   "type": "ImageScale",
+   "pos": [
+    860,
+    550
+   ],
+   "size": [
+    260,
+    130
+   ],
+   "flags": {},
+   "order": 14,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "image",
+     "type": "IMAGE",
+     "link": 15
+    }
+   ],
+   "outputs": [
+    {
+     "name": "IMAGE",
+     "type": "IMAGE",
+     "links": [
+      16
+     ],
+     "slot_index": 0
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "ImageScale"
+   },
+   "widgets_values": [
+    "lanczos",
+    1248,
+    1824,
+    "disabled"
+   ],
+   "title": "Taille finale 1248×1824 (×1,5)"
+  },
+  {
+   "id": 15,
+   "type": "VAEEncode",
+   "pos": [
+    1520,
+    40
+   ],
+   "size": [
+    200,
+    50
+   ],
+   "flags": {},
+   "order": 15,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "pixels",
+     "type": "IMAGE",
+     "link": 16
+    },
+    {
+     "name": "vae",
+     "type": "VAE",
+     "link": 17
+    }
+   ],
+   "outputs": [
+    {
+     "name": "LATENT",
+     "type": "LATENT",
+     "links": [
+      18
+     ],
+     "slot_index": 0
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "VAEEncode"
+   },
+   "widgets_values": []
+  },
+  {
+   "id": 16,
+   "type": "KSampler",
+   "pos": [
+    1520,
+    130
+   ],
+   "size": [
+    320,
+    270
+   ],
+   "flags": {},
+   "order": 16,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "model",
+     "type": "MODEL",
+     "link": 6
+    },
+    {
+     "name": "positive",
+     "type": "CONDITIONING",
+     "link": 7
+    },
+    {
+     "name": "negative",
+     "type": "CONDITIONING",
+     "link": 8
+    },
+    {
+     "name": "latent_image",
+     "type": "LATENT",
+     "link": 18
+    }
+   ],
+   "outputs": [
+    {
+     "name": "LATENT",
+     "type": "LATENT",
+     "links": [
+      19
+     ],
+     "slot_index": 0
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "KSampler"
+   },
+   "widgets_values": [
+    123456789,
+    "fixed",
+    15,
+    4.5,
+    "dpmpp_2m_sde_gpu",
+    "karras",
+    0.3
+   ],
+   "title": "Passe 2 — affinage (denoise 0.3)"
+  },
+  {
+   "id": 17,
+   "type": "VAEDecode",
+   "pos": [
+    1520,
+    440
+   ],
+   "size": [
+    200,
+    50
+   ],
+   "flags": {},
+   "order": 17,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "samples",
+     "type": "LATENT",
+     "link": 19
+    },
+    {
+     "name": "vae",
+     "type": "VAE",
+     "link": 20
+    }
+   ],
+   "outputs": [
+    {
+     "name": "IMAGE",
+     "type": "IMAGE",
+     "links": [
+      21,
+      29
+     ],
+     "slot_index": 0
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "VAEDecode"
+   },
+   "widgets_values": []
+  },
+  {
+   "id": 19,
+   "type": "UltralyticsDetectorProvider",
+   "pos": [
+    1880,
+    40
+   ],
+   "size": [
+    320,
+    80
+   ],
+   "flags": {},
+   "order": 19,
+   "mode": 0,
+   "inputs": [],
+   "outputs": [
+    {
+     "name": "BBOX_DETECTOR",
+     "type": "BBOX_DETECTOR",
+     "links": [
+      27
+     ],
+     "slot_index": 0
+    },
+    {
+     "name": "SEGM_DETECTOR",
+     "type": "SEGM_DETECTOR",
+     "links": null,
+     "slot_index": 1
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "UltralyticsDetectorProvider"
+   },
+   "widgets_values": [
+    "bbox/hand_yolov8s.pt"
+   ],
+   "title": "Détecteur de mains"
+  },
+  {
+   "id": 20,
+   "type": "FaceDetailer",
+   "pos": [
+    2240,
+    40
+   ],
+   "size": [
+    400,
+    900
+   ],
+   "flags": {},
+   "order": 20,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "image",
+     "type": "IMAGE",
+     "link": 21
+    },
+    {
+     "name": "model",
+     "type": "MODEL",
+     "link": 22
+    },
+    {
+     "name": "clip",
+     "type": "CLIP",
+     "link": 23
+    },
+    {
+     "name": "vae",
+     "type": "VAE",
+     "link": 24
+    },
+    {
+     "name": "positive",
+     "type": "CONDITIONING",
+     "link": 25
+    },
+    {
+     "name": "negative",
+     "type": "CONDITIONING",
+     "link": 26
+    },
+    {
+     "name": "bbox_detector",
+     "type": "BBOX_DETECTOR",
+     "link": 27
+    },
+    {
+     "name": "sam_model_opt",
+     "type": "SAM_MODEL",
+     "link": null
+    },
+    {
+     "name": "segm_detector_opt",
+     "type": "SEGM_DETECTOR",
+     "link": null
+    },
+    {
+     "name": "detailer_hook",
+     "type": "DETAILER_HOOK",
+     "link": null
+    },
+    {
+     "name": "scheduler_func_opt",
+     "type": "SCHEDULER_FUNC",
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "name": "image",
+     "type": "IMAGE",
+     "links": [
+      28
+     ],
+     "slot_index": 0
+    },
+    {
+     "name": "cropped_refined",
+     "type": "IMAGE",
+     "links": [
+      30
+     ],
+     "slot_index": 1
+    },
+    {
+     "name": "cropped_enhanced_alpha",
+     "type": "IMAGE",
+     "links": null,
+     "slot_index": 2
+    },
+    {
+     "name": "mask",
+     "type": "MASK",
+     "links": null,
+     "slot_index": 3
+    },
+    {
+     "name": "detailer_pipe",
+     "type": "DETAILER_PIPE",
+     "links": null,
+     "slot_index": 4
+    },
+    {
+     "name": "cnet_images",
+     "type": "IMAGE",
+     "links": null,
+     "slot_index": 5
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "FaceDetailer"
+   },
+   "widgets_values": [
+    768,
+    true,
+    1024,
+    123456789,
+    "randomize",
+    25,
+    4.5,
+    "dpmpp_2m_sde_gpu",
+    "karras",
+    0.5,
+    5,
+    true,
+    true,
+    0.4,
+    12,
+    3.0,
+    "center-1",
+    0,
+    0.93,
+    0,
+    0.7,
+    "False",
+    10,
+    "detailed realistic hand, five fingers, natural relaxed fingers, correct anatomy",
+    1,
+    false,
+    20,
+    false,
+    false
+   ],
+   "title": "Hand Detailer — correction des mains",
+   "color": "#323",
+   "bgcolor": "#535"
+  },
+  {
+   "id": 21,
+   "type": "PreviewImage",
+   "pos": [
+    1880,
+    160
+   ],
+   "size": [
+    320,
+    480
+   ],
+   "flags": {},
+   "order": 21,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "images",
+     "type": "IMAGE",
+     "link": 29
+    }
+   ],
+   "outputs": [],
+   "properties": {
+    "Node name for S&R": "PreviewImage"
+   },
+   "widgets_values": [],
+   "title": "Avant correction des mains"
+  },
+  {
+   "id": 22,
+   "type": "PreviewImage",
+   "pos": [
+    1880,
+    680
+   ],
+   "size": [
+    320,
+    300
+   ],
+   "flags": {},
+   "order": 22,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "images",
+     "type": "IMAGE",
+     "link": 30
+    }
+   ],
+   "outputs": [],
+   "properties": {
+    "Node name for S&R": "PreviewImage"
+   },
+   "widgets_values": [],
+   "title": "Mains retravaillées (zoom)"
+  },
+  {
+   "id": 18,
+   "type": "SaveImage",
+   "pos": [
+    2680,
+    40
+   ],
+   "size": [
+    420,
+    620
+   ],
+   "flags": {},
+   "order": 18,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "images",
+     "type": "IMAGE",
+     "link": 28
+    }
+   ],
+   "outputs": [],
+   "properties": {
+    "Node name for S&R": "SaveImage"
+   },
+   "widgets_values": [
+    "claudio/realvisxl"
+   ]
+  }
+ ],
+ "links": [
+  [
+   1,
+   1,
+   1,
+   5,
+   0,
+   "CLIP"
+  ],
+  [
+   2,
+   1,
+   1,
+   6,
+   0,
+   "CLIP"
+  ],
+  [
+   3,
+   1,
+   0,
+   8,
+   0,
+   "MODEL"
+  ],
+  [
+   4,
+   5,
+   0,
+   8,
+   1,
+   "CONDITIONING"
+  ],
+  [
+   5,
+   6,
+   0,
+   8,
+   2,
+   "CONDITIONING"
+  ],
+  [
+   6,
+   1,
+   0,
+   16,
+   0,
+   "MODEL"
+  ],
+  [
+   7,
+   5,
+   0,
+   16,
+   1,
+   "CONDITIONING"
+  ],
+  [
+   8,
+   6,
+   0,
+   16,
+   2,
+   "CONDITIONING"
+  ],
+  [
+   9,
+   7,
+   0,
+   8,
+   3,
+   "LATENT"
+  ],
+  [
+   10,
+   8,
+   0,
+   10,
+   0,
+   "LATENT"
+  ],
+  [
+   11,
+   9,
+   0,
+   10,
+   1,
+   "VAE"
+  ],
+  [
+   12,
+   10,
+   0,
+   11,
+   0,
+   "IMAGE"
+  ],
+  [
+   13,
+   12,
+   0,
+   13,
+   0,
+   "UPSCALE_MODEL"
+  ],
+  [
+   14,
+   10,
+   0,
+   13,
+   1,
+   "IMAGE"
+  ],
+  [
+   15,
+   13,
+   0,
+   14,
+   0,
+   "IMAGE"
+  ],
+  [
+   16,
+   14,
+   0,
+   15,
+   0,
+   "IMAGE"
+  ],
+  [
+   17,
+   9,
+   0,
+   15,
+   1,
+   "VAE"
+  ],
+  [
+   18,
+   15,
+   0,
+   16,
+   3,
+   "LATENT"
+  ],
+  [
+   19,
+   16,
+   0,
+   17,
+   0,
+   "LATENT"
+  ],
+  [
+   20,
+   9,
+   0,
+   17,
+   1,
+   "VAE"
+  ],
+  [
+   21,
+   17,
+   0,
+   20,
+   0,
+   "IMAGE"
+  ],
+  [
+   22,
+   1,
+   0,
+   20,
+   1,
+   "MODEL"
+  ],
+  [
+   23,
+   1,
+   1,
+   20,
+   2,
+   "CLIP"
+  ],
+  [
+   24,
+   9,
+   0,
+   20,
+   3,
+   "VAE"
+  ],
+  [
+   25,
+   5,
+   0,
+   20,
+   4,
+   "CONDITIONING"
+  ],
+  [
+   26,
+   6,
+   0,
+   20,
+   5,
+   "CONDITIONING"
+  ],
+  [
+   27,
+   19,
+   0,
+   20,
+   6,
+   "BBOX_DETECTOR"
+  ],
+  [
+   28,
+   20,
+   0,
+   18,
+   0,
+   "IMAGE"
+  ],
+  [
+   29,
+   17,
+   0,
+   21,
+   0,
+   "IMAGE"
+  ],
+  [
+   30,
+   20,
+   1,
+   22,
+   0,
+   "IMAGE"
+  ]
+ ],
+ "groups": [
+  {
+   "title": "Modèle et prompts",
+   "bounding": [
+    -10,
+    -20,
+    850,
+    730
+   ],
+   "color": "#3f789e"
+  },
+  {
+   "title": "Passe 1 + hires fix",
+   "bounding": [
+    850,
+    -20,
+    1010,
+    730
+   ],
+   "color": "#8A8"
+  },
+  {
+   "title": "Correction des mains (Impact Pack)",
+   "bounding": [
+    1870,
+    -20,
+    790,
+    1020
+   ],
+   "color": "#a1309b"
+  }
+ ],
+ "config": {},
+ "extra": {
+  "ds": {
+   "scale": 0.55,
+   "offset": [
+    50,
+    80
+   ]
+  }
+ },
+ "version": 0.4
+}
