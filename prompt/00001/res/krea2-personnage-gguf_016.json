@@ -1092,10 +1092,10 @@
         "Node name for S&R": "PrimitiveStringMultiline"
       },
       "widgets_values": [
-        "Wide eye-level photograph of a tropical beach resort garden in Zanzibar, no people. \nA white sandy path in the foreground leads to a small round bungalow with white plastered walls, a dark carved wooden door, a small window and a steep conical roof thatched with dry grey makuti palm leaves, with a small arched dormer opening in the roof. \nA second similar thatched bungalow on the left, partly hidden. \nTall slender coconut palms with leaning trunks, flowering flame trees with bright red-orange blossoms, pink bougainvillea bushes on the right, lush green spider lilies and tropical plants along the path. \nDeep blue sky, harsh midday sun, strong crisp palm shadows across the white sand. \nShot on a wide-angle lens, vivid natural colours, high detail, realistic travel photography."
+        "Wide eye-level photograph of a tropical beach resort garden in Zanzibar, no people. \nA white sandy path in the foreground leads to a small round bungalow with white plastered walls, a dark carved wooden door, a small window and a steep conical roof thatched with dry grey makuti palm leaves, with a small arched dormer opening in the roof. \nA second similar thatched bungalow on the left, partly hidden. \nTall slender coconut palms with leaning trunks, flowering flame trees with bright red-orange blossoms, pink bougainvillea bushes on the right, lush green spider lilies and tropical plants along the path. \nDeep blue sky.\nBright afternoon sun coming from the left side of the frame, slightly behind the camera: the left sides of the bungalows and of the palm trunks are brightly lit, the right sides are in shade, and every shadow (palms, bungalows, plants) falls diagonally towards the right and slightly away from the camera, all in the same direction. \nClear sharp shadows on the white sand."
       ],
       "widgets_values_named": {
-        "value": "Wide eye-level photograph of a tropical beach resort garden in Zanzibar, no people. \nA white sandy path in the foreground leads to a small round bungalow with white plastered walls, a dark carved wooden door, a small window and a steep conical roof thatched with dry grey makuti palm leaves, with a small arched dormer opening in the roof. \nA second similar thatched bungalow on the left, partly hidden. \nTall slender coconut palms with leaning trunks, flowering flame trees with bright red-orange blossoms, pink bougainvillea bushes on the right, lush green spider lilies and tropical plants along the path. \nDeep blue sky, harsh midday sun, strong crisp palm shadows across the white sand. \nShot on a wide-angle lens, vivid natural colours, high detail, realistic travel photography."
+        "value": "Wide eye-level photograph of a tropical beach resort garden in Zanzibar, no people. \nA white sandy path in the foreground leads to a small round bungalow with white plastered walls, a dark carved wooden door, a small window and a steep conical roof thatched with dry grey makuti palm leaves, with a small arched dormer opening in the roof. \nA second similar thatched bungalow on the left, partly hidden. \nTall slender coconut palms with leaning trunks, flowering flame trees with bright red-orange blossoms, pink bougainvillea bushes on the right, lush green spider lilies and tropical plants along the path. \nDeep blue sky.\nBright afternoon sun coming from the left side of the frame, slightly behind the camera: the left sides of the bungalows and of the palm trunks are brightly lit, the right sides are in shade, and every shadow (palms, bungalows, plants) falls diagonally towards the right and slightly away from the camera, all in the same direction. \nClear sharp shadows on the white sand."
       },
       "color": "#332922",
       "bgcolor": "#593930"
@@ -1294,8 +1294,8 @@
     "ds": {
       "scale": 0.31821873979112275,
       "offset": [
-        2195.4214439850693,
-        1165.0008283756044
+        1698.9078223531253,
+        1079.1060975806076
       ]
     },
     "frontendVersion": "1.60.3",
