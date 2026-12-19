@@ -1,15 +1,15 @@
 {
-  "id": "804f3fe3-309b-46a2-833d-33a4e3979542",
+  "id": "98fac104-ccb3-468e-b107-53af5c866a0f",
   "revision": 0,
-  "last_node_id": 47,
-  "last_link_id": 31,
+  "last_node_id": 40,
+  "last_link_id": 18,
   "nodes": [
     {
       "id": 1,
       "type": "UNETLoader",
       "pos": [
-        -390.16980890268457,
-        -134.9401513003355
+        -711.4523597882945,
+        -144.53162643239207
       ],
       "size": [
         340,
@@ -48,8 +48,8 @@
       "id": 2,
       "type": "CLIPLoader",
       "pos": [
-        -215.90424208053716,
-        3.541801067114159
+        -711.4523597882945,
+        -14.531626432392043
       ],
       "size": [
         340,
@@ -91,8 +91,8 @@
       "id": 3,
       "type": "VAELoader",
       "pos": [
-        326.94070943624115,
-        -2.9887744412749733
+        -711.4523597882945,
+        135.46837356760798
       ],
       "size": [
         340,
@@ -129,15 +129,15 @@
       "id": 4,
       "type": "LoraLoaderModelOnly",
       "pos": [
-        -33.302406268456046,
-        -133.39797814261732
+        -346.4394719668927,
+        -128.4447509865897
       ],
       "size": [
         344.8750061035156,
         82
       ],
       "flags": {},
-      "order": 15,
+      "order": 7,
       "mode": 4,
       "inputs": [
         {
@@ -175,16 +175,16 @@
       "id": 5,
       "type": "LoraLoaderModelOnly",
       "pos": [
-        331.42154553187913,
-        -132.94052339093938
+        36.591247763027035,
+        -128.05494988676566
       ],
       "size": [
         340,
         82
       ],
       "flags": {},
-      "order": 18,
-      "mode": 0,
+      "order": 10,
+      "mode": 4,
       "inputs": [
         {
           "name": "model",
@@ -209,20 +209,20 @@
         "Node name for S&R": "LoraLoaderModelOnly"
       },
       "widgets_values": [
-        "krea2_bre4st_implants_v3.safetensors",
-        0.5
+        "Bre4st_Implants_Krea2_v3.safetensors",
+        0.2
       ],
       "widgets_values_named": {
-        "lora_name": "krea2_bre4st_implants_v3.safetensors",
-        "strength_model": 0.5
+        "lora_name": "Bre4st_Implants_Krea2_v3.safetensors",
+        "strength_model": 0.2
       }
     },
     {
       "id": 10,
       "type": "PrimitiveStringMultiline",
       "pos": [
-        0.5397606052012733,
-        448.8386380493294
+        -737.4748448467242,
+        369.0887853531633
       ],
       "size": [
         520,
@@ -230,14 +230,16 @@
       ],
       "flags": {},
       "order": 3,
-      "mode": 0,
+      "mode": 4,
       "inputs": [],
       "outputs": [
         {
           "name": "STRING",
           "type": "STRING",
           "slot_index": 0,
-          "links": []
+          "links": [
+            6
+          ]
         }
       ],
       "title": "1. PERSONNAGE (ne pas changer d'une image à l'autre)",
@@ -247,10 +249,10 @@
         "Node name for S&R": "PrimitiveStringMultiline"
       },
       "widgets_values": [
-        "A photograph of a 25 year old American girl with an hourglass figure and very large DD cup breasts. She has long curly red hair cascading down her back and shoulders, smooth fair skin, a delicate symmetrical face with pinkish blush on her cheeks, dark eyebrows and red lipstick."
+        ""
       ],
       "widgets_values_named": {
-        "value": "A photograph of a 25 year old American girl with an hourglass figure and very large DD cup breasts. She has long curly red hair cascading down her back and shoulders, smooth fair skin, a delicate symmetrical face with pinkish blush on her cheeks, dark eyebrows and red lipstick."
+        "value": ""
       },
       "color": "#232",
       "bgcolor": "#353"
@@ -259,8 +261,8 @@
       "id": 11,
       "type": "PrimitiveStringMultiline",
       "pos": [
-        3.08434631543624,
-        732.4097618372482
+        -737.4748448467242,
+        639.0887853531639
       ],
       "size": [
         520,
@@ -275,7 +277,9 @@
           "name": "STRING",
           "type": "STRING",
           "slot_index": 0,
-          "links": []
+          "links": [
+            7
+          ]
         }
       ],
       "title": "2. SCÈNE (tenue, lieu, pose, lumière)",
@@ -285,10 +289,10 @@
         "Node name for S&R": "PrimitiveStringMultiline"
       },
       "widgets_values": [
-        "Full body shot from head to toe, she stands facing the camera in a relaxed neutral pose, arms slightly away from her body, hands open and relaxed, feet visible on the floor, soft natural smile, looking straight at the camera. She wears a simple fitted black bodysuit and is barefoot. Plain light grey seamless studio backdrop, even soft frontal lighting, no harsh shadows, sharp focus on the face, realistic skin texture, professional reference photograph."
+        "Vertical photograph of an empty wild Caribbean beach at golden hour, no people, no signs, no text.\nSoft fine white sand in the foreground with natural wind ripples, small mounds and footprints.\nIn the background, a low line of white coral rocks and seashells at the edge of the sand, then dense coastal vegetation: twisted sea grape trees, dry shrubs and dark green bushes under a pale clear sky.\nLow warm late afternoon sun coming from the left, long soft shadows on the sand falling to the right, warm golden light on the sand. Shot at eye level with a 35mm lens, shallow depth of field on the background, high detail, sharp sand texture, realistic travel photography."
       ],
       "widgets_values_named": {
-        "value": "Full body shot from head to toe, she stands facing the camera in a relaxed neutral pose, arms slightly away from her body, hands open and relaxed, feet visible on the floor, soft natural smile, looking straight at the camera. She wears a simple fitted black bodysuit and is barefoot. Plain light grey seamless studio backdrop, even soft frontal lighting, no harsh shadows, sharp focus on the face, realistic skin texture, professional reference photograph."
+        "value": "Vertical photograph of an empty wild Caribbean beach at golden hour, no people, no signs, no text.\nSoft fine white sand in the foreground with natural wind ripples, small mounds and footprints.\nIn the background, a low line of white coral rocks and seashells at the edge of the sand, then dense coastal vegetation: twisted sea grape trees, dry shrubs and dark green bushes under a pale clear sky.\nLow warm late afternoon sun coming from the left, long soft shadows on the sand falling to the right, warm golden light on the sand. Shot at eye level with a 35mm lens, shallow depth of field on the background, high detail, sharp sand texture, realistic travel photography."
       },
       "color": "#223",
       "bgcolor": "#335"
@@ -297,24 +301,32 @@
       "id": 12,
       "type": "StringConcatenate",
       "pos": [
-        553.0602207902687,
-        653.301476041946
+        -172.81673908581277,
+        620.8833591535682
       ],
       "size": [
         300,
         166
       ],
       "flags": {},
-      "order": 17,
+      "order": 9,
       "mode": 0,
       "inputs": [
+        {
+          "name": "string_a",
+          "type": "STRING",
+          "widget": {
+            "name": "string_a"
+          },
+          "link": 6
+        },
         {
           "name": "string_b",
           "type": "STRING",
           "widget": {
             "name": "string_b"
           },
-          "link": 31
+          "link": 7
         }
       ],
       "outputs": [
@@ -347,15 +359,15 @@
       "id": 13,
       "type": "CLIPTextEncode",
       "pos": [
-        903.0843463154358,
-        462.4097618372484
+        156.633690935126,
+        563.9972346180624
       ],
       "size": [
         400,
         120
       ],
       "flags": {},
-      "order": 19,
+      "order": 11,
       "mode": 0,
       "inputs": [
         {
@@ -401,15 +413,15 @@
       "id": 14,
       "type": "CLIPTextEncode",
       "pos": [
-        906.1686926308719,
-        626.2169436812086
+        158.64349512192024,
+        369.7517490965943
       ],
       "size": [
         400,
         150
       ],
       "flags": {},
-      "order": 16,
+      "order": 8,
       "mode": 0,
       "inputs": [
         {
@@ -435,10 +447,10 @@
         "Node name for S&R": "CLIPTextEncode"
       },
       "widgets_values": [
-        "child, teen, young girl, underage, childlike face, cartoon, illustration, 3d render, deformed hands, extra fingers, extra limbs, text, watermark"
+        "no signpost, no wooden board"
       ],
       "widgets_values_named": {
-        "text": "child, teen, young girl, underage, childlike face, cartoon, illustration, 3d render, deformed hands, extra fingers, extra limbs, text, watermark"
+        "text": "no signpost, no wooden board"
       },
       "color": "#322",
       "bgcolor": "#533"
@@ -447,8 +459,8 @@
       "id": 20,
       "type": "EmptyLatentImage",
       "pos": [
-        967.6849751406568,
-        832.1149187164873
+        219.66403881157774,
+        729.6830436437617
       ],
       "size": [
         300,
@@ -489,15 +501,15 @@
       "id": 21,
       "type": "KSampler",
       "pos": [
-        1491.9040560352357,
-        -41.17602331107389
+        813.5918247962207,
+        160.50999238707033
       ],
       "size": [
         320,
         262
       ],
       "flags": {},
-      "order": 20,
+      "order": 12,
       "mode": 0,
       "inputs": [
         {
@@ -559,15 +571,15 @@
       "id": 22,
       "type": "VAEDecode",
       "pos": [
-        1885.0119151696724,
-        315.5844007613754
+        1173.5918247962222,
+        160.50999238707033
       ],
       "size": [
         200,
         46
       ],
       "flags": {},
-      "order": 21,
+      "order": 13,
       "mode": 0,
       "inputs": [
         {
@@ -602,15 +614,15 @@
       "id": 23,
       "type": "SaveImage",
       "pos": [
-        2192.573190921485,
-        -43.593284888291876
+        1413.4323305188993,
+        162.06800742505985
       ],
       "size": [
         420,
         560
       ],
       "flags": {},
-      "order": 22,
+      "order": 14,
       "mode": 0,
       "inputs": [
         {
@@ -642,8 +654,8 @@
       "id": 30,
       "type": "UpscaleModelLoader",
       "pos": [
-        1904.3114103265225,
-        -455.9513821882366
+        1500.5984284440583,
+        -264.9428471205426
       ],
       "size": [
         320,
@@ -651,7 +663,7 @@
       ],
       "flags": {},
       "order": 6,
-      "mode": 0,
+      "mode": 2,
       "inputs": [],
       "outputs": [
         {
@@ -679,16 +691,16 @@
       "id": 31,
       "type": "ImageUpscaleWithModel",
       "pos": [
-        2248.767821764362,
-        -404.6859662668444
+        1833.049088345141,
+        -241.35087418504835
       ],
       "size": [
         285.5750030517578,
         46
       ],
       "flags": {},
-      "order": 23,
-      "mode": 0,
+      "order": 15,
+      "mode": 2,
       "inputs": [
         {
           "name": "upscale_model",
@@ -721,16 +733,16 @@
       "id": 32,
       "type": "ImageScaleBy",
       "pos": [
-        2537.5439171254693,
-        -547.6908747717907
+        2124.512808144827,
+        -203.34996446885967
       ],
       "size": [
         261.3999938964844,
         82
       ],
       "flags": {},
-      "order": 24,
-      "mode": 0,
+      "order": 16,
+      "mode": 2,
       "inputs": [
         {
           "name": "image",
@@ -755,29 +767,27 @@
       },
       "widgets_values": [
         "lanczos",
-        1
+        0.5
       ],
       "widgets_values_named": {
         "upscale_method": "lanczos",
-        "scale_by": 1
+        "scale_by": 0.5
       }
     },
     {
       "id": 33,
       "type": "SaveImage",
       "pos": [
-        2826.4196822110844,
-        -526.2989963523255
+        2400.211056645522,
+        -262.9188015536876
       ],
       "size": [
         420,
         300
       ],
-      "flags": {
-        "collapsed": false
-      },
-      "order": 25,
-      "mode": 0,
+      "flags": {},
+      "order": 17,
+      "mode": 2,
       "inputs": [
         {
           "name": "images",
@@ -803,302 +813,6 @@
       "widgets_values_named": {
         "filename_prefix": "claudio/krea2_giulia_x2"
       }
-    },
-    {
-      "id": 40,
-      "type": "Note",
-      "pos": [
-        1440.1547542119504,
-        761.0076060508887
-      ],
-      "size": [
-        460,
-        140
-      ],
-      "flags": {},
-      "order": 7,
-      "mode": 0,
-      "inputs": [],
-      "outputs": [],
-      "properties": {
-        "Node name for S&R": "Note"
-      },
-      "widgets_values": [
-        "Krea 2 Turbo : 8 étapes, CFG 1, euler/simple.\nMême visage : garde le bloc PERSONNAGE identique, ne change que la SCÈNE.\nLe seed est fixe : change-le pour une variante.\nCFG 1 = le négatif est ignoré ; l'âge adulte est donc imposé dans le prompt positif.\nAgrandissement ×2 : sélectionne le groupe du bas et Ctrl+M."
-      ],
-      "widgets_values_named": {
-        "text": "Krea 2 Turbo : 8 étapes, CFG 1, euler/simple.\nMême visage : garde le bloc PERSONNAGE identique, ne change que la SCÈNE.\nLe seed est fixe : change-le pour une variante.\nCFG 1 = le négatif est ignoré ; l'âge adulte est donc imposé dans le prompt positif.\nAgrandissement ×2 : sélectionne le groupe du bas et Ctrl+M."
-      },
-      "color": "#432",
-      "bgcolor": "#653"
-    },
-    {
-      "id": 41,
-      "type": "PrimitiveStringMultiline",
-      "pos": [
-        -8.397189597147642,
-        1037.9910550084521
-      ],
-      "size": [
-        520,
-        200
-      ],
-      "flags": {},
-      "order": 8,
-      "mode": 0,
-      "inputs": [],
-      "outputs": [
-        {
-          "name": "STRING",
-          "type": "STRING",
-          "slot_index": 0,
-          "links": []
-        }
-      ],
-      "title": "2. SCÈNE (tenue, lieu, pose, lumière)",
-      "properties": {
-        "cnr_id": "comfy-core",
-        "ver": "0.47.0",
-        "Node name for S&R": "PrimitiveStringMultiline"
-      },
-      "widgets_values": [
-        "She stands topless in a modern beige-tiled bathroom wearing sheer black sexy tanga, looking back over her shoulder at the camera, her right hand touching her hair and her left hand resting on the countertop, with a confident, slightly playful expression. On the left, a beige countertop with a white sink, a black vase filled with purple roses, a white soap dispenser and a small white container; above it, a rectangular mirror with a thin gold frame is partially visible. Soft warm lighting highlights her features and the textures of the bathroom. Contemporary, polished glamour photography."
-      ],
-      "widgets_values_named": {
-        "value": "She stands topless in a modern beige-tiled bathroom wearing sheer black sexy tanga, looking back over her shoulder at the camera, her right hand touching her hair and her left hand resting on the countertop, with a confident, slightly playful expression. On the left, a beige countertop with a white sink, a black vase filled with purple roses, a white soap dispenser and a small white container; above it, a rectangular mirror with a thin gold frame is partially visible. Soft warm lighting highlights her features and the textures of the bathroom. Contemporary, polished glamour photography."
-      },
-      "color": "#223",
-      "bgcolor": "#335"
-    },
-    {
-      "id": 42,
-      "type": "PrimitiveStringMultiline",
-      "pos": [
-        -11.098540780814247,
-        1291.751715353178
-      ],
-      "size": [
-        520,
-        200
-      ],
-      "flags": {},
-      "order": 9,
-      "mode": 0,
-      "inputs": [],
-      "outputs": [
-        {
-          "name": "STRING",
-          "type": "STRING",
-          "slot_index": 0,
-          "links": []
-        }
-      ],
-      "title": "2. SCÈNE (tenue, lieu, pose, lumière)",
-      "properties": {
-        "cnr_id": "comfy-core",
-        "ver": "0.47.0",
-        "Node name for S&R": "PrimitiveStringMultiline"
-      },
-      "widgets_values": [
-        "She stands completely naked in a modern beige-tiled bathroom, looking back over her shoulder at the camera, her right hand touching her hair and her left hand resting on the countertop, with a confident, slightly playful expression. On the left, a beige countertop with a white sink, a black vase filled with purple roses, a white soap dispenser and a small white container; above it, a rectangular mirror with a thin gold frame is partially visible. Soft warm lighting highlights her features and the textures of the bathroom. Contemporary, polished glamour photography."
-      ],
-      "widgets_values_named": {
-        "value": "She stands completely naked in a modern beige-tiled bathroom, looking back over her shoulder at the camera, her right hand touching her hair and her left hand resting on the countertop, with a confident, slightly playful expression. On the left, a beige countertop with a white sink, a black vase filled with purple roses, a white soap dispenser and a small white container; above it, a rectangular mirror with a thin gold frame is partially visible. Soft warm lighting highlights her features and the textures of the bathroom. Contemporary, polished glamour photography."
-      },
-      "color": "#223",
-      "bgcolor": "#335"
-    },
-    {
-      "id": 43,
-      "type": "PrimitiveStringMultiline",
-      "pos": [
-        -11.867750238515383,
-        1540.402978025597
-      ],
-      "size": [
-        520,
-        200
-      ],
-      "flags": {},
-      "order": 10,
-      "mode": 0,
-      "inputs": [],
-      "outputs": [
-        {
-          "name": "STRING",
-          "type": "STRING",
-          "slot_index": 0,
-          "links": []
-        }
-      ],
-      "title": "2. SCÈNE (tenue, lieu, pose, lumière)",
-      "properties": {
-        "cnr_id": "comfy-core",
-        "ver": "0.47.0",
-        "Node name for S&R": "PrimitiveStringMultiline"
-      },
-      "widgets_values": [
-        "She stands completely naked in a modern beige-tiled bathroom,looking at the camera, her right hand touching her hair and her left hand resting on the countertop, with a confident, slightly playful expression. On the left, a beige countertop with a white sink, a black vase filled with purple roses, a white soap dispenser and a small white container; above it, a rectangular mirror with a thin gold frame is partially visible. Soft warm lighting highlights her features and the textures of the bathroom. Contemporary, polished glamour photography."
-      ],
-      "widgets_values_named": {
-        "value": "She stands completely naked in a modern beige-tiled bathroom,looking at the camera, her right hand touching her hair and her left hand resting on the countertop, with a confident, slightly playful expression. On the left, a beige countertop with a white sink, a black vase filled with purple roses, a white soap dispenser and a small white container; above it, a rectangular mirror with a thin gold frame is partially visible. Soft warm lighting highlights her features and the textures of the bathroom. Contemporary, polished glamour photography."
-      },
-      "color": "#223",
-      "bgcolor": "#335"
-    },
-    {
-      "id": 44,
-      "type": "PrimitiveStringMultiline",
-      "pos": [
-        -13.095088746085388,
-        1792.3695514435271
-      ],
-      "size": [
-        520,
-        200
-      ],
-      "flags": {},
-      "order": 11,
-      "mode": 0,
-      "inputs": [],
-      "outputs": [
-        {
-          "name": "STRING",
-          "type": "STRING",
-          "slot_index": 0,
-          "links": []
-        }
-      ],
-      "title": "2. SCÈNE (tenue, lieu, pose, lumière)",
-      "properties": {
-        "cnr_id": "comfy-core",
-        "ver": "0.47.0",
-        "Node name for S&R": "PrimitiveStringMultiline"
-      },
-      "widgets_values": [
-        "She stands in a modern beige-tiled bathroom wearing sheer black lace lingerie, looking at the camera, her right hand touching her hair and her left hand resting on the countertop, with a confident, slightly playful expression. On the left, a beige countertop with a white sink, a black vase filled with purple roses, a white soap dispenser and a small white container; above it, a rectangular mirror with a thin gold frame is partially visible. Soft warm lighting highlights her features and the textures of the bathroom. Contemporary, polished glamour photography."
-      ],
-      "widgets_values_named": {
-        "value": "She stands in a modern beige-tiled bathroom wearing sheer black lace lingerie, looking at the camera, her right hand touching her hair and her left hand resting on the countertop, with a confident, slightly playful expression. On the left, a beige countertop with a white sink, a black vase filled with purple roses, a white soap dispenser and a small white container; above it, a rectangular mirror with a thin gold frame is partially visible. Soft warm lighting highlights her features and the textures of the bathroom. Contemporary, polished glamour photography."
-      },
-      "color": "#223",
-      "bgcolor": "#335"
-    },
-    {
-      "id": 45,
-      "type": "PrimitiveStringMultiline",
-      "pos": [
-        -627.7496692854771,
-        967.9329145318052
-      ],
-      "size": [
-        520,
-        200
-      ],
-      "flags": {},
-      "order": 12,
-      "mode": 0,
-      "inputs": [],
-      "outputs": [
-        {
-          "name": "STRING",
-          "type": "STRING",
-          "slot_index": 0,
-          "links": []
-        }
-      ],
-      "title": "2. SCÈNE (tenue, lieu, pose, lumière)",
-      "properties": {
-        "cnr_id": "comfy-core",
-        "ver": "0.47.0",
-        "Node name for S&R": "PrimitiveStringMultiline"
-      },
-      "widgets_values": [
-        "Full body shot from head to toe, she stands facing the camera in a relaxed neutral pose, arms slightly away from her body, hands open and relaxed, feet visible on the floor, soft natural smile, looking straight at the camera. \nShe stands topless wearing black lace string and is barefoot. \nPlain light grey seamless studio backdrop, even soft frontal lighting, no harsh shadows, sharp focus on the face, realistic skin texture, professional reference photograph."
-      ],
-      "widgets_values_named": {
-        "value": "Full body shot from head to toe, she stands facing the camera in a relaxed neutral pose, arms slightly away from her body, hands open and relaxed, feet visible on the floor, soft natural smile, looking straight at the camera. \nShe stands topless wearing black lace string and is barefoot. \nPlain light grey seamless studio backdrop, even soft frontal lighting, no harsh shadows, sharp focus on the face, realistic skin texture, professional reference photograph."
-      },
-      "color": "#223",
-      "bgcolor": "#335"
-    },
-    {
-      "id": 46,
-      "type": "PrimitiveStringMultiline",
-      "pos": [
-        -622.8476209651669,
-        707.9002680239009
-      ],
-      "size": [
-        520,
-        200
-      ],
-      "flags": {},
-      "order": 13,
-      "mode": 0,
-      "inputs": [],
-      "outputs": [
-        {
-          "name": "STRING",
-          "type": "STRING",
-          "slot_index": 0,
-          "links": []
-        }
-      ],
-      "title": "2. SCÈNE (tenue, lieu, pose, lumière)",
-      "properties": {
-        "cnr_id": "comfy-core",
-        "ver": "0.47.0",
-        "Node name for S&R": "PrimitiveStringMultiline"
-      },
-      "widgets_values": [
-        "Full body shot from head to toe, three-quarter rear view: she stands with her back three-quarters to the camera, her body turned to the left so that her silhouette is seen in profile, the full volume of her very large bust clearly visible from the side, looking back over her shoulder at the camera with a soft natural smile.\nArms relaxed along her body, hands open, feet visible on the floor, barefoot. \nShe stands topless wearing black lace string and is barefoot. \nPlain light grey seamless studio backdrop, even soft lighting, no harsh shadows, sharp focus on the face, realistic skin texture, professional reference photograph."
-      ],
-      "widgets_values_named": {
-        "value": "Full body shot from head to toe, three-quarter rear view: she stands with her back three-quarters to the camera, her body turned to the left so that her silhouette is seen in profile, the full volume of her very large bust clearly visible from the side, looking back over her shoulder at the camera with a soft natural smile.\nArms relaxed along her body, hands open, feet visible on the floor, barefoot. \nShe stands topless wearing black lace string and is barefoot. \nPlain light grey seamless studio backdrop, even soft lighting, no harsh shadows, sharp focus on the face, realistic skin texture, professional reference photograph."
-      },
-      "color": "#223",
-      "bgcolor": "#335"
-    },
-    {
-      "id": 47,
-      "type": "PrimitiveStringMultiline",
-      "pos": [
-        -621.0101515798476,
-        387.51463008204774
-      ],
-      "size": [
-        516.9197860962566,
-        284.4491978609626
-      ],
-      "flags": {},
-      "order": 14,
-      "mode": 0,
-      "inputs": [],
-      "outputs": [
-        {
-          "name": "STRING",
-          "type": "STRING",
-          "slot_index": 0,
-          "links": [
-            31
-          ]
-        }
-      ],
-      "title": "2. SCÈNE (tenue, lieu, pose, lumière)",
-      "properties": {
-        "cnr_id": "comfy-core",
-        "ver": "0.47.0",
-        "Node name for S&R": "PrimitiveStringMultiline"
-      },
-      "widgets_values": [
-        "Wide eye-level photograph of a tropical beach resort garden in Zanzibar, no people. \nA white sandy path in the foreground leads to a small round bungalow with white plastered walls, a dark carved wooden door, a small window and a steep conical roof thatched with dry grey makuti palm leaves, with a small arched dormer opening in the roof. \nA second similar thatched bungalow on the left, partly hidden. \nTall slender coconut palms with leaning trunks, flowering flame trees with bright red-orange blossoms, pink bougainvillea bushes on the right, lush green spider lilies and tropical plants along the path. \nDeep blue sky.\nBright afternoon sun coming from the left side of the frame, slightly behind the camera: the left sides of the bungalows and of the palm trunks are brightly lit, the right sides are in shade, and every shadow (palms, bungalows, plants) falls diagonally towards the right and slightly away from the camera, all in the same direction. \nClear sharp shadows on the white sand."
-      ],
-      "widgets_values_named": {
-        "value": "Wide eye-level photograph of a tropical beach resort garden in Zanzibar, no people. \nA white sandy path in the foreground leads to a small round bungalow with white plastered walls, a dark carved wooden door, a small window and a steep conical roof thatched with dry grey makuti palm leaves, with a small arched dormer opening in the roof. \nA second similar thatched bungalow on the left, partly hidden. \nTall slender coconut palms with leaning trunks, flowering flame trees with bright red-orange blossoms, pink bougainvillea bushes on the right, lush green spider lilies and tropical plants along the path. \nDeep blue sky.\nBright afternoon sun coming from the left side of the frame, slightly behind the camera: the left sides of the bungalows and of the palm trunks are brightly lit, the right sides are in shade, and every shadow (palms, bungalows, plants) falls diagonally towards the right and slightly away from the camera, all in the same direction. \nClear sharp shadows on the white sand."
-      },
-      "color": "#332922",
-      "bgcolor": "#593930"
     }
   ],
   "links": [
@@ -1125,6 +839,22 @@
       21,
       0,
       "MODEL"
+    ],
+    [
+      6,
+      10,
+      0,
+      12,
+      0,
+      "STRING"
+    ],
+    [
+      7,
+      11,
+      0,
+      12,
+      1,
+      "STRING"
     ],
     [
       12,
@@ -1199,14 +929,6 @@
       "STRING"
     ],
     [
-      31,
-      47,
-      0,
-      12,
-      0,
-      "STRING"
-    ],
-    [
       5,
       2,
       0,
@@ -1244,10 +966,10 @@
       "id": 1,
       "title": "Modèles",
       "bounding": [
-        -410.9408954815436,
-        -208.86796077013412,
-        1099.2780946979863,
-        337.54198711241617
+        -726.0842724858264,
+        -222.10845870939994,
+        1122.6926452989942,
+        420.35519948106605
       ],
       "color": "#3f789e",
       "flags": {}
@@ -1256,10 +978,10 @@
       "id": 2,
       "title": "Personnage + scène",
       "bounding": [
-        -20,
-        380,
-        1340.6372616354206,
-        576.9611748544012
+        -755.1457919662683,
+        290.2712610379178,
+        1323.0407053679419,
+        563.4760643428365
       ],
       "color": "#3f789e",
       "flags": {}
@@ -1268,22 +990,22 @@
       "id": 3,
       "title": "Génération",
       "bounding": [
-        1474.217315771812,
-        -120.50143883288582,
-        1154.651575224832,
-        655.999813954698
+        798.3648065984202,
+        82.92304746038214,
+        1046.3804543313881,
+        648.3214721872286
       ],
       "color": "#3f789e",
       "flags": {}
     },
     {
       "id": 4,
-      "title": "Agrandissement ×2",
+      "title": "Agrandissement ×2 (désactivé)",
       "bounding": [
-        1882.939662724464,
-        -628.8952905771597,
-        1380.5799428305363,
-        427.8556189395972
+        1489.2006394757802,
+        -333.27960087376886,
+        1347.7718794051123,
+        391.37285684868624
       ],
       "color": "#a1309b",
       "flags": {}
@@ -1292,21 +1014,13 @@
   "config": {},
   "extra": {
     "ds": {
-      "scale": 0.31821873979112275,
+      "scale": 0.3674376224592146,
       "offset": [
-        1698.9078223531253,
-        1079.1060975806076
+        2088.076499654768,
+        1373.33148051701
       ]
     },
-    "frontendVersion": "1.60.3",
-    "favoritedWidgets": {
-      "favorites": [
-        {
-          "nodeLocatorId": "33",
-          "widgetName": "$$canvas-image-preview"
-        }
-      ]
-    }
+    "frontendVersion": "1.60.3"
   },
   "version": 0.4
 }
