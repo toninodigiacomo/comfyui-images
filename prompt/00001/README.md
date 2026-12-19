@@ -17,3 +17,5 @@
 | 15 | [klein-scene-reference](res/klein-scene-reference_015.json) | <img src="./res/image_00008.png" height="264"> <img src="./res/image_00010.png" height="264"> <img src="./res/image_00014.png" height="264"> | <img src="./res/final_00015.png" height="264"> |
 | 16 |[krea2-personnage-gguf](res/krea2-personnage-gguf_016.json) |  | <img src="./res/image_00016.png" height="264"> |
 | 17 | [klein-scene-reference](res/klein-scene-reference_017.json) | <img src="./res/image_00008.png" height="264"> <img src="./res/image_00010.png" height="264"> <img src="./res/image_00016.png" height="264"> | <img src="./res/final_00017.png" height="264"> |
+| 18 | [klein-retouche](res/klein-retouche_018.json) | <img src="./res/image_00016.png" height="264"> | <img src="./res/image_00018.png" height="264"> |
+| 19 | [klein-scene-reference](res/klein-scene-reference_019.json) | <img src="./res/image_00008.png" height="264"> <img src="./res/image_00010.png" height="264"> <img src="./res/image_00018.png" height="264"> | <img src="./res/final_00019.png" height="264"> |
