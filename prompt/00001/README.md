@@ -19,4 +19,7 @@
 | 17 | [klein-scene-reference](res/klein-scene-reference_017.json) | <img src="./res/image_00008.png" height="264"> <img src="./res/image_00010.png" height="264"> <img src="./res/image_00016.png" height="264"> | <img src="./res/final_00017.png" height="264"> |
 | 18 | [klein-retouche](res/klein-retouche_018.json) | <img src="./res/image_00016.png" height="264"> | <img src="./res/image_00018.png" height="264"> |
 | 19 | [klein-scene-reference](res/klein-scene-reference_019.json) | <img src="./res/image_00008.png" height="264"> <img src="./res/image_00010.png" height="264"> <img src="./res/image_00018.png" height="264"> | <img src="./res/image_00019.png" height="264"> |
-| 20 | [klein-habillagee](res/klein-habillage_020.json) | <img src="./res/image_00019.png" height="264"> <img src="./res/final_00017.png" height="264">  | <img src="./res/final_00020.png" height="264"> |
+| 20 | [klein-habillage](res/klein-habillage_020.json) | <img src="./res/image_00019.png" height="264"> <img src="./res/final_00017.png" height="264"> | <img src="./res/final_00020.png" height="264"> |
+| 21 | [klein-retouche](res/klein-retouche_021.json) | <img src="./res/image_00016.png" height="264"> | <img src="./res/image_00021.png" height="264"> |
+| 22 | [klein-scene-reference](res/klein-scene-reference_022.json) | <img src="./res/image_00008.png" height="264"> <img src="./res/image_00010.png" height="264"> <img src="./res/image_00021.png" height="264"> | <img src="./res/image_00022.png" height="264"> |
+| 23 | [klein-habillage](res/klein-habillage_023.json) | <img src="./res/image_00022.png" height="264"> <img src="./res/final_00017.png" height="264"> | <img src="./res/final_00023.png" height="264"> |
