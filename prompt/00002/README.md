@@ -7,7 +7,7 @@
 | Activité | Directrice artistique freelance en événementiel & brand activations. |
 | Personnalité | Solaire, sûre d'elle, pragmatique sous des airs insouciants. Elle adore orchestrer des lancements en plein air et sait désamorcer une crise logistique en trois minutes. |
 | Forces & failles | Très douée pour le réseau et l'esthétique ; parfois impatiente face aux procédures lentes et allergique au fait de déléguer le contrôle final. |
-| Signes distinctifs / Style | Carré blond platine, goût pour les coupes franches, lunettes écaille, carnet papier annoté au feutre noir. |
+| Signes distinctifs / Style | Carré blond platine, goût pour les coupes franches, carnet papier annoté au feutre noir. |
   
 | # | FLUX | SOURCE | SORTIE |
 | :---: | :---: | :---: | :---: |
