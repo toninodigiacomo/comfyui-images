@@ -2,13 +2,12 @@
 | Profil | Commentaire |
 | :--- | :--- |
 | Date de naissance | 14 juin 1998 (28 ans) |
-| E-mail  | its.ivy.sterling.off@outlook.com |
+| E-mail  | its.ivy.sterling@outlook.com |
 | Lieu de vie | San Diego, Californie |
 | Activité | Directrice artistique freelance en événementiel & brand activations. |
 | Personnalité | Solaire, sûre d'elle, pragmatique sous des airs insouciants. Elle adore orchestrer des lancements en plein air et sait désamorcer une crise logistique en trois minutes. |
 | Forces & failles | Très douée pour le réseau et l'esthétique ; parfois impatiente face aux procédures lentes et allergique au fait de déléguer le contrôle final. |
 | Signes distinctifs / Style | Carré blond platine, goût pour les coupes franches, lunettes écaille, carnet papier annoté au feutre noir. |
-| Accroche narrative | Derrière son image de consultante ultra-connectée, elle collectionne les objets de plage chinés et garde un carnet d'adresses qu'elle refuse de mettre dans le cloud. |
   
 | # | FLUX | SOURCE | SORTIE |
 | :---: | :---: | :---: | :---: |
