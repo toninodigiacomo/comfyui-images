@@ -1,14 +1,13 @@
-# Ivy Sterling
+# Hazel Quinn
 | Profil | Commentaire |
 | :--- | :--- |
-| Date de naissance | 14 juin 1998 (28 ans) |
-| E-mail  | its.ivy.sterling.off@outlook.com |
+| Date de naissance | 3 octobre 2000 (26 ans) |
+| E-mail  | its.hazel.quinn@outlook.com |
 | Lieu de vie | San Diego, Californie |
-| Activité | Directrice artistique freelance en événementiel & brand activations|
-| Personnalité | Solaire, sûre d'elle, pragmatique sous des airs insouciants. Elle adore orchestrer des lancements en plein air et sait désamorcer une crise logistique en trois minutes. |
-| Forces & failles | Très douée pour le réseau et l'esthétique ; parfois impatiente face aux procédures lentes et allergique au fait de déléguer le contrôle final. |
-| Signes distinctifs / Style | Carré blond platine, goût pour les coupes franches, lunettes écaille, carnet papier annoté au feutre noir. |
-| Accroche narrative | Derrière son image de consultante ultra-connectée, elle collectionne les objets de plage chinés et garde un carnet d'adresses qu'elle refuse de mettre dans le cloud. |
+| Activité | tauratrice textile / photographe documentaire indépendante. |
+| Personnalité | Observatrice, discrète, ironie douce. Elle préfère les conversations longues aux grands effets d'annonce et repère immédiatement ce qui détonne dans un décor. |
+| Forces & failles | Grande mémoire visuelle et patience rare ; tendance à trop analyser les intentions des autres et à repousser les décisions définitives. |
+| Signes distinctifs / Style | Carré châtain à frange, taches de rousseur, affection pour les matières brutes (lin, dentelle ancienne, cuir usé) et l'argentique. |
   
 | # | FLUX | SOURCE | SORTIE |
 | :---: | :---: | :---: | :---: |
