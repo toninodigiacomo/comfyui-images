@@ -1,7 +1,7 @@
 
 | # | FLUX | SOURCE | SORTIE |
 | :---: | :---: | :---: | :---: |
-| 1 | [klein-retouche](res/klein-retouche_00001.json) | <img src="./res/reference.jpg" height="264"> | <img src="./res/image_00001.png" height="264"> |
+| 1 | [klein-retouche](res/klein-retouche_00001.json) | <img src="./res/reference.png" height="264"> | <img src="./res/image_00001.png" height="264"> |
 | 2 | [klein-retouche](res/klein-retouche_00002.json) | <img src="./res/image_00001.png" height="264"> | <img src="./res/image_00002.png" height="264"> |
 | 3 | [klein-retouche](res/klein-retouche_00003.json) | <img src="./res/image_00002.png" height="264"> | <img src="./res/image_00003.png" height="264"> |
 | 4 | [klein-retouche](res/klein-retouche_00004.json) | <img src="./res/image_00003.png" height="264"> | <img src="./res/image_00004.png" height="264"> |
