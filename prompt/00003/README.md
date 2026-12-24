@@ -1,6 +1,17 @@
 
 Ruby Blake
 
+| Profil | Commentaire |
+| :--- | :--- |
+| Date de naissance | 14 juin 1998 (28 ans) |
+| E-mail  | its.ruby.blake@hotmail.com (Imitate Footrest Curly Antitrust - th3flyingcors4ir@gmail.com) |
+| Lieu de vie | San Diego, Californie |
+| Activité | Consultante en image, relations publiques & production de campagnes. |
+| Personnalité | Frontale, magnétique, très attentive au cadrage et à l'impact visuel. Elle sait tenir une salle ou un plateau sans hausser le ton et gère les egos avec un sang-froid chirurgical. |
+| Forces & failles | Sens aigu du timing médiatique et loyauté sans faille envers son cercle proche ; peu tolérante envers l'amateurisme et parfois trop rigide sur sa propre image. |
+| Signes distinctifs / Style | Longs cheveux blonds ondulés avec mèche sur le front, posture droite, préférence pour les silhouettes minimalistes et contrastées (noir mat, pièces structurées, fond neutre). |
+
+
 its.ruby.blake@hotmail.com (Imitate Footrest Curly Antitrust - th3flyingcors4ir@gmail.com)
 22 août 1998 (28 ans)
 
