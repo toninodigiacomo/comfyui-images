@@ -2,7 +2,7 @@
 | Profil | Commentaire |
 | :--- | :--- |
 | Date de naissance | 14 juin 1998 (28 ans) |
-| E-mail  | its.ivy.sterling@proton.me (Imitate Footrest Curly Antitrust) |
+| E-mail  | its.ivy.sterling@hotmail.com (Imitate Footrest Curly Antitrust - th3flyingcors4ir@gmail.com) |
 | Lieu de vie | San Diego, Californie |
 | Activité | Directrice artistique freelance en événementiel & brand activations. |
 | Personnalité | Solaire, sûre d'elle, pragmatique sous des airs insouciants. Elle adore orchestrer des lancements en plein air et sait désamorcer une crise logistique en trois minutes. |
