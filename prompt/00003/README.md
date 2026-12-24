@@ -22,8 +22,4 @@
 | 7 | [echange_tete](res/echange_tete_00007.json) | <img src="./res/image_00006.png" height="264"> | <img src="./res/image_00007.png" height="264"> |
 | 8 | [klein-retouche](res/klein-retouche_00008.json) | <img src="./res/image_00007.png" height="264"> | <img src="./res/image_00008.png" height="264"> |
 | 9 | [klein-retouche](res/klein-retouche_00009.json) | <img src="./res/image_00007.png" height="264"> | <img src="./res/image_00009.png" height="264"> |
-| 10 | [klein-habillage](res/klein-habillage_00010_F.json) | <img src="./res/image_00007.png" height="264"> <img src="./res/image_00008.png" height="264"> <img src="./res/image_00009.png" height="264"> | <img src="./res/image_00010_F.png" height="264"> |
-
-
-
-| 10 | [klein-scene-reference](res/klein-scene-reference_00010.json) | <img src="../00000/res/image_00005.png" height="264"> <img src="./res/image_00007.png" height="264"> <img src="./res/image_00008.png" height="264"> | <img src="./res/final_00010.png" height="264"> |
+| 10 | [klein-habillage](res/klein-habillage_00010_F.json) [klein-habillage](res/klein-habillage_00010_S.json) [klein-habillage](res/klein-habillage_00010_B.json) | <img src="./res/image_00007.png" height="264"> <img src="./res/image_00008.png" height="264"> <img src="./res/image_00009.png" height="264"> | <img src="./res/image_00010_F.png" height="264"> <img src="./res/image_00010_S.png" height="264"> <img src="./res/image_00010_B.png" height="264"> |
