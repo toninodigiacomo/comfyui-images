@@ -1,8 +1,8 @@
 
 Ruby Blake
 
-its.ruby.blake@proton.me (Imitate Footrest Curly Antitrust)
-
+its.ruby.blake@hotmail.com (Imitate Footrest Curly Antitrust - th3flyingcors4ir@gmail.com)
+22 août 1998 (28 ans)
 
 | # | FLUX | SOURCE | SORTIE |
 | :---: | :---: | :---: | :---: |
