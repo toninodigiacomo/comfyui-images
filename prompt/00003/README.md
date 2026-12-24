@@ -10,11 +10,7 @@ Ruby Blake
 | Personnalité | Frontale, magnétique, très attentive au cadrage et à l'impact visuel. Elle sait tenir une salle ou un plateau sans hausser le ton et gère les egos avec un sang-froid chirurgical. |
 | Forces & failles | Sens aigu du timing médiatique et loyauté sans faille envers son cercle proche ; peu tolérante envers l'amateurisme et parfois trop rigide sur sa propre image. |
 | Signes distinctifs / Style | Longs cheveux blonds ondulés avec mèche sur le front, posture droite, préférence pour les silhouettes minimalistes et contrastées (noir mat, pièces structurées, fond neutre). |
-
-
-its.ruby.blake@hotmail.com (Imitate Footrest Curly Antitrust - th3flyingcors4ir@gmail.com)
-22 août 1998 (28 ans)
-
+  
 | # | FLUX | SOURCE | SORTIE |
 | :---: | :---: | :---: | :---: |
 | 1 | [klein-retouche](res/klein-retouche_00001.json) | <img src="./res/reference.png" height="264"> | <img src="./res/image_00001.png" height="264"> |
@@ -26,3 +22,4 @@ its.ruby.blake@hotmail.com (Imitate Footrest Curly Antitrust - th3flyingcors4ir@
 | 7 | [echange_tete](res/echange_tete_00007.json) | <img src="./res/image_00006.png" height="264"> | <img src="./res/image_00007.png" height="264"> |
 | 8 | [klein-retouche](res/klein-retouche_00008.json) | <img src="./res/image_00007.png" height="264"> | <img src="./res/image_00008.png" height="264"> |
 | 9 | [klein-retouche](res/klein-retouche_00009.json) | <img src="./res/image_00007.png" height="264"> | <img src="./res/image_00009.png" height="264"> |
+| 10 | [klein-scene-reference](res/klein-scene-reference_00010.json) | <img src="../00000/res/image_00005.png" height="264"> <img src="./res/image_00007.png" height="264"> <img src="./res/image_00008.png" height="264"> | <img src="./res/final_00010.png" height="264"> |
