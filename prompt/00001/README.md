@@ -2,7 +2,7 @@
 | Profil | Commentaire |
 | :--- | :--- |
 | Date de naissance | 3 octobre 2000 (26 ans) |
-| E-mail  | its.hazel.quinn@proton.me (Imitate Footrest Curly Antitrust) |
+| E-mail  | its.hazel.quinn@proton.me (Imitate Footrest Curly Antitrust - th3flyingcors4ir@gmail.com) |
 | Lieu de vie | San Diego, Californie |
 | Activité | tauratrice textile / photographe documentaire indépendante. |
 | Personnalité | Observatrice, discrète, ironie douce. Elle préfère les conversations longues aux grands effets d'annonce et repère immédiatement ce qui détonne dans un décor. |
