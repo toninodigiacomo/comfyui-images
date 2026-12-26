@@ -13,15 +13,15 @@
   
 | # | FLUX | SOURCE | SORTIE |
 | :---: | :---: | :---: | :---: |
-| 1 | [klein-retouche](res/klein-retouche_00001.json) | <img src="./res/reference.png" height="264"> | <img src="./res/image_00001.png" height="264"> |
-| 2 | [klein-retouche](res/klein-retouche_00002.json) | <img src="./res/image_00001.png" height="66"> | <img src="./res/image_00002.png" height="264"> |
-| 3 | [klein-retouche](res/klein-retouche_00003.json) | <img src="./res/image_00002.png" height="66"> | <img src="./res/image_00003.png" height="264"> |
-| 4 | [klein-retouche](res/klein-retouche_00004.json) | <img src="./res/image_00003.png" height="66"> | <img src="./res/image_00004.png" height="264"> |
-| 5 | [klein-retouche](res/klein-retouche_00002.json) | <img src="./res/image_00002.png" height="66"> | <img src="./res/image_00005.png" height="264"> |
+| 1 | [klein-retouche](res/klein-retouche_00001.json) | <img src="./res/reference.png" height="132"> | <img src="./res/image_00001.png" height="264"> |
+| 2 | [klein-retouche](res/klein-retouche_00002.json) | <img src="./res/image_00001.png" height="132"> | <img src="./res/image_00002.png" height="264"> |
+| 3 | [klein-retouche](res/klein-retouche_00003.json) | <img src="./res/image_00002.png" height="132"> | <img src="./res/image_00003.png" height="264"> |
+| 4 | [klein-retouche](res/klein-retouche_00004.json) | <img src="./res/image_00003.png" height="132"> | <img src="./res/image_00004.png" height="264"> |
+| 5 | [klein-retouche](res/klein-retouche_00002.json) | <img src="./res/image_00002.png" height="132"> | <img src="./res/image_00005.png" height="264"> |
 | 6 | [krea2-personnage-gguf](res/krea2-personnage-gguf_00006.json) |  | <img src="./res/image_00006.png" height="264"> |
-| 7 | [echange_tete](res/echange_tete_00007.json) | <img src="./res/image_00006.png" height="66"> | <img src="./res/image_00007.png" height="264"> |
-| 8 | [klein-retouche](res/klein-retouche_00008.json) | <img src="./res/image_00007.png" height="66"> | <img src="./res/image_00008.png" height="264"> |
-| 9 | [klein-retouche](res/klein-retouche_00009.json) | <img src="./res/image_00007.png" height="66"> | <img src="./res/image_00009.png" height="264"> |
+| 7 | [echange_tete](res/echange_tete_00007.json) | <img src="./res/image_00006.png" height="132"> | <img src="./res/image_00007.png" height="264"> |
+| 8 | [klein-retouche](res/klein-retouche_00008.json) | <img src="./res/image_00007.png" height="132"> | <img src="./res/image_00008.png" height="264"> |
+| 9 | [klein-retouche](res/klein-retouche_00009.json) | <img src="./res/image_00007.png" height="132"> | <img src="./res/image_00009.png" height="264"> |
 | 10 | [klein-habillage](res/klein-habillage_00010_F.json)<br/>[klein-habillage](res/klein-habillage_00010_S.json)<br/>[klein-habillage](res/klein-habillage_00010_B.json) | <img src="./res/image_00007.png" height="66"> <img src="./res/image_00008.png" height="66"> <img src="./res/image_00009.png" height="66"> | <img src="./res/image_00010_F.png" height="264"> <img src="./res/image_00010_S.png" height="264"> <img src="./res/image_00010_B.png" height="264"> |
 | 11 | [1. klein-retouche](res/klein-retouche_00011_F.json)<br/>[2. klein-habillage](res/klein-habillage_00011_S.json)<br/>[3. klein-habillage](res/klein-habillage_00011_B.json) | <img src="./res/image_00010_F.png" height="66"> <img src="./res/image_00010_S.png" height="66"> <img src="./res/image_00010_B.png" height="66"> | <img src="./res/image_00011_F.png" height="264"> <img src="./res/image_00011_S.png" height="264"> <img src="./res/image_00011_B.png" height="264"> |
 | 12 | [1. krea2-personnage](res/krea2-personnage_00012_1.json)<br/>[2. krea2-personnage](res/krea2-personnage_00012_2.json)<br/>[3. krea2-personnage](res/krea2-personnage_00012_3.json)<br/>[4. krea2-personnage](res/krea2-personnage_00012_4.json)<br/>[5. krea2-personnage](res/krea2-personnage_00012_5.json)<br/>[6. krea2-personnage](res/krea2-personnage_00012_6.json) |  | <img src="./res/image_00012_1.png" height="132"> <img src="./res/image_00012_2.png" height="132"> <img src="./res/image_00012_3.png" height="132"> <img src="./res/image_00012_4.png" height="132"> <img src="./res/image_00012_5.png" height="132"> <img src="./res/image_00012_6.png" height="132"> |
